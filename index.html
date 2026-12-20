@@ -20,8 +20,11 @@
   .hero h1 span{background:linear-gradient(90deg,#ffd93b,#ffb36b);-webkit-background-clip:text;background-clip:text;color:transparent}
   .hero .sub{color:#e3effa;margin:0 0 18px;font-size:16px;max-width:620px}
   .chips{display:flex;flex-wrap:wrap;gap:8px}
-  .chips i{font-style:normal;font-size:13px;font-weight:700;padding:6px 14px;border-radius:999px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28)}
-  .chips i:first-child{background:#ffd93b;color:#2a2200;border-color:transparent}
+  .chips i,.chips a{font-style:normal;font-size:13px;font-weight:700;padding:6px 14px;border-radius:999px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);color:inherit;text-decoration:none}
+  .chips a{cursor:pointer;transition:background .15s}
+  .chips a:hover,.chips a:focus-visible{background:rgba(255,255,255,.32);outline:2px solid #fff;outline-offset:2px}
+  .chips i:first-child,.chips a:first-child{background:#ffd93b;color:#2a2200;border-color:transparent}
+  .chips a:first-child:hover,.chips a:first-child:focus-visible{background:#ffe566}
   .hero .bar{position:absolute;left:0;right:0;bottom:0;height:5px;background:linear-gradient(90deg,#ffd93b,var(--coral),var(--violet),var(--teal),#ffd93b)}
   main{max-width:840px;margin:-28px auto 0;padding:0 16px 56px;position:relative;z-index:2}
   .grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
@@ -53,7 +56,7 @@
 <div class="hero"><div class="in">
   <h1>Tiếng Anh <span>giao tiếp</span></h1>
   <p class="sub">Sổ tay học tiếng Anh của bạn: từ vựng, cấu trúc câu, phát âm và hội thoại thật dùng được mỗi ngày.</p>
-  <div class="chips"><i>🔤 IPA</i><i>🅰️ Nguyên âm</i><i>📐 Ngữ pháp</i><i>🔁 Bất quy tắc</i><i>🧩 Cấu trúc câu</i><i>📚 Từ vựng</i><i>💬 Hội thoại</i><i>🗣️ Đối thoại</i><i>🏋️ Thực hành</i><i>🎤 Luyện nói</i><i>✍️ Luyện viết</i></div>
+  <div class="chips"><a href="phat_am_ipa.html">🔤 IPA</a><a href="nguyen_am.html">🅰️ Nguyên âm</a><a href="ngu_phap_nen.html">📐 Ngữ pháp</a><a href="dong_tu_bat_quy_tac.html">🔁 Bất quy tắc</a><a href="meta_02_cau_truc_giao_tiep.html">🧩 Cấu trúc câu</a><a href="meta_01_doi_song_hang_ngay.html">📚 Từ vựng</a><a href="hoi_thoai.html">💬 Hội thoại</a><a href="luyen_doi_thoai.html">🗣️ Đối thoại</a><a href="thuc_hanh.html">🏋️ Thực hành</a><a href="luyen_noi.html">🎤 Luyện nói</a><a href="luyen_viet.html">✍️ Luyện viết</a></div>
 </div><div class="bar"></div></div>
 <main>
   <div class="box">
