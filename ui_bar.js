@@ -183,7 +183,7 @@ window.UIGrid = (function(){
   return { ensure: ensure, set: set, tile: tile, open: open, close: close, isOpen: isOpen };
 })();
 
-/* UIFmt — trình bày lời giải thích cho dễ nhìn (2026-12-19; học viên: «giải thích viết luông tuồng, cần rõ ràng, dễ nhìn»; sửa 2026-12-20 theo /aib-review).
+/* UIFmt — trình bày lời giải thích cho dễ nhìn (2026-12-19; học viên: «giải thích viết luông tuồng, cần rõ ràng, dễ nhìn»; sửa 2026-12-20 theo vòng soi lỗi độc lập).
    Nhận chuỗi thô (có **đậm**), trả HTML đã escape: dòng bắt đầu «- » = gạch đầu dòng; «\n» = xuống dòng; câu có ≥2 phần cách nhau « · » (ngoài ngoặc và ngoài **đậm**) = danh sách;
    đoạn dài nhiều câu = tách mỗi câu một dòng; chuỗi có ≥3 mục «(1) (2) (3)» = danh sách đánh số. KHÔNG đổi chữ — chỉ đổi cách xuống dòng và bỏ dấu «;» / «.» ở CUỐI mục danh sách.
    Bọc kết quả trong phần tử có class «fmt». */

@@ -636,7 +636,7 @@ $('list').addEventListener('click',ev=>{
 
 /* ---------- copy gửi Claude ---------- */
 function buildPrompt(items){
-  const L=['[LUYỆN VIẾT — nhờ Claude chấm ngữ pháp]','Bối cảnh: việc này thuộc dự án Personal_Learning/tieng_anh_giao_tiep (học tiếng Anh của học viên, trình độ A1 — đang học lại). BỎ QUA câu hỏi “hôm nay làm công ty nào” ở bước khởi động — làm thẳng việc dưới đây. Mỗi bài nằm giữa dòng BẮT ĐẦU / KẾT THÚC.',''];
+  const L=['[LUYỆN VIẾT — nhờ Claude chấm ngữ pháp]','Bối cảnh: học viên đang học tiếng Anh. Mỗi bài nằm giữa dòng BẮT ĐẦU / KẾT THÚC.',''];
   items.forEach(e=>{
     L.push('=== BẮT ĐẦU '+e.id+(e.topic?' | đề: '+e.topic:'')+(e.parent?' | đây là bài SỬA LẠI từ '+e.parent+' ===':' ==='));
     L.push(e.text); L.push('=== KẾT THÚC '+e.id+' ===','');
@@ -659,7 +659,7 @@ function buildPrompt(items){
   return L.join('\n');
 }
 function copyText(text){
-  const done=()=>toast('Đã copy — dán vào khung chat Claude Code.');
+  const done=()=>toast('Đã copy — dán vào khung chat.');
   if(navigator.clipboard&&window.isSecureContext){ navigator.clipboard.writeText(text).then(done,()=>fallbackCopy(text,done)); }
   else fallbackCopy(text,done);
 }
@@ -671,7 +671,7 @@ function fallbackCopy(text,done){
 }
 function manualCopy(text){
   let box=$('manualCopy');
-  if(!box){ box=document.createElement('div'); box.id='manualCopy'; box.className='panel'; box.innerHTML='<h2>Copy thủ công</h2><div class="notice">Trình duyệt không cho copy tự động. Bấm vào ô dưới, nhấn Ctrl+A rồi Ctrl+C, sau đó dán vào chat Claude Code.</div><textarea id="manualCopyText" style="min-height:160px"></textarea>'; document.querySelector('main').prepend(box); }
+  if(!box){ box=document.createElement('div'); box.id='manualCopy'; box.className='panel'; box.innerHTML='<h2>Copy thủ công</h2><div class="notice">Trình duyệt không cho copy tự động. Bấm vào ô dưới, nhấn Ctrl+A rồi Ctrl+C, sau đó dán vào chat.</div><textarea id="manualCopyText" style="min-height:160px"></textarea>'; document.querySelector('main').prepend(box); }
   const ta=$('manualCopyText'); ta.value=text; ta.focus(); ta.select(); window.scrollTo({top:0,behavior:'smooth'});
 }
 $('copyPending').addEventListener('click',()=>{

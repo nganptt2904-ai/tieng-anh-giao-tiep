@@ -558,14 +558,14 @@ $('list').addEventListener('click',ev=>{
 function buildPrompt(items){
   const lines=[
     '[LUYỆN NÓI — nhờ Claude chấm]',
-    'Bối cảnh: việc này thuộc dự án Personal_Learning/tieng_anh_giao_tiep (học tiếng Anh của học viên, trình độ A1 — đang học lại). BỎ QUA câu hỏi “hôm nay làm công ty nào” ở bước khởi động — làm thẳng việc dưới đây.',
+    'Bối cảnh: học viên đang học tiếng Anh.',
     'Mỗi bài có: id | ngôn ngữ học viên nói | nguồn chữ (máy nghe / bạn gõ tay / máy nghe rồi học viên sửa) | chữ ghi nhận được | ý học viên bằng tiếng Việt | câu Anh học viên định nói | học viên tự đánh giá.',
     ''
   ];
   items.forEach(e=>lines.push(e.id+' | nói: '+(e.lang==='vi-VN'?'tiếng Việt':'tiếng Anh ('+(e.lang||'en-US')+')')+' | nguồn: '+(e.src==='mic'?'máy nghe':e.src==='edited'?'máy nghe, bạn đã sửa':(e.src==='typed'?'bạn gõ tay (KHÔNG phải do máy nghe — đừng kết luận phát âm sai)':'không rõ nguồn (bài cũ — đừng vội kết luận phát âm sai)'))+' | chữ: “'+e.heard+'” | ý học viên (VN): '+(e.viIntent?'“'+e.viIntent+'”':'(không ghi)')+' | câu Anh định nói: '+(e.intended?'“'+e.intended+'”':'(không ghi)')+' | học viên tự đánh giá: '+(e.verdict==='ok'?'máy nghe đúng ý':e.verdict==='wrong'?'máy nghe sai ý':'chưa đánh giá')));
   lines.push('',
     'YÊU CẦU cho mỗi bài:',
-    '1) Dịch “chữ ghi nhận được” sang tiếng Việt (vi). Nếu học viên nói tiếng Việt thì dịch sang tiếng Anh chuẩn, giản dị, hợp trình độ A1–A2 (en).',
+    '1) Dịch “chữ ghi nhận được” sang tiếng Việt (vi). Nếu học viên nói tiếng Việt thì dịch sang tiếng Anh chuẩn, giản dị, hợp trình độ cơ bản (en).',
     '2) So với “ý học viên (VN)” và “câu Anh định nói”: máy nghe có ĐÚNG ý học viên không (match). Nếu thiếu cả hai thì để match bỏ trống và nói trong note.',
     '3) Nếu sai và nguồn là máy nghe: chỉ từ máy nghe nhầm (heard), từ đúng (say), phiên âm IPA UK + US, mẹo phát âm cho người Việt. Nguyên nhân có thể là phát âm HOẶC chọn từ sai — nói rõ trong note.',
     '4) GHI kết quả vào file: '+FB_PATH+'',
@@ -576,7 +576,7 @@ function buildPrompt(items){
   return lines.join('\n');
 }
 function copyText(text){
-  const done=()=>toast('Đã copy — dán vào khung chat Claude Code.');
+  const done=()=>toast('Đã copy — dán vào khung chat.');
   if(navigator.clipboard && window.isSecureContext){ navigator.clipboard.writeText(text).then(done,()=>fallbackCopy(text,done)); }
   else fallbackCopy(text,done);
 }
@@ -588,7 +588,7 @@ function fallbackCopy(text,done){
 }
 function manualCopy(text){
   let box=$('manualCopy');
-  if(!box){ box=document.createElement('div'); box.id='manualCopy'; box.className='panel'; box.innerHTML='<h2>Copy thủ công</h2><div class="notice">Trình duyệt không cho copy tự động. Bấm vào ô dưới, nhấn Ctrl+A rồi Ctrl+C, sau đó dán vào chat Claude Code.</div><textarea id="manualCopyText" style="min-height:160px"></textarea>'; document.querySelector('main').prepend(box); }
+  if(!box){ box=document.createElement('div'); box.id='manualCopy'; box.className='panel'; box.innerHTML='<h2>Copy thủ công</h2><div class="notice">Trình duyệt không cho copy tự động. Bấm vào ô dưới, nhấn Ctrl+A rồi Ctrl+C, sau đó dán vào chat.</div><textarea id="manualCopyText" style="min-height:160px"></textarea>'; document.querySelector('main').prepend(box); }
   const ta=$('manualCopyText'); ta.value=text; ta.focus(); ta.select(); window.scrollTo({top:0,behavior:'smooth'});
 }
 $('copyPending').addEventListener('click',()=>{
