@@ -706,7 +706,7 @@ load(); render();
 <script>
 /* ---------- Dịch Việt → Anh (2026-12-20): logic ở viet_dich.js, đây chỉ là phần giao diện ---------- */
 (function(){
-  const THEME = {pets:'Thú cưng & động vật',body:'Cơ thể & ngoại hình',home:'Nhà cửa & nơi chốn',food:'Ăn uống & đồ vật',work:'Công việc & văn phòng',talk:'Nói – nghe – nhìn',phrasal:'Cụm động từ & hành động',feel:'Cảm xúc & tính cách',money:'Tiền, thời gian & mua sắm',nature:'Thiên nhiên, mùa & địa lý',media:'Phim, nhạc & giải trí',health:'Sức khỏe',link:'Từ nối, trạng từ & từ chỉ lượng',people:'Con người & nghề nghiệp',travel:'Du lịch & đi lại',world:'Quốc gia, vùng lãnh thổ & quốc tịch'};
+  const THEME = {pets:'Thú cưng & động vật',body:'Cơ thể & ngoại hình',home:'Nhà cửa & nơi chốn',daily:'Sinh hoạt hằng ngày',food:'Ăn uống & đồ vật',work:'Công việc & văn phòng',talk:'Nói – nghe – nhìn',phrasal:'Cụm động từ & hành động',feel:'Cảm xúc & tính cách',money:'Tiền, thời gian & mua sắm',nature:'Thiên nhiên, mùa & địa lý',media:'Phim, nhạc & giải trí',health:'Sức khỏe',link:'Từ nối, trạng từ & từ chỉ lượng',people:'Con người & nghề nghiệp',travel:'Du lịch & đi lại',world:'Quốc gia, vùng lãnh thổ & quốc tịch'};
   const VD = window.VietDich; if(!VD) return;
   let cur = null, done = 0, ok = 0, shown = false;
   function fillSub(){

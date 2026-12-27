@@ -274,7 +274,7 @@ window.CAU_TRUC.push(
 );
 
 window.CAU_TRUC.push(
-{g:"duty",lvl:"easy",f:"have to + V",vn:"phải làm gì (do hoàn cảnh / quy định)",tip:"Nghĩa vụ đến từ bên ngoài (lịch, luật, sếp). Quá khứ: had to. Nghi vấn: Do/Does… have to…?",ex:[
+{g:"duty",lvl:"easy",f:"have to + V",vn:"phải làm gì (do hoàn cảnh / quy định)",tip:"Nghĩa vụ đến từ bên ngoài (lịch, luật, sếp). Quá khứ: had to. Tương lai: will have to. Nghi vấn / phủ định mượn do / does / did: Do/Does… have to…? (Cambridge — tóm tắt: must KHÔNG có quá khứ / tương lai riêng nên phải mượn had to / will have to.)",ex:[
 ["I **have to** get up at six every day.","Tôi phải dậy lúc sáu giờ mỗi ngày.","s"],
 ["She **has to** work this Saturday.","Thứ Bảy này cô ấy phải đi làm.","s"],
 ["Do you **have to** leave now?","Bạn phải đi ngay bây giờ sao?","s"],
@@ -968,7 +968,7 @@ window.CAU_TRUC.push(
 ["**Unless** we act now, the problem will get worse.","Nếu chúng ta không hành động ngay, vấn đề sẽ trầm trọng hơn.","w"],
 ["**Unless** otherwise stated, all prices include tax.","Trừ khi có ghi chú khác, tất cả giá đều đã bao gồm thuế.","w"]]},
 
-{g:"cond",lvl:"med",f:"as long as + S + V",vn:"miễn là / với điều kiện là",tip:"Tương đương provided that, so long as. Sau as long as dùng hiện tại đơn cho cả tương lai. (as long as it takes = bao lâu cần thì bấy lâu — nghĩa khác.)",ex:[
+{g:"cond",lvl:"med",f:"as long as + S + V",vn:"miễn là / với điều kiện là",tip:"Tương đương provided that, so long as. Sau as long as dùng hiện tại đơn cho cả tương lai. (as long as it takes = bao lâu cần thì bấy lâu — nghĩa khác. Cambridge (tóm tắt) còn nêu nghĩa chỉ khoảng thời gian: I'll remember that film as long as I live = suốt đời.)",ex:[
 ["You can go **as long as** you're back by ten.","Bạn có thể đi miễn là về trước mười giờ.","s"],
 ["I don't mind **as long as** it's quiet.","Tôi không ngại miễn là yên tĩnh.","s"],
 ["**As long as** you try, it's fine.","Miễn là bạn cố gắng thì không sao.","s"],
@@ -2841,3 +2841,401 @@ window.CAU_TRUC.push(
   });
   window.CAU_TRUC_ERR_COUNT = n;
 })();
+
+(function(){
+  var E = [
+    ["^Could you \\(please\\)", [["Could you please to open the window?","Could you please open the window?","sau Could you (please) dùng V nguyên mẫu, không có to"]]],
+    ["^May I \\+ V", [["May I to sit here?","May I sit here?","sau May I dùng V nguyên mẫu, không có to"]]],
+    ["^I.d appreciate it if", [["I would appreciate if you could help me.","I would appreciate it if you could help me.","thiếu «it»: appreciate IT if"]]],
+    ["^Would you like me to", [["Would you like me carry your bag?","Would you like me to carry your bag?","Would you like me TO + V"]]],
+    ["^How are you\\? ", [["How you are?","How are you?","câu hỏi: đưa «are» lên trước chủ ngữ"]]],
+    ["^How was / were", [["How was your trips?","How were your trips?","chủ ngữ số nhiều (trips) → were"]]],
+    ["^How \\+ do / does", [["How does he goes to work?","How does he go to work?","sau does dùng V nguyên mẫu (go, không goes)"]]],
+    ["^How can / could / should I", [["How can I to get there?","How can I get there?","sau can / could / should dùng V nguyên mẫu, không có to"]]],
+    ["^How much does / do", [["How much does it costs?","How much does it cost?","sau does dùng V nguyên mẫu (cost, không costs)"]]],
+    ["^How often", [["How often you go to the gym?","How often do you go to the gym?","câu hỏi thiếu trợ động từ do"]]],
+    ["^How far is it", [["How far is from here to the station?","How far is it from here to the station?","thiếu chủ ngữ giả «it»"]]],
+    ["^How soon", [["How soon you can finish?","How soon can you finish?","câu hỏi: đưa can lên trước chủ ngữ"]]],
+    ["^How come", [["How come did you leave early?","How come you left early?","How come + S + V: KHÔNG đảo trợ động từ"]]],
+    ["^How on earth", [["How on earth you did it?","How on earth did you do it?","sau how on earth vẫn đảo trợ động từ như câu hỏi thường"]]],
+
+    ["^be supposed to", [["You are suppose to wear a helmet.","You are supposed to wear a helmet.","be supposed to (có -d)"]]],
+    ["^be allowed to", [["We are not allowed park here.","We are not allowed to park here.","be allowed TO + V"]]],
+
+    ["^I think \\(that\\)", [["I think so he is right.","I think he is right.","không thêm «so» trước mệnh đề sau think"]]],
+    ["^As far as I.m concerned", [["As far as I concerned, it is fine.","As far as I'm concerned, it is fine.","thiếu am: as far as I AM concerned"]]],
+    ["^I couldn.t agree more", [["I couldn't agree you more.","I couldn't agree more.","agree không có tân ngữ trực tiếp; muốn nêu người thì agree WITH you"]]],
+    ["^I.m afraid \\(that\\)", [["I am afraid that I cannot to help you.","I am afraid that I cannot help you.","sau cannot dùng V nguyên mẫu, không có to"]]],
+    ["^That.s true, but", [["That true, but it is expensive.","That's true, but it is expensive.","thiếu động từ: That's = That is"]]],
+    ["^It depends on", [["It depends of the weather.","It depends on the weather.","depend ON (không phải of)"]]],
+    ["^It seems \\(that\\)", [["He seems being tired.","He seems to be tired.","S + seem(s) + to V, không + V-ing"]]],
+    ["^To be honest", [["To honest, I like it.","To be honest, I like it.","thiếu «be»: To be honest"]]],
+    ["^I.m not sure if", [["I'm not sure if will he come.","I'm not sure if he will come.","sau if / whether dùng trật tự khẳng định S + V"]]],
+    ["^How do you like", [["How do you like to the new office?","How do you like the new office?","like là động từ có tân ngữ trực tiếp, không có to"]]],
+    ["^It.s amazing / surprising", [["It's amazing how fast does he learn.","It's amazing how fast he learns.","mệnh đề sau how giữ trật tự khẳng định, không đảo"]]],
+
+    ["^have / has been \\+ V-ing", [["She has been work here for two years.","She has been working here for two years.","have / has been + V-ING"]]],
+    ["^It.s the first time", [["It is the first time I have see her.","It is the first time I have seen her.","have + V3 (seen), không dùng V nguyên mẫu"]]],
+    ["^be about to", [["The train is about to leaving.","The train is about to leave.","be about TO + V nguyên mẫu"]]],
+    ["^Did \\+ S \\+ V", [["Did you went to school yesterday?","Did you go to school yesterday?","sau Did dùng V nguyên mẫu (go)"]]],
+    ["^How long ago", [["How long ago did you moved here?","How long ago did you move here?","sau did dùng V nguyên mẫu (move)"]]],
+
+    ["^make \\+ sth \\+ come true", [["I want to make my dream to come true.","I want to make my dream come true.","make + O + V nguyên mẫu, không có to"]]],
+    ["^make \\+ sb / sth \\+ adj", [["The news made me happily.","The news made me happy.","sau make + O dùng TÍNH TỪ, không dùng trạng từ"]]],
+    ["^have / get \\+ sth \\+ V3", [["I need to get my car repair.","I need to get my car repaired.","get + vật + V3 (xe «được sửa»)"]]],
+    ["^help \\+ sb", [["She helped me to carrying the box.","She helped me carry the box.","help + sb + (to) V nguyên mẫu, không dùng V-ing"]]],
+
+    ["^so \\(\\+ kết quả\\)", [["I was very tired, so because I went to bed.","I was very tired, so I went to bed.","so (chỉ kết quả) không đi cùng because"]]],
+    ["^so that", [["I study hard so that I can to pass.","I study hard so that I can pass.","sau can dùng V nguyên mẫu, không có to"]]],
+    ["^\\(in order\\) to", [["I called for ask about the price.","I called to ask about the price.","chỉ mục đích dùng to + V, không dùng for + V"]]],
+    ["^but / however", [["I like it, however it is too expensive.","I like it, but it is too expensive.","however là trạng từ nối: đứng sau dấu chấm («. However, …»), không nối hai mệnh đề chỉ bằng dấu phẩy"]]],
+    ["^not only", [["She not only speaks English but also speaking French.","She not only speaks English but also speaks French.","hai vế sau not only / but also phải cùng dạng (speaks … speaks)"]]],
+    ["^The \\+ so sánh hơn", [["The more you practice, the more good you become.","The more you practice, the better you become.","good → better (so sánh hơn bất quy tắc)"]]],
+    ["^instead of", [["I drank tea instead of drink coffee.","I drank tea instead of drinking coffee.","sau instead of dùng N hoặc V-ing"]]],
+    ["^\\(…\\), and in any case", [["And in any case, is it too late.","And in any case, it is too late.","sau in any case là mệnh đề khẳng định bình thường (S + V)"]]],
+
+    ["^I wish \\+ S \\+ had", [["I wish I have gone there.","I wish I had gone there.","tiếc nuối chuyện quá khứ: wish + had + V3"]]],
+    ["^as long as", [["As long as it will be sunny, we will go.","As long as it is sunny, we will go.","mệnh đề điều kiện / thời gian dùng hiện tại, không dùng will"]]],
+    ["^in case \\+ S", [["Take an umbrella in case it will rain.","Take an umbrella in case it rains.","sau in case dùng hiện tại, không dùng will"]]],
+    ["^when / as soon as", [["I will call you as soon as I will arrive.","I will call you as soon as I arrive.","sau as soon as dùng hiện tại, không dùng will"]]],
+    ["^If \\+ S \\+ V \\(hiện tại\\)", [["If you heat water, it is boiling.","If you heat water, it boils.","sự thật luôn đúng: hiện tại đơn ở CẢ hai vế"]]],
+    ["^in case of", [["In case of you are late, call me.","In case of delay, call me.","in case OF + danh từ; muốn dùng mệnh đề thì in case + S + V"]]],
+    ["^\\(just\\) in case", [["I took a map in case of I got lost.","I took a map in case I got lost.","in case OF + N; in case + S + V"]]],
+    ["^in the event of", [["In the event of that it rains, we stay home.","In the event that it rains, we stay home.","in the event THAT + S + V (không «of that»)"]]],
+    ["^on the off chance", [["I went there on the off chance that to see him.","I went there on the off chance that he might be there.","that + mệnh đề (S + V), không that + to V"]]],
+    ["^provided", [["Provided you will pay, we will deliver.","Provided you pay, we will deliver.","sau provided (that) dùng hiện tại, không dùng will"]]],
+    ["^In that case", [["In that case, I will to wait.","In that case, I will wait.","sau will dùng V nguyên mẫu, không có to"]]],
+    ["^If that is the case", [["If that is case, we should stop.","If that is the case, we should stop.","thiếu mạo từ the: the case"]]]
+  ];
+  var n = 0;
+  E.forEach(function(row){
+    var re = new RegExp(row[0]), hits = (window.CAU_TRUC || []).filter(function(c){ return re.test(c.f) && !c.err; });
+    if(hits.length !== 1){ if(typeof console !== 'undefined') console.warn('CAU_TRUC err (đợt 2): khuôn «' + row[0] + '» khớp ' + hits.length + ' cấu trúc chưa có err'); return; }
+    hits[0].err = row[1]; n++;
+  });
+  window.CAU_TRUC_ERR_COUNT = (window.CAU_TRUC_ERR_COUNT || 0) + n;
+})();
+
+(function(){
+  var E = [
+    ["^be afraid of / worried about", [["I am afraid of to fly.","I am afraid of flying.","sau giới từ (of / about) dùng V-ing, không dùng to V"]]],
+    ["^It.s no use", [["It's no use to cry.","It's no use crying.","chuẩn dùng V-ING sau It's no use / no good"]]],
+    ["^no matter what", [["No matter what is he says, I will go.","No matter what he says, I will go.","no matter what + S + V: không đảo, không thêm is"]]],
+    ["^remember / forget \\+ to V", [["I remember to lock the door last night.","I remember locking the door last night.","nhớ chuyện ĐÃ làm → remember + V-ing; remember to V = nhớ là PHẢI làm"]]],
+    ["^stop \\+ V-ing", [["I stopped to smoking.","I stopped smoking.","bỏ hẳn việc đó → stop + V-ing (stop to V = dừng lại để làm việc khác)"]]],
+    ["^So \\+ trợ động từ", [["I like tea, and so like she.","I like tea, and so does she.","So + trợ động từ + S (does), không lặp lại động từ chính"]]],
+    ["^something / anything", [["I want something eating.","I want something to eat.","something / anything + to V (không dùng V-ing)"]]],
+    ["^How \\+ adj / adv", [["How beautiful is the view!","How beautiful the view is!","câu cảm thán: How + adj + S + V, không đảo"]]],
+    ["^how \\+ S \\+ V", [["Please explain how does it work.","Please explain how it works.","mệnh đề danh từ: how + S + V, không đảo trợ động từ"]]],
+    ["^know how to", [["I know how to swimming.","I know how to swim.","how to + V nguyên mẫu"]]],
+    ["^however \\+ adj", [["However hard is it, I will try.","However hard it is, I will try.","however + adj + S + V (không đảo)"]]],
+    ["^How dare you", [["How dare you to say that!","How dare you say that!","How dare you + V nguyên mẫu, không có to"]]],
+    ["^This is how", [["This is how do I learn English.","This is how I learn English.","how + S + V, không đảo trợ động từ"]]],
+    ["^in the case of", [["In the case of you are late, call me.","In the case of a delay, call me.","in the case OF + danh từ (không + mệnh đề)"]]],
+    ["^in this case / in each case", [["In his case, he need more time.","In his case, he needs more time.","chủ ngữ ngôi thứ ba số ít → needs"]]],
+
+    ["^get \\+ N", [["She gets a letter yesterday.","She got a letter yesterday.","yesterday → quá khứ: got"]]],
+    ["^get \\+ adj", [["It is getting darkly.","It is getting dark.","get + TÍNH TỪ (chỉ sự thay đổi trạng thái), không dùng trạng từ"]]],
+    ["^get to \\+ nơi chốn", [["I got to home at six.","I got home at six.","get home / here / there: không có to"]]],
+    ["^get \\+ V3", [["They got marry last year.","They got married last year.","get + V3 (married)"]]],
+    ["^get to \\+ V", [["I never get to went abroad.","I never get to go abroad.","get to + V nguyên mẫu"]]],
+    ["^get it", [["Sorry, I don't get.","Sorry, I don't get it.","get = hiểu: cần tân ngữ (it / the point)"]]],
+    ["^get up / get on", [["I got up to the bed at seven.","I got out of bed at seven.","get out OF bed (hoặc get up); không có «up to the bed»"]]],
+    ["^get along", [["I get along my boss well.","I get along with my boss well.","get along WITH sb"]]],
+    ["^get over", [["She is getting over of the flu.","She is getting over the flu.","get over + N: không có of"]]],
+    ["^get back to sb", [["I will get back you tomorrow.","I will get back to you tomorrow.","get back TO sb"]]],
+    ["^get ready", [["I am getting ready to the party.","I am getting ready for the party.","get ready FOR + N"]]],
+    ["^have got", [["I have got to going.","I have got to go.","have got to + V nguyên mẫu"]]],
+
+    ["^take a \\+ N", [["I want to do a break.","I want to take a break.","collocation: take a break (không dùng do)"]]],
+    ["^take \\+ phương tiện", [["I take the bus by work.","I take the bus to work.","take the bus TO + nơi"]]],
+    ["^take \\+ sb / sth \\+ to", [["I take my kids at school every day.","I take my kids to school every day.","take sb TO + nơi"]]],
+    ["^Take your time", [["Take you time.","Take your time.","tính từ sở hữu your, không phải you"]]],
+    ["^take care of", [["She takes care about the baby.","She takes care of the baby.","take care OF"]]],
+    ["^take part in", [["He took part at the meeting.","He took part in the meeting.","take part IN"]]],
+    ["^take off", [["The plane is taking out now.","The plane is taking off now.","máy bay cất cánh: take OFF"]]],
+    ["^take up", [["She took up to swim last year.","She took up swimming last year.","take up + N / V-ing"]]],
+    ["^take out / take away", [["Take away me from here.","Take me away from here.","đại từ (me) đứng GIỮA take và away"]]],
+    ["^take over / take on", [["He took over of the project.","He took over the project.","take over + N: không có of"]]],
+    ["^take advantage of", [["Take advantage the sale.","Take advantage of the sale.","take advantage OF"]]],
+    ["^take \\+ sth \\+ into account", [["We must take it in account.","We must take it into account.","take sth INTO account"]]],
+    ["^take action", [["We must do action now.","We must take action now.","collocation: take action (không dùng do)"]]],
+
+    ["^make money / make a living", [["He does money from tutoring.","He makes money from tutoring.","collocation: make money (không dùng do)"]]],
+    ["^make friends", [["I made friend with her.","I made friends with her.","make FRIENDS (số nhiều) WITH sb"]]],
+    ["^make a difference", [["Your help made a different.","Your help made a difference.","difference là danh từ; different là tính từ"]]],
+    ["^make up one", [["I can't make up my minds.","I can't make up my mind.","mind: số ít"]]],
+    ["^make it", [["I can't make to the meeting.","I can't make it to the meeting.","make IT (to …) = kịp / đến được"]]],
+    ["^make sure", [["Make sure to you lock the door.","Make sure you lock the door.","make sure (that) + S + V (hoặc make sure to + V khi cùng chủ ngữ)"]]],
+    ["^make up for", [["I will make up it for the delay.","I will make up for the delay.","make up FOR + N: không chen it vào giữa"]]],
+    ["^make a \\+ N", [["I want to do a reservation.","I want to make a reservation.","collocation: make a reservation"]]],
+    ["^make the most of", [["Make most of your time.","Make the most of your time.","make THE most of"]]],
+    ["^be made of", [["The table is made by wood.","The table is made of wood.","chất liệu: made OF; made BY = do ai làm ra"]]],
+
+    ["^look like", [["It looks like to rain.","It looks like it will rain.","look like + N hoặc mệnh đề, không + to V"]]],
+    ["^look at", [["Look to the board.","Look at the board.","look AT"]]],
+    ["^look after", [["She looks after to her mother.","She looks after her mother.","look after + tân ngữ, không có to"]]],
+    ["^look up \\+ N", [["I looked up it.","I looked it up.","đại từ đứng GIỮA: look it up"]]],
+    ["^look out", [["Look at! A car is coming!","Look out! A car is coming!","cảnh báo nguy hiểm: Look OUT! (Look at cần có tân ngữ)"]]],
+    ["^look into", [["The police are looking into of the case.","The police are looking into the case.","look into + N: không có of"]]],
+    ["^look through / look over", [["Please look through to the report.","Please look through the report.","look through + N: không có to"]]],
+    ["^look up to sb", [["I look up to at my father.","I look up to my father.","look up TO sb: không thêm at"]]],
+    ["^look around", [["She looked back at to me.","She looked back at me.","look back AT sb"]]],
+    ["^have / take a look", [["Let me have a look to it.","Let me have a look at it.","a look AT"]]],
+
+    ["^Do you want A or B", [["Do you want tea, coffee, or?","Do you want tea or coffee?","giữa hai lựa chọn đặt or, không để or ở cuối câu (dùng and thì nghĩa là muốn CẢ HAI)"]]],
+    ["^What time is / does", [["What time the train leaves?","What time does the train leave?","câu hỏi cần does; sau does dùng V nguyên mẫu"]]],
+    ["^How much is / are", [["How much are this?","How much is this?","this (số ít) → is"]]],
+    ["^go straight", [["Go straight and turn to left.","Go straight and turn left.","turn left / turn right không cần to; nếu giữ to thì phải có the (turn to the left)"]]],
+    ["^Have a \\+ adj", [["Have a nicely day!","Have a nice day!","Have a + TÍNH TỪ + danh từ"]]],
+    ["^That will be", [["That will be of ten dollars.","That will be ten dollars.","That will be + số tiền, không có of"]]],
+    ["^drop \\+ sb", [["Can you drop me in the airport?","Can you drop me off at the airport?","drop sb off AT + địa điểm"]]],
+    ["^drop \\+ sth", [["I will drop off at the package.","I will drop off the package at the office.","drop off + N rồi mới đến at + nơi"]]],
+
+    ["^be ready to", [["I am ready for go.","I am ready to go.","be ready TO + V (ready FOR + N)"]]]
+  ];
+  var n = 0;
+  E.forEach(function(row){
+    var re = new RegExp(row[0]), hits = (window.CAU_TRUC || []).filter(function(c){ return re.test(c.f) && !c.err; });
+    if(hits.length !== 1){ if(typeof console !== 'undefined') console.warn('CAU_TRUC err (đợt 3): khuôn «' + row[0] + '» khớp ' + hits.length + ' cấu trúc chưa có err'); return; }
+    hits[0].err = row[1]; n++;
+  });
+  window.CAU_TRUC_ERR_COUNT = (window.CAU_TRUC_ERR_COUNT || 0) + n;
+})();
+
+(function(){
+  var E = [
+    ["^say / tell / talk", [["He said me that he was late.","He told me that he was late.","say không đi với tân ngữ chỉ người; tell + sb + that …"]]],
+    ["^see / look \\(at\\)", [["I am listening the music.","I am listening to the music.","listen TO + N (hear thì không cần to)"]]],
+    ["^take / bring / get", [["Please take your laptop here tomorrow.","Please bring your laptop here tomorrow.","mang TỚI chỗ người nói → bring; take = mang đi nơi khác"]]],
+    ["^eat / drink / have", [["I eat a cup of coffee every morning.","I drink a cup of coffee every morning.","đồ uống → drink (hoặc have), không dùng eat"]]],
+    ["^own / have", [["I am having a car.","I have a car.","have (sở hữu) là động từ trạng thái, không dùng thì tiếp diễn"]]],
+    ["^spend / save / waste", [["I spent two hours to do homework.","I spent two hours doing homework.","spend + thời gian + V-ing"]]],
+    ["^make money / earn money", [["He did a lot of money last year.","He earned a lot of money last year.","tiền kiếm được: earn / make money, không dùng do"]]],
+    ["^attend / join", [["I attended in the meeting.","I attended the meeting.","attend + N, không có giới từ in"]]],
+    ["^hold / organize / host", [["We will make a party next week.","We will hold a party next week.","tổ chức sự kiện: hold / organize / host, không dùng make"]]],
+    ["^leave \\(– left", [["I leaved home at seven.","I left home at seven.","leave – left – left (bất quy tắc)"]]],
+    ["^go back / come back", [["I will return back to Hanoi.","I will return to Hanoi.","return đã có nghĩa «quay lại» nên thêm back là dư (văn nói vẫn gặp; văn trang trọng bỏ back — chưa đối chiếu Cambridge)"]]],
+    ["^clean / clean up", [["Please clean the up table.","Please clean up the table.","clean up là cụm động từ: không chen the vào giữa clean và up"]]],
+    ["^work in / at / as", [["She works like a teacher.","She works as a teacher.","nghề nghiệp: work AS; like = giống như"]]],
+    ["^come over / go over", [["Please go over to here.","Please come over here.","về phía người nói (here) → come; go = đi ra xa"]]],
+    ["^day off / off day", [["I will take a off day on Monday.","I will take a day off on Monday.","a day OFF (nghỉ phép): day đứng trước off"]]],
+    ["^cheap / inexpensive", [["We watched a movie each other.","We watched a movie together.","together = cùng nhau; each other là tân ngữ (lẫn nhau)"]]],
+    ["^treat sb to sth", [["She treated to me a coffee.","She treated me to a coffee.","treat sb TO sth"]]],
+    ["^lie \\(nói dối\\)", [["I lied on the sofa yesterday.","I lay on the sofa yesterday.","lie (nằm) – lay – lain; lied là của lie (nói dối)"]]],
+    ["^be asleep", [["I fell sleep at ten.","I fell asleep at ten.","fall ASLEEP (asleep là tính từ)"]]],
+    ["^forget / remember \\+ to V", [["I will never forget to see the Eiffel Tower in 2019.","I will never forget seeing the Eiffel Tower in 2019.","nhớ / quên chuyện ĐÃ xảy ra → V-ing"]]],
+    ["^recognize", [["I realized his voice at once.","I recognized his voice at once.","nhận ra bằng giác quan (giọng, mặt) → recognize; realize = ngộ ra, hiểu ra"]]],
+    ["^have a headache", [["I have a pain head.","I have a headache.","đau đầu = headache (một từ), không phải pain head"]]],
+    ["^take \\(chủ động\\)", [["I have a letter from Mai yesterday.","I got a letter from Mai yesterday.","có yesterday → quá khứ; nhận được thư = got"]]],
+    ["^spend \\+ time", [["It takes me three hours for finish.","It takes me three hours to finish.","It takes + (sb) + thời gian + TO + V"]]],
+    ["^take a break / take a rest", [["I want to do a rest.","I want to take a rest.","collocation: take a rest / have a rest, không dùng do"]]],
+    ["^eat / bite / chew", [["She bited an apple.","She bit an apple.","bite – bit – bitten (bất quy tắc)"]]],
+    ["^receive / obtain / gain", [["He gained on weight last year.","He gained weight last year.","gain weight (không có on)"]]],
+    ["^book / reserve", [["I want to make a book for tonight.","I want to book a table for tonight.","đặt chỗ: book (động từ) hoặc make a reservation, không «make a book»"]]],
+    ["^single \\(one-way\\)", [["I want a one-way tickets to Hue.","I want a one-way ticket to Hue.","a + ticket (số ít)"]]],
+    ["^for here / to go", [["Is it for here or to take?","Is it for here or to go?","cụm cố định: for here or to go"]]],
+    ["^try to \\+ V  vs", [["I tried knock on the door, but nobody answered.","I tried knocking on the door, but nobody answered.","thử làm gì → try + V-ing; try to V = cố gắng"]]],
+    ["^deposit / refund", [["I want a refund my ticket.","I want a refund for my ticket.","a refund FOR + vật"]]]
+  ];
+  var n = 0;
+  E.forEach(function(row){
+    var re = new RegExp(row[0]), hits = (window.CAU_TRUC || []).filter(function(c){ return re.test(c.f) && !c.err; });
+    if(hits.length !== 1){ if(typeof console !== 'undefined') console.warn('CAU_TRUC err (đợt 4): khuôn «' + row[0] + '» khớp ' + hits.length + ' cấu trúc chưa có err'); return; }
+    hits[0].err = row[1]; n++;
+  });
+  window.CAU_TRUC_ERR_COUNT = (window.CAU_TRUC_ERR_COUNT || 0) + n;
+})();
+
+window.CAU_TRUC.push(
+{g:"habit",lvl:"easy",f:"keep + V-ing",vn:"cứ / liên tục làm gì (không dừng; làm đi làm lại)",tip:"Cambridge (tóm tắt): keep doing sth = tiếp tục làm, hoặc hay làm đi làm lại (B1). Sau keep dùng V-ing, KHÔNG dùng to V. keep on + V-ing thường nhấn mạnh sự dai dẳng hơn (chưa đối chiếu).",ex:[
+["I **keep forgetting** my password.","Tôi cứ quên mật khẩu của mình.","s"],
+["Why do you **keep asking** me the same question?","Sao bạn cứ hỏi tôi cùng một câu?","s"],
+["Please **keep walking**; don't stop here.","Hãy cứ đi tiếp; đừng dừng ở đây.","s"],
+["She **keeps telling** me to relax.","Cô ấy cứ bảo tôi thư giãn.","s"],
+["He **kept talking** during the film.","Anh ấy cứ nói chuyện suốt bộ phim.","s"],
+["Just **keep going**; you're almost there.","Cứ tiếp tục đi; bạn sắp tới rồi.","s"],
+["Prices **keep rising** every year.","Giá cứ tăng mỗi năm.","w"],
+["Customers **keep complaining** about the delays.","Khách hàng cứ phàn nàn về sự chậm trễ.","w"],
+["The company **kept investing** in new technology.","Công ty vẫn tiếp tục đầu tư vào công nghệ mới.","w"],
+["The staff **kept working** despite the heat.","Nhân viên vẫn tiếp tục làm việc bất chấp cái nóng.","w"]],
+err:[["I keep to forget my keys.","I keep forgetting my keys.","sau keep dùng V-ing, không dùng to V"]]},
+
+{g:"misc",lvl:"easy",f:"keep + (sb / sth) + adj",vn:"giữ cho (ai / cái gì) ở trạng thái nào",tip:"Cambridge (tóm tắt): keep (sb / sth) awake, clean, safe… = làm cho ai / cái gì giữ nguyên một trạng thái. Sau tân ngữ dùng TÍNH TỪ (hoặc quá khứ phân từ: closed, motivated), không dùng to be.",ex:[
+["Please **keep the door closed**.","Làm ơn giữ cửa đóng.","s"],
+["Coffee **keeps me awake**.","Cà phê làm tôi tỉnh táo.","s"],
+["**Keep warm**; it's cold outside.","Hãy giữ ấm; ngoài trời lạnh.","s"],
+["Can you **keep the kids quiet**?","Bạn giữ cho bọn trẻ yên lặng được không?","s"],
+["He **kept silent** all evening.","Anh ấy im lặng suốt buổi tối.","s"],
+["I **keep my room clean**.","Tôi giữ phòng mình sạch sẽ.","s"],
+["Regular exercise **keeps you healthy**.","Tập thể dục đều đặn giúp bạn khỏe mạnh.","w"],
+["The system **keeps customer data safe**.","Hệ thống giữ an toàn dữ liệu khách hàng.","w"],
+["Please **keep the meeting room tidy**.","Vui lòng giữ phòng họp gọn gàng.","w"],
+["Good managers **keep their staff motivated**.","Quản lý giỏi giữ cho nhân viên có động lực.","w"]],
+err:[["Coffee keeps me to be awake.","Coffee keeps me awake.","keep + tân ngữ + tính từ (không thêm to be)"]]},
+
+{g:"misc",lvl:"easy",f:"keep + sth + in / on / under / out of + nơi chốn",vn:"cất, để (đồ) ở chỗ nào",tip:"Cambridge (tóm tắt): keep sth in / on… = luôn để vật ở một chỗ cố định (I keep the keys in the drawer). Giữ thật lâu / không trả lại: keep sth (I kept every letter he sent).",ex:[
+["I **keep my keys in** the drawer.","Tôi để chìa khóa trong ngăn kéo.","s"],
+["Where do you **keep the sugar**?","Bạn để đường ở đâu?","s"],
+["We **keep the milk in** the fridge.","Chúng tôi để sữa trong tủ lạnh.","s"],
+["**Keep this medicine out of** reach of children.","Hãy để thuốc này ngoài tầm với của trẻ em.","s"],
+["She **keeps a spare key under** the pot.","Cô ấy để chìa khóa dự phòng dưới chậu cây.","s"],
+["I **keep my phone on** the desk.","Tôi để điện thoại trên bàn.","s"],
+["Please **keep valuables in** the hotel safe.","Vui lòng để đồ có giá trị trong két của khách sạn.","w"],
+["Food should be **kept in** a cool, dry place.","Thực phẩm nên được cất ở nơi khô ráo, mát mẻ.","w"],
+["Employees must **keep documents in** a locked cabinet.","Nhân viên phải cất tài liệu trong tủ có khóa.","w"],
+["Staff **keep the keys on** a hook behind the desk.","Nhân viên để chìa khóa trên một cái móc sau quầy.","w"]],
+err:[["I keep my keys at the drawer.","I keep my keys in the drawer.","trong ngăn kéo (vật chứa) → in the drawer"]]},
+
+{g:"misc",lvl:"med",f:"be / get / run low on + N",vn:"sắp hết, còn rất ít (một thứ)",tip:"Cambridge (tóm tắt): be / get / run low (on sth) = gần dùng hết nguồn cung (running low on milk; the batteries are running low). Sau low dùng ON (không phải of). So sánh (phần tự soạn, chưa đối chiếu): run low / run short = còn ít · run out of = hết sạch.",ex:[
+["We are **running low on** milk.","Nhà mình sắp hết sữa.","s"],
+["My phone battery is **getting low**.","Pin điện thoại của tôi sắp hết.","s"],
+["I'm **running low on** cash.","Tôi sắp hết tiền mặt.","s"],
+["The car is **low on** petrol.","Xe sắp hết xăng.","s"],
+["We're **getting low on** rice; can you buy some?","Nhà sắp hết gạo; bạn mua giúp ít nhé?","s"],
+["The printer is **running low on** ink.","Máy in sắp hết mực.","s"],
+["The hospital is **running low on** medical supplies.","Bệnh viện sắp hết vật tư y tế.","w"],
+["Stocks of fuel are **running low** in the region.","Nguồn dự trữ nhiên liệu trong vùng đang sắp cạn.","w"],
+["The company is **running low on** cash and needs new funding.","Công ty sắp hết tiền mặt và cần vốn mới.","w"],
+["Supplies **ran low** before the end of the month.","Nguồn cung sắp hết trước cuối tháng.","w"]],
+err:[["We are running low of milk.","We are running low on milk.","run low ON + danh từ (không dùng of)"]]},
+
+{g:"misc",lvl:"easy",f:"run out of + N",vn:"hết, cạn (không còn gì)",tip:"Cambridge (tóm tắt): run out (of sth) = dùng / bán hết để không còn gì (B1): I've run out of milk / money / ideas / patience; time is running out. Sau run out of là DANH TỪ. Khác run low (còn rất ít).",ex:[
+["We've **run out of** milk.","Nhà mình hết sữa rồi.","s"],
+["I'm going to **run out of** time.","Tôi sắp hết thời gian.","s"],
+["He **ran out of** patience.","Anh ấy hết kiên nhẫn.","s"],
+["Oh no, we **ran out of** rice!","Ôi, nhà hết gạo rồi!","s"],
+["Don't **run out of** battery before you arrive.","Đừng để hết pin trước khi bạn đến nơi.","s"],
+["I've **run out of** ideas.","Tôi hết ý tưởng rồi.","s"],
+["The company **ran out of** money before the project ended.","Công ty hết tiền trước khi dự án kết thúc.","w"],
+["The shop **ran out of** stock within an hour.","Cửa hàng hết hàng trong vòng một giờ.","w"],
+["Many countries may **run out of** clean water.","Nhiều nước có thể cạn nguồn nước sạch.","w"],
+["Small shops may **run out of** storage space if they stock too much.","Các cửa hàng nhỏ có thể hết chỗ chứa hàng nếu nhập quá nhiều.","w"]],
+err:[["We ran out milk.","We ran out of milk.","run out OF + danh từ (thiếu of)"]]},
+
+{g:"reason",lvl:"med",f:"in order not to + V",vn:"để không (làm gì)",tip:"Cambridge (tóm tắt): in order to + V (trang trọng, hay dùng khi viết); phủ định: in order NOT to + V (not đứng trước to). (Phần tự soạn, chưa đối chiếu:) để chỉ MỤC ĐÍCH của hành động (cùng chủ ngữ) dùng (in order) to + V, không dùng for + V-ing (for + V-ing dùng cho công dụng của đồ vật: a knife is for cutting). Xem thêm thẻ «(in order) to + V».",ex:[
+["I wrote it down **in order not to** forget.","Tôi ghi lại để khỏi quên.","s"],
+["She spoke quietly **in order not to** wake the baby.","Cô ấy nói nhỏ để không đánh thức em bé.","s"],
+["We left early **in order not to** miss the train.","Chúng tôi đi sớm để không lỡ chuyến tàu.","s"],
+["He wore a mask **in order not to** catch a cold.","Anh ấy đeo khẩu trang để không bị cảm.","s"],
+["I set two alarms **in order not to** oversleep.","Tôi hẹn hai báo thức để không ngủ quên.","s"],
+["Park here **in order not to** block the entrance.","Hãy đỗ ở đây để không chắn lối vào.","s"],
+["Staff must lock the door **in order not to** lose any equipment.","Nhân viên phải khóa cửa để không mất thiết bị.","w"],
+["The company cut costs **in order not to** lay off workers.","Công ty cắt giảm chi phí để không phải sa thải công nhân.","w"],
+["Passengers should arrive early **in order not to** delay the flight.","Hành khách nên đến sớm để không làm chậm chuyến bay.","w"],
+["We sent the report early **in order not to** miss the deadline.","Chúng tôi gửi báo cáo sớm để không trễ hạn.","w"]],
+err:[["She left early in order for avoid traffic.","She left early in order to avoid traffic.","in order TO + V (không dùng for + V)"]]},
+
+{g:"misc",lvl:"easy",f:"split / divide + sth + into + N",vn:"chia (cái gì) thành (các phần, nhóm)",tip:"Cambridge (tóm tắt): split / divide = tách thành hai hay nhiều phần hoặc nhóm; mẫu split / divide sth into sth. Cambridge KHÔNG nói «bằng nhau» hay «khác nhau» là khác biệt giữa hai động từ: muốn nói bằng nhau thì thêm equal (into equal parts) hoặc dùng divide / split sth down the middle (chia đôi). split còn nghĩa chia nhau tiền (split the bill); divide còn là phép chia trong toán.",ex:[
+["Let's **split into** two teams.","Mình chia thành hai đội nhé.","s"],
+["The teacher **divided the class into** three groups.","Cô giáo chia lớp thành ba nhóm.","s"],
+["**Divide the cake into** six equal parts.","Hãy chia chiếc bánh thành sáu phần bằng nhau.","s"],
+["The bill was **split into** three.","Hóa đơn được chia làm ba.","s"],
+["The book is **divided into** ten chapters.","Cuốn sách được chia thành mười chương.","s"],
+["Can we **split up into** pairs?","Mình chia thành từng cặp được không?","s"],
+["The country is **divided into** several regions.","Đất nước được chia thành nhiều vùng.","w"],
+["The company was **split into** three smaller divisions.","Công ty được tách thành ba bộ phận nhỏ hơn.","w"],
+["Participants will be **divided into** small discussion groups.","Người tham dự sẽ được chia thành các nhóm thảo luận nhỏ.","w"],
+["The report is **split into** two sections: costs and results.","Báo cáo được chia thành hai phần: chi phí và kết quả.","w"]],
+err:[["The teacher divided the class to three groups.","The teacher divided the class into three groups.","chia THÀNH các nhóm → into (không dùng to)"]]}
+);
+
+window.CAU_TRUC.push(
+{g:"confuse",lvl:"easy",f:"a workout (n)  ·  work out (v)",vn:"workout viết LIỀN = danh từ (một buổi tập); work out viết RỜI = cụm động từ (đi tập)",tip:"Cambridge (tóm tắt): workout là danh từ ĐẾM ĐƯỢC (B1) = một buổi tập thể dục; work out là cụm động từ = tập luyện để cơ thể khỏe / đẹp hơn (B1). Cách nhận biết:\n- Sau a / my / this / the / each → workout (một chữ, danh từ).\n- Sau chủ ngữ, trợ động từ hoặc to (I / she / do / will / to) → work out (hai chữ, động từ).\n- Chia động từ: work out – worked out – working out; danh từ số nhiều: workouts.\n- work out còn nghĩa khác (tìm ra giải pháp, mọi việc ổn) — xem thẻ «work in / at / as / for / on / out».\nChưa đối chiếu Cambridge: workout đứng trước danh từ khác (workout plan, workout clothes).",ex:[
+["I did a 30-minute **workout** this morning.","Sáng nay mình tập một buổi 30 phút.","s"],
+["I **work out** at the gym every evening.","Tối nào mình cũng tập ở phòng gym.","s"],
+["That was a hard **workout**!","Buổi tập đó nặng thật!","s"],
+["Do you **work out** in the morning or at night?","Bạn tập vào buổi sáng hay buổi tối?","s"],
+["She **works out** before breakfast.","Cô ấy tập trước bữa sáng.","s"],
+["I need a good **workout** after sitting all day.","Ngồi cả ngày xong mình cần một buổi tập ra trò.","s"],
+["A short **workout** can improve your mood.","Một buổi tập ngắn có thể cải thiện tâm trạng.","w"],
+["He **works out** four times a week to stay fit.","Anh ấy tập bốn buổi một tuần để giữ dáng.","w"],
+["The gym offers a free **workout** plan for new members.","Phòng gym tặng giáo án tập miễn phí cho hội viên mới.","w"],
+["Many people **work out** at home instead of joining a gym.","Nhiều người tập ở nhà thay vì đăng ký phòng gym.","w"],
+["Each **workout** includes a warm-up and a cool-down.","Mỗi buổi tập gồm khởi động và thả lỏng.","w"]],
+err:[["I do a work out every morning.","I do a workout every morning.","sau a là danh từ → workout viết liền"],["I workout three times a week.","I work out three times a week.","động từ → work out viết rời"]]},
+
+{g:"confuse",lvl:"med",f:"do / get / take exercise  ·  have a workout  ·  exercise (v)",vn:"exercise = vận động nói chung (không đếm được); a workout = một buổi tập cụ thể",tip:"Cambridge (tóm tắt): exercise nghĩa «hoạt động giữ cơ thể khỏe» là [C hoặc U]; nói chung thì không đếm được (get some exercise, do exercise); take exercise chủ yếu Anh–Anh; bài tập cụ thể thì đếm được (do stomach exercises). workout = một buổi tập (a workout, two workouts).\n- Nói chung: do / get / take exercise (không có a / an, không thêm s, much không phải many).\n- Một buổi cụ thể: have / do / finish a workout (cũng gặp get a good workout — chưa đối chiếu).\n- Động từ: exercise (Do you exercise?) hoặc work out; workout chỉ là danh từ.\nBảng so sánh (từ ảnh của học viên, tóm tắt máy, CHƯA đối chiếu Cambridge):\n- Phạm vi: exercise rộng (đi bộ, bơi, yoga, làm vườn…); workout hẹp hơn, là một buổi có cấu trúc (khởi động · bài chính · giãn cơ).\n- Sắc thái: exercise trung tính, hay gặp ở y tế / sức khỏe; workout đời thường, hay dùng trong thể hình, thể thao.",ex:[
+["I try to **get some exercise** every day.","Mình cố gắng vận động một chút mỗi ngày.","s"],
+["Regular **exercise** helps me sleep better.","Tập thể dục đều đặn giúp mình ngủ ngon hơn.","s"],
+["Do you **do any exercise**?","Bạn có tập thể dục gì không?","s"],
+["I had a really good **workout** today.","Hôm nay mình có một buổi tập rất tốt.","s"],
+["I **exercise** for twenty minutes before work.","Mình tập thể dục hai mươi phút trước giờ làm.","s"],
+["I'm too tired to **do a workout** tonight.","Tối nay mình mệt quá, không tập nổi.","s"],
+["The doctor said he should **take more exercise**.","Bác sĩ bảo anh ấy nên vận động nhiều hơn.","w"],
+["Regular **exercise** lowers stress and improves sleep.","Tập thể dục đều đặn giảm căng thẳng và cải thiện giấc ngủ.","w"],
+["Walking and swimming are gentle forms of **exercise**.","Đi bộ và bơi là những hình thức vận động nhẹ nhàng.","w"],
+["A good **workout** usually includes a warm-up, the main exercises and a cool-down.","Một buổi tập tốt thường gồm khởi động, bài chính và thả lỏng.","w"],
+["Adults are advised to **do exercise** on most days of the week.","Người lớn được khuyên nên vận động hầu hết các ngày trong tuần.","w"]],
+err:[["I don't get many exercise.","I don't get much exercise.","exercise (vận động nói chung) không đếm được → much, không dùng many"],["I make exercise every morning.","I do exercise every morning.","exercise đi với do / get / take, không dùng make"]]},
+
+{g:"make",lvl:"easy",f:"make + sb + feel + adj",vn:"khiến ai cảm thấy… (cảm xúc, thể chất, cảm giác được đón tiếp)",tip:"Cambridge (tóm tắt): make someone feel welcome / make someone feel + tính từ (gặp trong các định nghĩa Cambridge như frighten, unnerve, invigorate). Sau feel là TÍNH TỪ (better, tired, proud, welcome), feel giữ nguyên dạng (không to, không -ing). Chủ ngữ thường là việc / vật / người gây ra cảm giác: Exercise makes me feel energetic.\n- Cảm xúc: happy · proud · nervous · guilty · homesick.\n- Thể chất: tired · sick · strong · energetic.\n- Quan hệ: welcome · comfortable · valued.\nmake me happy và make me feel happy gần nghĩa; thêm feel nhấn vào CẢM GIÁC bên trong (sắc thái này chưa đối chiếu Cambridge).",ex:[
+["Exercise **makes me feel** more energetic.","Tập thể dục làm mình thấy tràn đầy năng lượng hơn.","s"],
+["Your support **makes me feel** much better.","Sự ủng hộ của bạn làm mình thấy khá hơn nhiều.","s"],
+["That song **makes me feel** homesick.","Bài hát đó làm mình nhớ nhà.","s"],
+["Don't **make her feel** guilty.","Đừng làm cô ấy thấy có lỗi.","s"],
+["The soft music **makes me feel** relaxed.","Nhạc nhẹ làm mình thấy thư giãn.","s"],
+["What **makes you feel** so happy today?","Điều gì làm bạn vui thế hôm nay?","s"],
+["Regular training **makes you feel** stronger and more confident.","Tập luyện đều đặn làm bạn thấy khỏe và tự tin hơn.","w"],
+["Our staff **make every guest feel** welcome.","Nhân viên của chúng tôi làm mọi khách đều thấy được chào đón.","w"],
+["Too little sleep can **make you feel** irritable during the day.","Ngủ quá ít có thể làm bạn dễ cáu gắt ban ngày.","w"],
+["Positive feedback **makes employees feel** valued.","Phản hồi tích cực làm nhân viên thấy mình được coi trọng.","w"],
+["A clean, bright office **makes people feel** more comfortable.","Văn phòng sạch, sáng làm mọi người thấy thoải mái hơn.","w"]],
+err:[["Exercise makes me feeling happy.","Exercise makes me feel happy.","make + sb + feel (nguyên mẫu), không thêm -ing"],["Music makes me feel happily.","Music makes me feel happy.","sau feel dùng tính từ (happy), không dùng trạng từ"]]},
+
+{g:"ask",lvl:"easy",f:"How long does it take (sb) to get to + place (by + transport)?",vn:"Đi đến… mất bao lâu? (hỏi thời gian di chuyển)",tip:"Cambridge (tóm tắt): take dùng để nói thời gian cần thiết: It takes less than two hours to get to Rome. Hỏi: How long does it take (sb) to get to + nơi?\n- Thêm phương tiện ở cuối: by bus / by train / by car / by plane · on foot · by bike.\n- Hai điểm: from A to B.\n- Trả lời: It takes + thời gian (+ by …).\n- Sau get, there / here / home KHÔNG có to: get there, get home.\nHỏi khoảng cách thì dùng How far (xem thẻ «How far»).",ex:[
+["**How long does it take to get to** the airport?","Đến sân bay mất bao lâu?","s"],
+["**How long does it take** you **to get to** school?","Bạn đến trường mất bao lâu?","s"],
+["**How long does it take to get** there **by bus**?","Đến đó bằng xe buýt mất bao lâu?","s"],
+["**How long does it take to get** from Hanoi to Hue **by train**?","Đi tàu từ Hà Nội vào Huế mất bao lâu?","s"],
+["**How long does it take** her **to get** home **on foot**?","Cô ấy đi bộ về nhà mất bao lâu?","s"],
+["**It takes** about forty minutes **to get** there **by bike**.","Đến đó bằng xe đạp mất khoảng bốn mươi phút.","s"],
+["**How long does it take to get** from the office to the warehouse **by car**?","Đi ô tô từ văn phòng đến kho mất bao lâu?","w"],
+["**It takes** around two hours **to get** from Da Nang to Hue **by road**.","Đi đường bộ từ Đà Nẵng đến Huế mất khoảng hai tiếng.","w"],
+["**How long does it take** staff **to get** to the head office **by metro**?","Nhân viên đi tàu điện đến trụ sở mất bao lâu?","w"],
+["**It takes** nearly an hour **to get** to the city centre **on foot**.","Đi bộ vào trung tâm thành phố mất gần một tiếng.","w"],
+["**How long does it take** a package **to get** to Ho Chi Minh City **by air**?","Gửi bưu kiện bằng đường hàng không đến TP. Hồ Chí Minh mất bao lâu?","w"]],
+err:[["How long does it take to get to there?","How long does it take to get there?","there / here / home đứng ngay sau get, không thêm to"],["How long it takes to get to the airport?","How long does it take to get to the airport?","câu hỏi cần trợ động từ does: How long + does + it + take…"]]},
+
+{g:"ask",lvl:"easy",f:"How long will / did it take (sb) to + V?",vn:"Sẽ / đã mất bao lâu để…?",tip:"Đổi thì ở trợ động từ, take luôn ở dạng nguyên mẫu:\n- How long will it take (sb) to + V? — hỏi dự đoán, việc chưa làm.\n- How long did it take (sb) to + V? — việc đã xong; trả lời: It took + sb + thời gian + to V.\nKhác How long have you + V-ed / V-ing (việc còn kéo dài tới nay) — xem thẻ «have / has been + V-ing».",ex:[
+["**How long will it take** to fix my laptop?","Sửa laptop của mình mất bao lâu?","s"],
+["**How long did it take** you to learn to drive?","Bạn học lái xe mất bao lâu?","s"],
+["**How long will it take** me to get used to the new job?","Mình sẽ mất bao lâu để quen công việc mới?","s"],
+["**How long did it take** them to build the house?","Họ xây ngôi nhà mất bao lâu?","s"],
+["**How long will it take** to cook the rice?","Nấu cơm mất bao lâu?","s"],
+["**It will take** a few days **to** hear back.","Sẽ mất vài ngày mới có phản hồi.","s"],
+["**How long will it take** to process a visa application?","Xử lý hồ sơ xin visa mất bao lâu?","w"],
+["**How long did it take** the team to finish the project?","Nhóm hoàn thành dự án mất bao lâu?","w"],
+["**How long will it take** the supplier to deliver the goods?","Nhà cung cấp giao hàng mất bao lâu?","w"],
+["**It took** the bank three weeks **to** approve the loan.","Ngân hàng mất ba tuần để duyệt khoản vay.","w"],
+["**How long will it take** to recover from the surgery?","Hồi phục sau ca phẫu thuật mất bao lâu?","w"]],
+err:[["How long did it took you to learn to drive?","How long did it take you to learn to drive?","sau did dùng take (nguyên mẫu), không dùng took"],["How long will it takes to cook the rice?","How long will it take to cook the rice?","sau will dùng take (nguyên mẫu)"]]},
+
+{g:"ask",lvl:"med",f:"How long does + sth + take to + V?  ·  How long does it take for + sth + to + V?",vn:"… mất bao lâu để (cái gì) …? (vật / người khác làm, không phải người hỏi)",tip:"Cambridge (tóm tắt): How long does this paint take to dry? Hai mẫu cùng nghĩa:\n- How long does + chủ thể + take + to V — chủ thể làm việc đó (the glue take to dry).\n- How long does it take for + chủ thể + to V — for + O + to V (… for the glue to dry).\nDùng khi hỏi về thời gian của một vật / quy trình / người khác, không phải «bạn mất bao lâu».",ex:[
+["**How long does** the glue **take to dry**?","Keo khô mất bao lâu?","s"],
+["**How long does it take for** the water **to boil**?","Nước sôi mất bao lâu?","s"],
+["**How long does** this pill **take to work**?","Viên thuốc này mất bao lâu để có tác dụng?","s"],
+["**How long does it take for** a letter **to arrive**?","Một lá thư mất bao lâu để đến nơi?","s"],
+["**How long does** the bus **take to get** to the city?","Xe buýt chạy vào thành phố mất bao lâu?","s"],
+["**How long does it take for** my phone **to charge**?","Điện thoại của mình sạc mất bao lâu?","s"],
+["**How long does it take for** a new employee **to get** familiar with the system?","Nhân viên mới mất bao lâu để quen với hệ thống?","w"],
+["**How long does** the software **take to install**?","Cài phần mềm này mất bao lâu?","w"],
+["**How long does it take for** an invoice **to be** paid?","Một hóa đơn mất bao lâu để được thanh toán?","w"],
+["**How long does** the medicine **take to start** working?","Thuốc mất bao lâu để bắt đầu có tác dụng?","w"],
+["**How long does it take for** the courier **to deliver** an urgent parcel?","Chuyển phát mất bao lâu để giao một kiện hàng gấp?","w"]],
+err:[["How long does it take for the glue dry?","How long does it take for the glue to dry?","for + O + to V — cần có to"],["How long does the glue takes to dry?","How long does the glue take to dry?","sau does dùng take (nguyên mẫu)"]]},
+
+{g:"ask",lvl:"easy",f:"How long is + the flight / journey / drive / walk?  ·  It's a + (số)-minute / -hour + walk / drive",vn:"Chuyến bay / hành trình dài bao lâu? · Đi bộ / lái xe hết N phút",tip:"How long is + danh từ chỉ chuyến đi (the flight, the journey, the trip, the drive, the ride, the walk) hỏi THỜI LƯỢNG của chuyến đi. Khác How long does it take (bạn mất bao lâu để đến) và How far (khoảng cách).\n- Trả lời: It's a two-hour flight. / It's about two hours.\n- Số + đơn vị thời gian đứng trước danh từ thì số ít, có gạch nối: a ten-minute walk (KHÔNG a ten-minutes walk).\nChưa đối chiếu Cambridge.",ex:[
+["**How long is** the flight to Singapore?","Chuyến bay đến Singapore dài bao lâu?","s"],
+["**It's a two-hour** flight.","Chuyến bay hai tiếng.","s"],
+["**How long is** the bus ride?","Chuyến xe buýt đi mất bao lâu?","s"],
+["The beach is **a ten-minute walk** from here.","Bãi biển cách đây mười phút đi bộ.","s"],
+["**How long is** the drive to your parents' house?","Lái xe đến nhà bố mẹ bạn mất bao lâu?","s"],
+["It's only **a five-minute drive** from the hotel.","Chỉ năm phút lái xe từ khách sạn.","s"],
+["**How long is** the journey from the airport to the city centre?","Hành trình từ sân bay vào trung tâm mất bao lâu?","w"],
+["The station is **a fifteen-minute walk** from the office.","Nhà ga cách văn phòng mười lăm phút đi bộ.","w"],
+["It is **a two-hour drive** from Hanoi to Ninh Binh.","Từ Hà Nội đến Ninh Bình lái xe khoảng hai tiếng.","w"],
+["**How long is** the flight from Ho Chi Minh City to Bangkok?","Chuyến bay từ TP. Hồ Chí Minh đến Bangkok dài bao lâu?","w"],
+["The conference centre is **a ten-minute taxi ride** from the hotel.","Trung tâm hội nghị cách khách sạn mười phút đi taxi.","w"]],
+err:[["The station is a ten-minutes walk from here.","The station is a ten-minute walk from here.","số + đơn vị làm tính từ trước danh từ → số ít (ten-minute), không thêm s"],["How long is it take to get there?","How long does it take to get there?","muốn hỏi «mất bao lâu» dùng does it take; How long is + the flight / drive…"]]}
+);

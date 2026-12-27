@@ -69,6 +69,7 @@
   .phrases ul{margin:4px 0 0;padding-left:18px}
   .phrases li{margin-bottom:2px}
   .phrases .vn{color:var(--sub)}
+  .ipa-ph{color:var(--sub);font-size:13px;margin:0 4px;overflow-wrap:anywhere}
   .phrases .example{background:none;border-left:2px solid #cfe0ee;border-radius:0;padding:2px 0 2px 10px;margin:3px 0 6px}
   .sense-label{font-size:12px;font-weight:700;color:var(--accent);margin-top:6px}
   .sense2{margin-top:10px;padding-top:8px;border-top:1px dashed var(--line);}
@@ -100,6 +101,7 @@
   <div class="hrow">
     <input type="search" id="search" autocomplete="off" placeholder="Tìm từ, nghĩa, cụm từ...">
     <select id="selTheme" autocomplete="off" title="Chọn chủ đề"><option value="all">Tất cả chủ đề</option></select>
+    <select id="selSub" autocomplete="off" title="Chọn nhóm nhỏ trong chủ đề" style="display:none"><option value="all">Tất cả nhóm nhỏ</option></select>
     <select id="selView" autocomplete="off" title="Đơn vị học: cụm / câu hay từ đơn"><option value="phrase">Học theo CỤM / câu</option><option value="word">Xem theo TỪ</option></select>
     <details class="vbox" id="vbox"><summary>🔊 Giọng đọc</summary><div class="vpop"><div class="vl">Tốc độ: <span class="chip speed" data-rate="0.6">Chậm</span><span class="chip speed active" data-rate="0.9">Vừa</span><span class="chip speed" data-rate="1.15">Nhanh</span></div></div></details>
     
@@ -110,17 +112,18 @@
     <div class="wbar"><button type="button" class="wprev" title="Từ trước (←)" aria-label="Từ trước">◀</button><span id="wcount"></span><button type="button" class="wnext" title="Từ sau (→)" aria-label="Từ sau">▶</button><button type="button" class="wclose" title="Đóng (Esc)">✕ Đóng</button></div>
     <div id="wbody"></div>
   </div></div>
-  <div class="legendbox"><b>Học theo CỤM / câu (mặc định):</b> mỗi ô là MỘT cụm giao tiếp kèm câu ví dụ — từ gốc chỉ là phần giải thích trong thẻ. Đổi ô «Đơn vị học» sang «Xem theo TỪ» nếu muốn tra từ đơn. Các cụm do người soạn viết, CHƯA đối chiếu Cambridge (trừ chỗ thẻ ghi ✔).<br>Ô <b style="color:#2e7d4f">xanh</b> = từ trong sổ · ô <b style="color:#8a3fa0">tím</b> = từ bổ sung · ⚠ trên ô = có ghi chú · viền đứt + 🔎 = chỉ khớp trong ví dụ — bấm ô để xem chi tiết (←/→ đổi từ, Esc đóng). 📓 = lấy từ sổ của học viên · ✏️ = bổ sung thêm (IPA và câu ví dụ chưa đối chiếu từ điển) · ⚠ = ghi chú của học viên: chỗ chép từ sổ chưa chắc, chưa xác nhận với cô<br>Nhãn của cụm từ giao tiếp (theo kết quả tra Cambridge, bản tóm tắt, chưa mở trang gốc): ✔ thấy trong kết quả tra · ~ chỉ gặp gián tiếp (trong ví dụ / cụm liên quan) · «chưa tra» = công cụ tra chưa thấy cụm này (KHÔNG có nghĩa là sai). Câu ví dụ trong cụm do người soạn viết.</div>
+  <div class="legendbox"><b>Bảng từ → cụm:</b> chủ đề nào có «📋 Bảng từ» thì học TỪ ĐƠN ở bảng trước (bấm một hàng để xem thẻ từ), rồi sang các ô CỤM bên dưới, đã chia theo cùng nhóm. Chủ đề Sức khỏe có thêm thang 7 bậc cơn đau (xanh = nhẹ, đỏ = dữ dội). Bảng ẩn khi đang tìm kiếm. Có ô «Tất cả nhóm nhỏ» để chỉ xem một nhóm, bấm tiêu đề nhóm (▾ / ▸) để gập hoặc mở, và nút «Thu gọn / Mở tất cả nhóm» (trạng thái gập được nhớ trong trình duyệt).<br><b>Học theo CỤM / câu (mặc định):</b> mỗi ô là MỘT cụm giao tiếp kèm câu ví dụ — từ gốc chỉ là phần giải thích trong thẻ. Đổi ô «Đơn vị học» sang «Xem theo TỪ» nếu muốn tra từ đơn. Các cụm do người soạn viết, CHƯA đối chiếu Cambridge (trừ chỗ thẻ ghi ✔). Phiên âm bên cạnh CỤM (nếu có) là US GẦN ĐÚNG, ghép từng từ từ từ điển CMU — không phải Cambridge, chưa có nối âm / trọng âm cả cụm, từ đồng dạng khác cách đọc có thể sai.<br>Ô <b style="color:#2e7d4f">xanh</b> = từ trong sổ · ô <b style="color:#8a3fa0">tím</b> = từ bổ sung · ⚠ trên ô = có ghi chú · viền đứt + 🔎 = chỉ khớp trong ví dụ — bấm ô để xem chi tiết (←/→ đổi từ, Esc đóng). 📓 = lấy từ sổ của học viên · ✏️ = bổ sung thêm (IPA và câu ví dụ chưa đối chiếu từ điển) · ⚠ = ghi chú của học viên: chỗ chép từ sổ chưa chắc, chưa xác nhận với cô<br>Nhãn của cụm từ giao tiếp (theo kết quả tra Cambridge, bản tóm tắt, chưa mở trang gốc): ✔ thấy trong kết quả tra · ~ chỉ gặp gián tiếp (trong ví dụ / cụm liên quan) · «chưa tra» = công cụ tra chưa thấy cụm này (KHÔNG có nghĩa là sai). Câu ví dụ trong cụm do người soạn viết.</div>
   <div id="voice-note" class="voice-note">Đang tải giọng đọc trình duyệt…</div>
+  <div class="gtool" id="gtool"></div>
   <div class="count" id="count"></div>
   <div id="list"></div>
 </main>
 
-<script src="data_tu_vung_so_tay.js"></script><script src="data_tu_vung_vidu.js"></script>
+<script src="data_tu_vung_so_tay.js"></script><script src="data_tu_vung_vidu.js"></script><script src="data_tu_vung_nhom.js"></script>
 <script src="ui_bar.js"></script>
 <script>
-const THEME_LABEL = {pets:"Thú cưng & động vật",body:"Cơ thể & ngoại hình",home:"Nhà cửa & nơi chốn",food:"Ăn uống & đồ vật",work:"Công việc & văn phòng",talk:"Nói – nghe – nhìn",phrasal:"Cụm động từ & hành động",feel:"Cảm xúc & tính cách",money:"Tiền, thời gian & mua sắm",nature:"Thiên nhiên, mùa & địa lý",media:"Phim, nhạc & giải trí",health:"Sức khỏe",link:"Từ nối, trạng từ & từ chỉ lượng",people:"Con người & nghề nghiệp",travel:"Du lịch & đi lại",world:"Quốc gia, vùng lãnh thổ & quốc tịch"};
-const THEME_ORDER = ["pets","body","home","food","work","talk","phrasal","feel","money","nature","media","health","link","people","travel","world"];
+const THEME_LABEL = {pets:"Thú cưng & động vật",body:"Cơ thể & ngoại hình",home:"Nhà cửa & nơi chốn",daily:"Sinh hoạt hằng ngày",food:"Ăn uống & đồ vật",work:"Công việc & văn phòng",talk:"Nói – nghe – nhìn",phrasal:"Cụm động từ & hành động",feel:"Cảm xúc & tính cách",money:"Tiền, thời gian & mua sắm",nature:"Thiên nhiên, mùa & địa lý",media:"Phim, nhạc & giải trí",health:"Sức khỏe",link:"Từ nối, trạng từ & từ chỉ lượng",people:"Con người & nghề nghiệp",travel:"Du lịch & đi lại",world:"Quốc gia, vùng lãnh thổ & quốc tịch"};
+const THEME_ORDER = ["pets","body","home","daily","food","work","talk","phrasal","feel","money","nature","media","health","link","people","travel","world"];
 const LVL_LABEL = {easy:"dễ",med:"trung bình",hard:"khó"};
 /* Dữ liệu từ sổ tay: file data_tu_vung_so_tay.js (window.VOCAB). Dữ liệu 250 từ cũ: ../archive/meta_01_250_tu_cu_20261025.html */
 const DATA = window.VOCAB || [];
@@ -153,7 +156,7 @@ function phraseLi(ph){
     : ph.cam===2 ? '<span class="src" title="Chỉ gặp trong câu ví dụ hoặc danh sách cụm liên quan của một mục Cambridge (bản tóm tắt).">~ chỉ gặp gián tiếp</span>'
     : '<span class="src cl" title="Công cụ tra chưa tìm thấy cụm này trong Cambridge (không có nghĩa là cụm sai hay không dùng). Câu ví dụ do người soạn viết.">chưa tra</span>';
   const ex = ph.ex ? `<div class="example">${esc(ph.ex).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>')} <button class="play mini" data-word="${esc(ph.ex.replace(/\*\*/g,''))}" data-lang="en-GB" title="Nghe (UK)">🔊</button>${ph.exVN ? `<span class="vn">${esc(ph.exVN)}</span>` : ''}</div>` : '';
-  return `<li>"${esc(ph.p)}" <button class="play mini" data-word="${esc(ph.p)}" data-lang="en-GB" title="Nghe (UK)">🔊</button> <span class="vn">— ${esc(ph.vn)}</span> ${cam}${ex}</li>`;
+  return `<li>"${esc(ph.p)}" <button class="play mini" data-word="${esc(ph.p)}" data-lang="en-GB" title="Nghe (UK)">🔊</button>${ph.ipaP ? ` <span class="ipa-ph" title="Phiên âm US gần đúng, ghép từ từ điển CMU (không phải Cambridge)">US ${esc(ph.ipaP)}</span>` : ''} <span class="vn">— ${esc(ph.vn)}</span> ${cam}${ex}</li>`;
 }
 // 1 dạng từ khác (n / v / adj / adv…): từ + loại + IPA + 🔊 + nghĩa; `ex` (nếu có) 1 câu ngắn
 function formLi(f){
@@ -221,20 +224,113 @@ function buildPhraseCard(it, hit2){
   const card = document.createElement('div'); card.className = 'card';
   const others = [].concat(d.phrases||[], (d.sense2&&d.sense2.phrases)||[]).filter(x=>x!==ph);
   card.innerHTML = `
-    <div class="row1"><span class="word">${esc(ph.p)}</span> <button class="play uk" data-word="${esc(ph.p)}" data-lang="en-GB">🔊 UK</button><button class="play us" data-word="${esc(ph.p)}" data-lang="en-US">🔊 US</button></div>
+    <div class="row1"><span class="word">${esc(ph.p)}</span>${ph.ipaP ? ` <span class="ipa-ph" title="Phiên âm US gần đúng, ghép từ từ điển CMU (không phải Cambridge)">US ${esc(ph.ipaP)}</span>` : ''} <button class="play uk" data-word="${esc(ph.p)}" data-lang="en-GB">🔊 UK</button><button class="play us" data-word="${esc(ph.p)}" data-lang="en-US">🔊 US</button></div>
     <div class="def"><span class="vn-main">${esc(ph.vn)}</span></div>
     ${ph.ex ? `<div class="example">${esc(ph.ex).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>')} <button class="play mini" data-word="${esc(ph.ex.replace(/\*\*/g,''))}" data-lang="en-GB" title="Nghe (UK)">🔊</button>${ph.exVN ? `<span class="vn">${esc(ph.exVN)}</span>` : ''}</div>` : ''}
-    <div class="note">✏️ Cụm và câu ví dụ do người soạn viết${ph.cam===1 ? '; ✔ cụm thấy trong kết quả tra Cambridge (bản tóm tắt)' : ph.cam===2 ? '; ~ cụm chỉ gặp gián tiếp trong Cambridge (bản tóm tắt)' : ', CHƯA đối chiếu Cambridge'}.</div>
+    <div class="note">✏️ Cụm và câu ví dụ do người soạn viết${ph.cam===1 ? '; ✔ cụm thấy trong kết quả tra Cambridge (bản tóm tắt)' : ph.cam===2 ? '; ~ cụm chỉ gặp gián tiếp trong Cambridge (bản tóm tắt)' : ', CHƯA đối chiếu Cambridge'}.${ph.ipaP ? ' Phiên âm cụm: US gần đúng, ghép từ từ điển CMU — chưa đối chiếu Cambridge.' : ''}</div>
     <div class="forms"><b>Từ gốc:</b> <b>${esc(d.w)}</b> <span class="pos">${esc(d.pos||'')}</span> UK ${esc(d.ipaUK||'')} <button class="play mini" data-word="${esc(sayW)}" data-lang="en-GB" title="Nghe (UK)">🔊</button> US ${esc(d.ipaUS||d.ipaUK||'')} <button class="play mini" data-word="${esc(sayW)}" data-lang="en-US" title="Nghe (US)">🔊</button> <span class="vn">— ${esc(plainText(d.vn||d.defVN||''))}</span>
       ${d.note ? `<div class="note">${d.x ? '✏️ <b>Ghi chú bổ sung:</b>' : '📓 <b>Ghi chú trong sổ:</b>'} ${esc(d.note)}</div>` : ''}
       ${d.flag ? `<div class="flag">⚠ <b>Ghi chú của học viên:</b> ${esc(d.flag)}</div>` : ''}</div>
-    ${others.length ? `<div class="phrases"><b>Cụm khác của từ «${esc(d.w)}»:</b><ul>${others.map(o=>`<li>"${esc(o.p)}" <span class="vn">— ${esc(o.vn)}</span></li>`).join('')}</ul></div>` : ''}
+    ${others.length ? `<div class="phrases"><b>Cụm khác của từ «${esc(d.w)}»:</b><ul>${others.map(o=>`<li>"${esc(o.p)}"${o.ipaP ? ` <span class="ipa-ph" title="Phiên âm US gần đúng, ghép từ từ điển CMU (không phải Cambridge)">US ${esc(o.ipaP)}</span>` : ''} <span class="vn">— ${esc(o.vn)}</span></li>`).join('')}</ul></div>` : ''}
     ${moreHtml(d)}`;
   if(hit2) card.insertAdjacentHTML('afterbegin', UISearch.tag);
   return card;
 }
+// ---- BẢNG TỪ + NHÓM PHỤ (2026-12-26): dữ liệu ở data_tu_vung_nhom.js (window.VOCAB_GROUPS); nghĩa / IPA lấy từ MỘT nguồn data_tu_vung_so_tay.js
+const GROUPS = window.VOCAB_GROUPS || {};
+const BY_W = new Map(); DATA.forEach(d=>{ if(!BY_W.has(d.w)) BY_W.set(d.w, d); });
+let single = false, singleFrom = null;   // single = thẻ mở từ BẢNG (không có ◀ ▶ đổi từ)
+const SUB_IDX = new Map();   // chủ đề → Map(từ → nhóm nhỏ); giữ ngoài dữ liệu để VOCAB_GROUPS không bị gắn thêm thuộc tính
+function subIndex(theme){
+  const cfg = GROUPS[theme]; if(!cfg) return null;
+  if(!SUB_IDX.has(theme)){ const m = new Map(); cfg.subs.forEach(s=>s.words.forEach(w=>{ if(!m.has(w)) m.set(w, s); })); SUB_IDX.set(theme, m); }
+  return SUB_IDX.get(theme);
+}
+function partitionBySub(theme, hits, wOf){
+  const idx = subIndex(theme); if(!idx) return [{sub:null, items:hits}];
+  const cfg = GROUPS[theme], buckets = new Map(cfg.subs.map(s=>[s, []])), other = [];
+  hits.forEach(h=>{ const s = idx.get(wOf(h)); (s ? buckets.get(s) : other).push(h); });
+  const out = cfg.subs.filter(s=>buckets.get(s).length).map(s=>({sub:s, items:buckets.get(s)}));
+  if(other.length) out.push({sub:{id:'khac', label:'Khác'}, items:other});
+  return (activeTheme === theme && activeSub !== 'all') ? out.filter(p=>p.sub.id === activeSub) : out;   // đã chọn 1 nhóm nhỏ ở ô «Tất cả nhóm nhỏ»
+}
+// ---- Chọn nhóm nhỏ + thu gọn / mở rộng (2026-12-26): MỘT trạng thái «đang gập» cho cả bảng từ lẫn ô cụm của nhóm đó; nhớ trong trình duyệt (localStorage, không nhạy cảm)
+let activeSub = 'all', lastSubTheme = null;
+const collapsed = new Set(), blockState = new Map();   // blockState: chủ đề → khối «Bảng từ» đang mở / đóng theo ý người dùng
+try { JSON.parse(localStorage.getItem('tv_collapsed') || '[]').forEach(k=>collapsed.add(k)); } catch(e) {}
+function saveCollapsed(){ try { localStorage.setItem('tv_collapsed', JSON.stringify([...collapsed])); } catch(e) {} }
+function subKey(theme, sub){ return theme + '/' + (sub.id || 'khac'); }
+function toggleCollapsed(k, cls){
+  if(collapsed.has(k)) collapsed.delete(k); else collapsed.add(k);
+  saveCollapsed(); render();
+  const b = list.querySelector('.' + (cls || 'gtog') + '.gtog[data-k="' + k + '"]'); if(b) b.focus();   // trả focus đúng NÚT vừa bấm (bảng hoặc lưới)
+}
+function subHead(theme, part, unit){   // tiêu đề nhóm nhỏ ở lưới ô; trả true nếu nhóm đang gập (bỏ qua lưới)
+  if(!part.sub) return false;
+  const k = subKey(theme, part.sub), col = collapsed.has(k) && !searchEl.value.trim();   // đang tìm kiếm: KHÔNG gập (kết quả không bị che)
+  const st = document.createElement('button'); st.type = 'button'; st.className = 'sub-title gtog'; st.dataset.k = k; st.setAttribute('aria-expanded', col ? 'false' : 'true');
+  st.textContent = (col ? '▸ ' : '▾ ') + part.sub.label + ' (' + part.items.length + ' ' + unit + ')';
+  list.appendChild(st);
+  return col;
+}
+function syncSubSelect(){
+  const s = document.getElementById('selSub'), cfg = GROUPS[activeTheme];
+  if(lastSubTheme !== activeTheme){
+    lastSubTheme = activeTheme; activeSub = 'all';
+    s.innerHTML = '<option value="all">Tất cả nhóm nhỏ</option>' + (cfg ? cfg.subs.map(x=>'<option value="' + esc(x.id) + '">' + esc(x.label) + '</option>').join('') : '');
+    s.value = 'all';
+  }
+  s.style.display = cfg ? '' : 'none'; s.classList.toggle('on', activeSub !== 'all');
+}
+function renderTool(){
+  const t = document.getElementById('gtool'), cfg = GROUPS[activeTheme];
+  if(!cfg){ t.innerHTML = ''; return; }
+  let h = '';
+  if(activeSub !== 'all'){ const s = cfg.subs.find(x=>x.id === activeSub); h += '<span class="gfilter">Đang chỉ xem nhóm «' + esc(s ? s.label : activeSub) + '»</span><button type="button" class="gbtn" data-act="clearsub">Xem tất cả nhóm</button>'; }
+  if(!searchEl.value.trim()) h += '<button type="button" class="gbtn" data-act="colall">▸ Thu gọn tất cả nhóm</button><button type="button" class="gbtn" data-act="openall">▾ Mở tất cả nhóm</button>';
+  t.innerHTML = h;
+}
+function ipaOf(d){ return 'UK ' + (d.ipaUK || '') + (d.ipaUS && d.ipaUS !== d.ipaUK ? ' · US ' + d.ipaUS : ''); }
+function scaleHtml(sc){
+  const cells = sc.map((it, i)=>{ const d = BY_W.get(it.w); if(!d) return ''; return `<button type="button" class="pcell p${i+1}" data-w="${esc(it.w)}" title="Bấm để xem thẻ từ"><span class="pn">Bậc ${i+1}</span><span class="pw">${esc(it.w)}</span><span class="pv">${esc(it.vn || shortVN(d))}</span><span class="pe">${esc(it.ex)}<br>${esc(it.exVN)}</span></button>`; }).join('');
+  return `<div class="pends"><span>◀ NHẸ</span><span>DỮ DỘI ▶</span></div><div class="pbar"></div><div class="pscale">${cells}</div>`;
+}
+function groupBlock(theme){
+  const cfg = GROUPS[theme]; if(!cfg) return null;
+  const det = document.createElement('details'); det.className = 'gblock'; det.open = blockState.has(theme) ? blockState.get(theme) : (activeTheme === theme);
+  det.addEventListener('click', ev=>{ if(ev.target.closest('summary')) setTimeout(()=>blockState.set(theme, det.open), 0); });
+  const total = cfg.subs.reduce((n,s)=>n + s.words.filter(w=>BY_W.has(w)).length, 0);
+  let html = `<summary>📋 Bảng từ — học từ đơn trước, rồi sang cụm bên dưới<small>${cfg.subs.length} nhóm · ${total} từ</small></summary><div class="gbody">`;
+  cfg.subs.forEach(s=>{
+    if(activeTheme === theme && activeSub !== 'all' && s.id !== activeSub) return;
+    const ws = s.words.map(w=>BY_W.get(w)).filter(Boolean);
+    if(!ws.length) return;
+    const k = subKey(theme, s), col = collapsed.has(k);
+    html += `<div class="gsub"><button type="button" class="gsub-h gtog" data-k="${esc(k)}" aria-expanded="${col ? 'false' : 'true'}">${col ? '▸' : '▾'} ${esc(s.label)} <small>(${ws.length} từ)</small></button>`;
+    if(!col) html += `${s.note ? `<div class="gnote">${esc(s.note)}</div>` : ''}${s.scale ? scaleHtml(s.scale) : ''}`
+      + `<table class="gtab"><thead><tr><th>Từ</th><th>Phiên âm</th><th>Nghĩa</th></tr></thead><tbody>`
+      + ws.map(d=>`<tr class="grow" tabindex="0" data-w="${esc(d.w)}"><td class="gw"><b>${esc(d.w)}</b> <span class="pos">${esc(d.pos||'')}</span> <button type="button" class="play mini" data-word="${esc(speakText(d))}" data-lang="en-GB" title="Nghe (UK)">🔊</button></td><td class="gi">${esc(ipaOf(d))}</td><td class="gv">${esc(shortVN(d))}</td></tr>`).join('')
+      + `</tbody></table>`;
+    html += `</div>`;
+  });
+  det.innerHTML = html + '</div>';
+  return det;
+}
+function openSingle(d){
+  if(!d) return;
+  single = true; curIdx = -1; singleFrom = document.activeElement;
+  const m = document.getElementById('wmodal');
+  const body = document.getElementById('wbody'); body.innerHTML = ''; body.appendChild(buildCard(d, false));
+  document.getElementById('wcount').textContent = 'Từ trong bảng';
+  m.classList.add('open'); document.body.classList.add('wlock');
+  document.querySelectorAll('.wtile.cur').forEach(e=>e.classList.remove('cur'));
+  m.querySelector('.wbox').scrollTop = 0;
+  m.querySelector('.wprev').disabled = true; m.querySelector('.wnext').disabled = true;
+  m.querySelector('.wclose').focus();
+}
 function openWord(i){
   if(i < 0 || i >= shownList.length) return;
+  single = false;
   const wasOpen = document.getElementById('wmodal').classList.contains('open');
   const inM = wasOpen && document.getElementById('wmodal').contains(document.activeElement);
   curIdx = i;
@@ -250,7 +346,7 @@ function openWord(i){
   if(!wasOpen) m.querySelector('.wclose').focus();   // đổi từ bằng ◀ ▶ thì GIỮ focus ở nút đó
   else if(inM && (!m.contains(document.activeElement) || document.activeElement.disabled)) (i === shownList.length - 1 ? m.querySelector('.wprev') : m.querySelector('.wnext')).focus();
 }
-function closeWord(){ document.getElementById('wmodal').classList.remove('open'); document.body.classList.remove('wlock'); const tl = list.querySelector('.wtile.cur'); if(tl){ tl.classList.remove('cur'); tl.focus(); } }
+function closeWord(){ document.getElementById('wmodal').classList.remove('open'); document.body.classList.remove('wlock'); const tl = list.querySelector('.wtile.cur'); if(tl){ tl.classList.remove('cur'); tl.focus(); } else if(single && singleFrom && singleFrom.isConnected) singleFrom.focus(); single = false; }
 // ---- Học theo CỤM (mặc định từ 2026-12-19): mỗi ô = 1 cụm giao tiếp; từ gốc là phần giải thích trong thẻ
 const PHRASES_ALL = [];
 DATA.forEach(d=>{ (d.phrases||[]).forEach(ph=>PHRASES_ALL.push({d, ph})); ((d.sense2&&d.sense2.phrases)||[]).forEach(ph=>PHRASES_ALL.push({d, ph})); });
@@ -269,10 +365,14 @@ function renderPhrases(){
     hits.sort((a,b)=>a.r-b.r);
     if(!hits.length) return;
     const h = document.createElement('div'); h.className = 'theme-title';
-    h.textContent = THEME_LABEL[theme] + ' (' + hits.length + ' cụm)';
+    const parts = partitionBySub(theme, hits, x=>x.it.d.w);   // đã lọc theo ô «nhóm nhỏ» → số trên tiêu đề khớp số ô hiện
+    h.textContent = THEME_LABEL[theme] + ' (' + parts.reduce((n, p)=>n + p.items.length, 0) + ' cụm)';
     list.appendChild(h);
+    if(!q){ const gb = groupBlock(theme); if(gb) list.appendChild(gb); }
+    parts.forEach(part=>{
+    if(subHead(theme, part, 'cụm')) return;
     const grid = document.createElement('div'); grid.className = 'tiles'; list.appendChild(grid);
-    hits.forEach(({it,r})=>{
+    part.items.forEach(({it,r})=>{
       shown++; shownList.push(it); rankList.push(!!(q && r===1));
       const t = document.createElement('button'); t.type = 'button';
       t.className = 'wtile wide' + (it.d.x ? ' x' : '') + (q && r===1 ? ' hit2' : '');
@@ -281,10 +381,12 @@ function renderPhrases(){
       t.innerHTML = `<span class="tw">${esc(it.ph.p)}</span><span class="tv">${esc(shortPh(it.ph.vn))}</span>${rankList[rankList.length-1] ? '<span class="th" title="chỉ khớp trong ví dụ / nội dung">🔎</span>' : ''}`;
       grid.appendChild(t);
     });
+    });
   });
   countEl.textContent = 'Hiển thị ' + shown + ' / ' + PHRASES_ALL.length + ' cụm (bấm ô để xem câu ví dụ + từ gốc; ←/→ đổi cụm)';
 }
 function render(){
+  syncSubSelect(); renderTool();
   list.innerHTML = '';
   if(document.getElementById('wmodal').classList.contains('open')) closeWord();
   if(activeView === 'phrase') renderPhrases(); else renderWords();
@@ -311,10 +413,14 @@ function renderWords(){
     if(items.length===0) return;
     const h = document.createElement('div');
     h.className = 'theme-title';
-    h.textContent = THEME_LABEL[theme] + ' (' + items.length + ' mục)';
+    const parts = partitionBySub(theme, items, x=>x.w);
+    h.textContent = THEME_LABEL[theme] + ' (' + parts.reduce((n, p)=>n + p.items.length, 0) + ' mục)';
     list.appendChild(h);
+    if(!q){ const gb = groupBlock(theme); if(gb) list.appendChild(gb); }
+    parts.forEach(part=>{
+    if(subHead(theme, part, 'mục')) return;
     const grid = document.createElement('div'); grid.className = 'tiles'; list.appendChild(grid);
-    items.forEach(d=>{
+    part.items.forEach(d=>{
       shown++; shownList.push(d); rankList.push(!!(q && rankOf.get(d)===1));
       const t = document.createElement('button');
       t.type = 'button';
@@ -323,6 +429,7 @@ function renderWords(){
       t.title = (d.vn || d.defVN || '').replace(/<[^>]+>/g,'');
       t.innerHTML = `<span class="tw">${esc(d.w)}</span><span class="tv">${esc(shortVN(d))}</span>${d.flag ? '<span class="tf" title="có ghi chú ⚠">⚠</span>' : ''}${rankList[rankList.length-1] ? '<span class="th" title="chỉ khớp trong ví dụ / nội dung">🔎</span>' : ''}`;
       grid.appendChild(t);
+    });
     });
   });
   countEl.textContent = 'Hiển thị ' + shown + ' / ' + DATA.length + ' mục (xem theo từ; đổi ô «Đơn vị học» để học theo cụm)';
@@ -371,7 +478,20 @@ if(window.speechSynthesis){
   loadVoices();
 }
 
-list.addEventListener('click', (e)=>{ const t = e.target.closest('.wtile'); if(t) openWord(+t.dataset.i); });
+list.addEventListener('click', (e)=>{
+  const t = e.target.closest('.wtile'); if(t){ openWord(+t.dataset.i); return; }
+  const g = e.target.closest('.gtog'); if(g){ if(!searchEl.value.trim()) toggleCollapsed(g.dataset.k, g.classList.contains('sub-title') ? 'sub-title' : 'gsub-h'); return; }
+  if(e.target.closest('button.play')) return;   // nút 🔊 trong bảng chỉ phát âm, không mở thẻ
+  const r = e.target.closest('.grow, .pcell'); if(r) openSingle(BY_W.get(r.dataset.w));
+});
+document.getElementById('selSub').addEventListener('change', (ev)=>{ activeSub = ev.target.value; render(); });
+document.getElementById('gtool').addEventListener('click', (e)=>{
+  const b = e.target.closest('.gbtn'), cfg = GROUPS[activeTheme]; if(!b || !cfg) return;
+  if(b.dataset.act === 'clearsub'){ activeSub = 'all'; document.getElementById('selSub').value = 'all'; render(); return; }
+  cfg.subs.forEach(s=>{ const k = subKey(activeTheme, s); if(b.dataset.act === 'colall') collapsed.add(k); else collapsed.delete(k); });
+  saveCollapsed(); render();
+});
+list.addEventListener('keydown', (e)=>{ if((e.key === 'Enter' || e.key === ' ') && e.target.classList && e.target.classList.contains('grow')){ e.preventDefault(); openSingle(BY_W.get(e.target.dataset.w)); } });
 document.getElementById('wmodal').addEventListener('click', (e)=>{
   if(e.target.id === 'wmodal' || e.target.closest('.wclose')) closeWord();
   else if(e.target.closest('.wprev')) openWord(curIdx - 1);
@@ -387,7 +507,7 @@ document.addEventListener('keydown', (e)=>{
     if(e.shiftKey && i <= 0){ e.preventDefault(); f[f.length-1].focus(); } else if(!e.shiftKey && (i === -1 || i === f.length-1)){ e.preventDefault(); f[0].focus(); }
     return;
   }
-  if(/^(INPUT|SELECT|TEXTAREA)$/.test(e.target.tagName)) return;
+  if(/^(INPUT|SELECT|TEXTAREA)$/.test(e.target.tagName) || single) return;
   if(e.key === 'ArrowLeft'){ e.preventDefault(); openWord(curIdx - 1); } else if(e.key === 'ArrowRight'){ e.preventDefault(); openWord(curIdx + 1); }
 });
 document.addEventListener('click', (e)=>{
