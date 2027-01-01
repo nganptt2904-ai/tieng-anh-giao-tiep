@@ -20,7 +20,7 @@ window.VOCAB_GROUPS = window.VOCAB_GROUPS || {};
     {id:'illness', label:'🦠 Bệnh thường gặp', words:['a cold','the flu','asthma','allergy','diabetes','infection','food poisoning','high blood pressure','migraine','pneumonia']},
     {id:'symptom', label:'🌡 Triệu chứng', words:['symptom','fever','temperature','cough','sneeze','runny nose','blocked nose','nausea','vomit','diarrhoea','rash','itchy','swollen','shiver','dizzy','ill','sick']},
     {id:'injury', label:'🤕 Chấn thương', words:['injury','sprain','strain','bruise','cut','fracture','bandage']},
-    {id:'care', label:'💊 Thuốc & khám chữa bệnh', words:['medicine','prescription','painkiller','antibiotic','injection','take a pill','vitamin','pharmacy','treat','treatment','medical attention','recover','check-up','surgery','appointment','doctor','nurse','dentist','hospital','ambulance']},
+    {id:'care', label:'💊 Thuốc & khám chữa bệnh', words:['pill','medicine','prescription','painkiller','antibiotic','injection','take a pill','vitamin','pharmacy','treat','treatment','medical attention','recover','check-up','surgery','appointment','doctor','nurse','dentist','hospital','ambulance']},
     {id:'body', label:'🧍 Cơ thể người (xem bảng đầy đủ ở chủ đề «Cơ thể & ngoại hình»)', words:['lung','heart','liver','kidney','brain','joint','spine','throat','blood']},
     {id:'fit', label:'🏋️ Tập luyện & thể lực', words:['exercise','workout','warm up','cool down','stretch','muscle','lift weights','cardio','strength training','push-up','sit-up','squat','plank','personal trainer','burn calories','six-pack','biceps','abs','stamina','treadmill','dumbbell','protein','rep']},
     {id:'vital', label:'🫁 Hơi thở & nhịp cơ thể', words:['breath','breathe','inhale','exhale','sigh','yawn','snore','sweat','pulse','hiccup','sleepy','asleep']},
@@ -58,13 +58,18 @@ window.VOCAB_GROUPS = window.VOCAB_GROUPS || {};
   G.food = {subs:[
     {id:'meals', label:'🍽 Bữa ăn & ăn uống', words:['meal','breakfast','lunch','dinner','snack','eat','drink','have (a meal / a drink)','take a bite','bite','chew','swallow','food','dish']},
     {id:'ing', label:'🥬 Nguyên liệu & thực phẩm', words:['ingredient','bread','loaf','meat','dairy','seafood','rice','salt','wheat','flour','vegetable','fruit','sugar','egg','noodle','cheese','tomato','chocolate','sauce','fish sauce']},
-    {id:'dishes', label:'🍲 Món ăn & đồ uống', words:['soup','sandwich','cake','steak','stew','fries','combo','appetizer','main course','dessert','juice','coffee','still water','liquid','speciality','cuisine','banquet']},
-    {id:'cook', label:'🍳 Nấu nướng', words:['recipe','chop','boil','fry','bake','roast','grill','stir','slice','peel','pour','oven','pan','heat up','steamed']},
+    {id:'dishes', label:'🍲 Món ăn & đồ uống', words:['soup','sandwich','cake','steak','stew','fries','combo','appetizer','main course','dessert','juice','coffee','still water','liquid','speciality','cuisine','banquet','fried rice','spring roll','noodle soup','hot pot','porridge','omelette','salad','curry','pasta','dumpling','pancake','sushi','pizza','hamburger','sausage']},
+    {id:'cook', label:'🍳 Nấu nướng (động từ)', words:['chop','boil','fry','bake','roast','grill','stir','slice','peel','pour','heat up','steamed','simmer','steam','stir-fry','deep-fry','marinate','season','mix','whisk','knead','grate','mince','dice','drain','mash','melt','preheat','blend','sprinkle','spread','crack','serve','toss','combine (ingredients)']},
+    {id:'recipe', label:'📏 Công thức & định lượng', words:['recipe','tablespoon','teaspoon','pinch','serving','portion','cooking time']},
     {id:'taste', label:'👅 Hương vị & mức chín', words:['spicy','delicious','rare','well done','mild','sticky']},
     {id:'diet', label:'🥗 Ăn kiêng & dị ứng', words:['vegan','gluten','on a diet','peanut-free','peanuts','shellfish','leave out']},
-    {id:'resto', label:'🍴 Nhà hàng & gọi món', words:['restaurant','order','menu','portion','leftovers','refill','cutlery','napkin','takeaway','take your time','à la carte','on the side','jug','stuck in traffic']},
+    {id:'resto', label:'🍴 Nhà hàng & gọi món', words:['restaurant','order','menu','leftovers','refill','takeaway','take your time','à la carte','on the side','stuck in traffic']},
     {id:'seat', label:'🪑 Chỗ ngồi & tiện nghi', words:['booth','terrace','bar counter','railing','air-conditioned','private room','high chair','wheelchair','accessible','ramp','take a seat','hold the table','follow me']},
     {id:'bill', label:'💵 Giá & ưu đãi tại nhà hàng', words:['minimum spend','on us','card machine','family menu','happy hour','half price','set dinner']}, REST()]};
+  G.things = {subs:[
+    {id:'kitchen', label:'🔪 Dụng cụ & thiết bị nhà bếp', words:['oven','pan','pot','lid','knife','chopping board','saucepan','frying pan','wok','spatula','ladle','colander','rolling pin','blender']},
+    {id:'table', label:'🍴 Đồ dùng trên bàn ăn', words:['cutlery','napkin','jug']},
+    {id:'wear', label:'👕 Quần áo', words:['T-shirt','polo shirt','shirt']}, REST()]};
   G.talk = {subs:[
     {id:'say', label:'💬 Nói & kể', words:['say','tell','talk','speak','speaker','say hello / say goodbye','whisper','shout','mention','announce','explain','describe','repeat','spell','pronounce']},
     {id:'ask', label:'❓ Hỏi – đáp – bàn bạc', words:['ask','answer','question','reply','discuss','opinion','suggest','agree','argue','complain','apologize / apology','specific']},

@@ -185,7 +185,7 @@ window.UIGrid = (function(){
 
 /* UIFmt — trình bày lời giải thích cho dễ nhìn (2026-12-19; học viên: «giải thích viết luông tuồng, cần rõ ràng, dễ nhìn»; sửa 2026-12-20 theo vòng soi lỗi độc lập).
    Nhận chuỗi thô (có **đậm**), trả HTML đã escape: dòng bắt đầu «- » = gạch đầu dòng; «\n» = xuống dòng; câu có ≥2 phần cách nhau « · » (ngoài ngoặc và ngoài **đậm**) = danh sách;
-   đoạn dài nhiều câu = tách mỗi câu một dòng; chuỗi có ≥3 mục «(1) (2) (3)» = danh sách đánh số. KHÔNG đổi chữ — chỉ đổi cách xuống dòng và bỏ dấu «;» / «.» ở CUỐI mục danh sách.
+   đoạn dài nhiều câu = tách mỗi câu một dòng; chuỗi có ≥3 mục «(1) (2) (3)» hoặc ≥2 mục số tròn «① ②» = danh sách đánh số. KHÔNG đổi chữ — chỉ đổi cách xuống dòng và bỏ dấu «;» / «.» ở CUỐI mục danh sách.
    Bọc kết quả trong phần tử có class «fmt». */
 window.UIFmt = (function(){
   var UPPER = 'A-ZÀ-ÖØ-ÞĂĐƠƯẠẢẤẦẨẪẬẮẰẲẴẶẸẺẼẾỀỂỄỆỈỊỌỎỐỒỔỖỘỚỜỞỠỢỤỦỨỪỬỮỰỲỴỶỸ';   // chữ HOA tường minh (khoảng À-Ỹ bao luôn chữ thường có dấu)
@@ -223,9 +223,9 @@ window.UIFmt = (function(){
   function ul(items, tag){ return '<' + (tag || 'ul') + '>' + items.map(function(x){ return '<li>' + bold(x) + '</li>'; }).join('') + '</' + (tag || 'ul') + '>'; }
   function block(p){
     p = p.trim(); if(!p) return '';
-    var nums = p.match(/\(\d\)\s/g);
-    if(nums && nums.length >= 3){        // (1) … (2) … (3) …
-      var segs = p.split(/\s*(?=\(\d\)\s)/).filter(Boolean), lead = /^\(\d\)/.test(segs[0]) ? '' : segs.shift();
+    var nums = p.match(/\(\d\)\s|[①-⑩]/g), circled = /[①-⑩]/.test(p);
+    if(nums && nums.length >= (circled ? 2 : 3)){        // (1) … (2) … (3) …  hoặc ① … ② … (số tròn, từ 2026-12-27)
+      var segs = p.split(/\s*(?=\(\d\)\s|[①-⑩])/).filter(Boolean), lead = /^(\(\d\)|[①-⑩])/.test(segs[0]) ? '' : segs.shift();
       var tail = [], last = sentences(segs[segs.length - 1], true);    // mục cuối thường kéo theo các câu ghi chú → tách ra khỏi danh sách
       if(last.length > 1){ segs[segs.length - 1] = last.shift(); tail = last; }
       return (lead ? '<p>' + bold(lead.replace(/[:：]\s*$/, ':')) + '</p>' : '') + ul(segs.map(function(x){ return x.replace(/[;；.]\s*$/, ''); }), 'ul') + tail.map(function(s){ return '<p>' + bold(s) + '</p>'; }).join('');

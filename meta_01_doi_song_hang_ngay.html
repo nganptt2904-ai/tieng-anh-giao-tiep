@@ -119,11 +119,11 @@
   <div id="list"></div>
 </main>
 
-<script src="data_tu_vung_so_tay.js"></script><script src="data_tu_vung_vidu.js"></script><script src="data_tu_vung_nhom.js"></script>
+<script src="data_tu_vung_so_tay.js"></script><script src="data_tu_vung_vidu.js"></script><script src="data_tu_vung_sau.js"></script><script src="data_tu_vung_nhom.js"></script>
 <script src="ui_bar.js"></script>
 <script>
-const THEME_LABEL = {pets:"Thú cưng & động vật",body:"Cơ thể & ngoại hình",home:"Nhà cửa & nơi chốn",daily:"Sinh hoạt hằng ngày",food:"Ăn uống & đồ vật",work:"Công việc & văn phòng",talk:"Nói – nghe – nhìn",phrasal:"Cụm động từ & hành động",feel:"Cảm xúc & tính cách",money:"Tiền, thời gian & mua sắm",nature:"Thiên nhiên, mùa & địa lý",media:"Phim, nhạc & giải trí",health:"Sức khỏe",link:"Từ nối, trạng từ & từ chỉ lượng",people:"Con người & nghề nghiệp",travel:"Du lịch & đi lại",world:"Quốc gia, vùng lãnh thổ & quốc tịch"};
-const THEME_ORDER = ["pets","body","home","daily","food","work","talk","phrasal","feel","money","nature","media","health","link","people","travel","world"];
+const THEME_LABEL = {pets:"Thú cưng & động vật",body:"Cơ thể & ngoại hình",home:"Nhà cửa & nơi chốn",daily:"Sinh hoạt hằng ngày",food:"Ăn uống",things:"Đồ vật & dụng cụ",work:"Công việc & văn phòng",talk:"Nói – nghe – nhìn",phrasal:"Cụm động từ & hành động",feel:"Cảm xúc & tính cách",money:"Tiền, thời gian & mua sắm",nature:"Thiên nhiên, mùa & địa lý",media:"Phim, nhạc & giải trí",health:"Sức khỏe",link:"Từ nối, trạng từ & từ chỉ lượng",people:"Con người & nghề nghiệp",travel:"Du lịch & đi lại",world:"Quốc gia, vùng lãnh thổ & quốc tịch"};
+const THEME_ORDER = ["pets","body","home","daily","food","things","work","talk","phrasal","feel","money","nature","media","health","link","people","travel","world"];
 const LVL_LABEL = {easy:"dễ",med:"trung bình",hard:"khó"};
 /* Dữ liệu từ sổ tay: file data_tu_vung_so_tay.js (window.VOCAB). Dữ liệu 250 từ cũ: ../archive/meta_01_250_tu_cu_20261025.html */
 const DATA = window.VOCAB || [];
@@ -175,6 +175,18 @@ function moreHtml(d){   // ví dụ thêm có nhãn nói / viết (data_tu_vung_
   const m = MORE[d.w]; if(!m || !m.length) return '';
   return '<div class="phrases more"><b>Ví dụ thêm (💬 câu nói · ✍️ câu viết):</b>' + m.map(e=>`<div class="example"><span class="mk" title="${e[2]==='s'?'Câu nói':'Câu viết'}">${e[2]==='s'?'💬':'✍️'}</span> ${esc(e[0])} <button class="play mini" data-word="${esc(e[0])}" data-lang="en-GB" title="Nghe (UK)">🔊</button><span class="vn">${esc(e[1])}</span></div>`).join('') + '<div class="vn" style="font-size:12px">✏️ Câu do người soạn viết, chưa đối chiếu Cambridge.</div></div>';
 }
+// Ghi chú / lời giải thích dài: tiêu đề riêng + UIFmt.rich (tách câu, gạch đầu dòng, ①②③) — học viên 2026-12-27: «viết không xuống dòng, nhìn không thị giác, khó tập trung»
+function noteBlock(cls, label, text){ return text ? `<div class="${cls} fmt"><div class="note-h">${label}</div>${UIFmt.rich(text)}</div>` : ''; }
+function noteHtml(d){ return d.note ? noteBlock('note', d.x ? '✏️ Ghi chú bổ sung' : '📓 Ghi chú trong sổ', d.note) : ''; }
+function flagHtml(d){ return d.flag ? noteBlock('flag', '⚠ Ghi chú của học viên', d.flag) : ''; }
+const DEEP = window.VOCAB_DEEP || {};
+function deepHtml(d){   // «🔎 Hiểu sâu nghĩa»: nghĩa lõi + từng nghĩa kèm ví dụ + so sánh (data_tu_vung_sau.js)
+  const m = DEEP[d.w]; if(!m) return '';
+  return '<div class="deep fmt"><b>🔎 Hiểu sâu nghĩa</b><div class="deep-core">' + UIFmt.rich(m.core) + '</div>'
+    + (m.senses||[]).map((s,i)=>`<div class="deep-sense"><span class="deep-n">${i+1}</span><div><b>${esc(s[0])}</b><div class="example">${esc(s[1])} <button class="play mini" data-word="${esc(s[1])}" data-lang="en-GB" title="Nghe (UK)">🔊</button><span class="vn">${esc(s[2])}</span></div></div></div>`).join('')
+    + (m.cmp ? `<div class="deep-cmp"><b>↔ So sánh</b>${UIFmt.rich(m.cmp)}</div>` : '')
+    + `<div class="vn" style="font-size:12px">✏️ Nguồn: ${esc(m.src||'chưa đối chiếu Cambridge')}</div></div>`;
+}
 function buildCard(d, hit2){
     const card = document.createElement('div');
     card.className = 'card';
@@ -206,8 +218,9 @@ function buildCard(d, hit2){
       </div>
       <div class="sense-label" ${d.sense2 ? '' : 'style="display:none"'}>Nghĩa 1${d.sense2 && d.sense2.mainLabel ? ' — ' + d.sense2.mainLabel : ''}:</div>
       <div class="def">${hasEN ? `<span class="en">${d.defEN}</span><br>` : ''}<span class="${hasEN ? 'vn' : 'vn-main'}">${vnText}</span></div>
-      ${d.note ? `<div class="note">${d.x ? '✏️ <b>Ghi chú bổ sung:</b>' : '📓 <b>Ghi chú trong sổ:</b>'} ${esc(d.note)}</div>` : ''}
-      ${d.flag ? `<div class="flag">⚠ <b>Ghi chú của học viên:</b> ${esc(d.flag)}</div>` : ''}
+      ${noteHtml(d)}
+      ${flagHtml(d)}
+      ${deepHtml(d)}
       <div class="example">${d.ex} <button class="play mini" data-word="${esc(d.ex)}" data-lang="en-GB" title="Nghe (UK)">🔊</button><span class="vn">${d.exVN}</span>${srcTag}</div>
       ${d.syn ? `<div class="syn">Đồng nghĩa: ${d.syn}</div>` : ''}
       ${(d.forms && d.forms.length) ? `<div class="forms"><b>Dạng từ khác (cùng gốc / họ hàng gần):</b><ul>${d.forms.map(formLi).join('')}</ul><div class="vn" style="font-size:12px">Phiên âm các dạng này viết theo dạng Anh–Anh thông dụng (US có thể khác, VD nguyên âm /əʊ/ → /oʊ/), nghĩa chưa đối chiếu Cambridge từng mục.</div></div>` : ''}
@@ -229,8 +242,9 @@ function buildPhraseCard(it, hit2){
     ${ph.ex ? `<div class="example">${esc(ph.ex).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>')} <button class="play mini" data-word="${esc(ph.ex.replace(/\*\*/g,''))}" data-lang="en-GB" title="Nghe (UK)">🔊</button>${ph.exVN ? `<span class="vn">${esc(ph.exVN)}</span>` : ''}</div>` : ''}
     <div class="note">✏️ Cụm và câu ví dụ do người soạn viết${ph.cam===1 ? '; ✔ cụm thấy trong kết quả tra Cambridge (bản tóm tắt)' : ph.cam===2 ? '; ~ cụm chỉ gặp gián tiếp trong Cambridge (bản tóm tắt)' : ', CHƯA đối chiếu Cambridge'}.${ph.ipaP ? ' Phiên âm cụm: US gần đúng, ghép từ từ điển CMU — chưa đối chiếu Cambridge.' : ''}</div>
     <div class="forms"><b>Từ gốc:</b> <b>${esc(d.w)}</b> <span class="pos">${esc(d.pos||'')}</span> UK ${esc(d.ipaUK||'')} <button class="play mini" data-word="${esc(sayW)}" data-lang="en-GB" title="Nghe (UK)">🔊</button> US ${esc(d.ipaUS||d.ipaUK||'')} <button class="play mini" data-word="${esc(sayW)}" data-lang="en-US" title="Nghe (US)">🔊</button> <span class="vn">— ${esc(plainText(d.vn||d.defVN||''))}</span>
-      ${d.note ? `<div class="note">${d.x ? '✏️ <b>Ghi chú bổ sung:</b>' : '📓 <b>Ghi chú trong sổ:</b>'} ${esc(d.note)}</div>` : ''}
-      ${d.flag ? `<div class="flag">⚠ <b>Ghi chú của học viên:</b> ${esc(d.flag)}</div>` : ''}</div>
+      ${noteHtml(d)}
+      ${flagHtml(d)}</div>
+    ${deepHtml(d)}
     ${others.length ? `<div class="phrases"><b>Cụm khác của từ «${esc(d.w)}»:</b><ul>${others.map(o=>`<li>"${esc(o.p)}"${o.ipaP ? ` <span class="ipa-ph" title="Phiên âm US gần đúng, ghép từ từ điển CMU (không phải Cambridge)">US ${esc(o.ipaP)}</span>` : ''} <span class="vn">— ${esc(o.vn)}</span></li>`).join('')}</ul></div>` : ''}
     ${moreHtml(d)}`;
   if(hit2) card.insertAdjacentHTML('afterbegin', UISearch.tag);
@@ -404,7 +418,8 @@ function renderWords(){
       const phs = [].concat(d.phrases||[], (d.sense2&&d.sense2.phrases)||[]);
       const fms = d.forms || [];
       const title = [d.w, d.vn].concat(phs.map(ph=>ph.p), fms.map(f=>f.w)).join(' ');
-      const body = [d.defVN,d.defEN,d.note,d.ex,d.exVN].concat((MORE[d.w]||[]).map(e=>e[0]+' '+e[1]), phs.map(ph=>[ph.vn,ph.ex,ph.exVN].join(' ')), fms.map(f=>[f.vn,f.ex,f.exVN].join(' '))).join(' ');
+      const dp = DEEP[d.w], deepTxt = dp ? [dp.core, dp.cmp].concat((dp.senses||[]).map(s=>s.join(' '))).join(' ') : '';
+      const body = [d.defVN,d.defEN,d.note,d.ex,d.exVN,deepTxt].concat((MORE[d.w]||[]).map(e=>e[0]+' '+e[1]), phs.map(ph=>[ph.vn,ph.ex,ph.exVN].join(' ')), fms.map(f=>[f.vn,f.ex,f.exVN].join(' '))).join(' ');
       const r = UISearch.test(q, title, body, scopeSel.scope());
       if(r>=0) hits.push({d,r});
     });

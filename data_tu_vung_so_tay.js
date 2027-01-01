@@ -145,14 +145,28 @@ VOCAB.push(
 
 VOCAB.push(
 {w:"enter",forms:[{w:"entrance",pos:"n",ipa:"/ˈentrəns/",vn:"lối vào"},{w:"entry",pos:"n",ipa:"/ˈentri/",vn:"sự vào; mục nhập"}],pos:"v",ipaUK:"/ˈentə(r)/",ipaUS:"/ˈentər/",t:"home",vn:"vào",note:"enter + nơi chốn, không có to (enter his house = vào nhà anh ấy).",ex:"Please enter the house quietly.",exVN:"Hãy vào nhà thật khẽ nhé.",phrases:[
-  {p:"enter a room",ipaP:"/ˈentər ə ˈruːm/",vn:"bước vào phòng",ex:"Knock before you **enter a room**.",exVN:"Hãy gõ cửa trước khi vào phòng."}]},
+  {p:"enter a room",ipaP:"/ˈentər ə ˈruːm/",vn:"bước vào phòng",ex:"Knock before you **enter a room**.",exVN:"Hãy gõ cửa trước khi vào phòng."},
+  {p:"enter a password",ipaP:"/ˈentər ə ˈpæswɜːrd/",vn:"nhập mật khẩu",ex:"You have to **enter a password** to log in.",exVN:"Bạn phải nhập mật khẩu để đăng nhập."},
+  {p:"enter a competition",ipaP:"/ˈentər ə ˌkɑːmpəˈtɪʃən/",vn:"tham gia cuộc thi",ex:"She decided to **enter a competition** for young singers.",exVN:"Cô ấy quyết định tham gia một cuộc thi cho ca sĩ trẻ."},
+  {p:"enter the building",ipaP:"/ˈentər ðə ˈbɪldɪŋ/",vn:"vào tòa nhà",ex:"Please show your card before you **enter the building**.",exVN:"Vui lòng xuất trình thẻ trước khi vào tòa nhà."},
+  {p:"enter politics",ipaP:"/ˈentər ˈpɑːləˌtɪks/",vn:"bước vào chính trường",ex:"He wants to **enter politics** one day.",exVN:"Anh ấy muốn bước vào chính trường một ngày nào đó."},
+  {p:"enter into an agreement",ipaP:"/ˈentər ɪntuː ən əˈɡriːmənt/",vn:"bắt đầu một thỏa thuận",ex:"The two companies will **enter into an agreement** next month.",exVN:"Hai công ty sẽ ký kết một thỏa thuận vào tháng tới.",cam:2},
+  {p:"enter the fray",ipaP:"/ˈentər ðə ˈfreɪ/",vn:"nhảy vào cuộc tranh đua",ex:"A new rival decided to **enter the fray**.",exVN:"Một đối thủ mới quyết định nhảy vào cuộc.",cam:1},
+  {p:"enter the country",ipaP:"/ˈentər ðə ˈkʌntri/",vn:"nhập cảnh",ex:"You need a visa to **enter the country**.",exVN:"Bạn cần có thị thực để nhập cảnh."}]},
 {w:"neighbourhood",pos:"n",ipaUK:"/ˈneɪbəhʊd/",ipaUS:"/ˈneɪbərhʊd/",t:"home",vn:"khu phố, vùng lân cận (và những người sống ở đó)",note:"Người hàng xóm = neighbour. Mỹ viết neighborhood.",flag:"Sổ ghi “xóm, hàng xóm” và còn một nghĩa nữa mình không đọc được. Đã chỉnh: hàng xóm (một người) là neighbour, neighbourhood là cả khu.",ex:"The children in my friend's neighbourhood tease him.",exVN:"Bọn trẻ trong xóm của bạn tôi hay chọc nó.",phrases:[
   {p:"a quiet neighbourhood",ipaP:"/ə ˈkwaɪət ˈneɪbərhʊd/",vn:"khu dân cư yên tĩnh",ex:"We live in **a quiet neighbourhood**.",exVN:"Chúng tôi sống ở một khu dân cư yên tĩnh."}]},
 {w:"corner",pos:"n",ipaUK:"/ˈkɔːnə(r)/",ipaUS:"/ˈkɔːrnər/",t:"home",vn:"góc (nhà, đường)",ex:"The shop is at the corner of the street.",exVN:"Cửa hàng ở góc đường.",phrases:[
   {p:"around the corner",ipaP:"/ərˈaʊnd ðə ˈkɔːrnər/",vn:"ở ngay gần đây",ex:"The bank is just **around the corner**.",exVN:"Ngân hàng ở ngay gần đây thôi."},
   {p:"turn the corner",ipaP:"/ˈtɜːrn ðə ˈkɔːrnər/",vn:"rẽ qua góc đường",ex:"**Turn the corner** and you'll see the station.",exVN:"Rẽ qua góc đường là bạn sẽ thấy nhà ga."},
   {p:"on the corner",ipaP:"/ɑːn ðə ˈkɔːrnər/",vn:"ở góc đường",ex:"There's a coffee shop **on the corner**.",exVN:"Có một quán cà phê ở góc đường."},
-  {p:"in the corner of the room",ipaP:"/ɪn ðə ˈkɔːrnər əv ðə ˈruːm/",vn:"ở góc phòng",ex:"Put the plant **in the corner of the room**.",exVN:"Đặt chậu cây ở góc phòng nhé."}]},
+  {p:"in the corner of the room",ipaP:"/ɪn ðə ˈkɔːrnər əv ðə ˈruːm/",vn:"ở góc phòng",ex:"Put the plant **in the corner of the room**.",exVN:"Đặt chậu cây ở góc phòng nhé."},
+  {p:"a street corner",ipaP:"/ə ˈstriːt ˈkɔːrnər/",vn:"góc phố",ex:"He waited on **a street corner** near the station.",exVN:"Anh ấy đợi ở một góc phố gần nhà ga."},
+  {p:"a corner shop",ipaP:"/ə ˈkɔːrnər ˈʃɑːp/",vn:"cửa hàng tạp hóa ở góc phố",ex:"I bought some milk at **the corner shop**.",exVN:"Tôi mua ít sữa ở cửa hàng tạp hóa góc phố."},
+  {p:"cut corners",ipaP:"/ˈkʌt ˈkɔːrnərz/",vn:"làm ẩu, bớt xén để tiết kiệm",ex:"Don't **cut corners** when you build a house.",exVN:"Đừng làm ẩu khi xây nhà."},
+  {p:"just around the corner",ipaP:"/ˈdʒʌst ərˈaʊnd ðə ˈkɔːrnər/",vn:"rất gần, sắp đến",ex:"Summer is **just around the corner**.",exVN:"Mùa hè sắp đến rồi.",cam:1},
+  {p:"out of the corner of your eye",ipaP:"/ˈaʊt əv ðə ˈkɔːrnər əv jɔːr ˈaɪ/",vn:"liếc qua, nhìn thoáng qua",ex:"I saw a cat **out of the corner of my eye**.",exVN:"Tôi thoáng thấy một con mèo ở khóe mắt.",cam:1},
+  {p:"a quiet corner",ipaP:"/ə ˈkwaɪət ˈkɔːrnər/",vn:"một góc yên tĩnh",ex:"We found **a quiet corner** in the library.",exVN:"Chúng tôi tìm được một góc yên tĩnh trong thư viện."},
+  {p:"a corner table",ipaP:"/ə ˈkɔːrnər ˈteɪbəl/",vn:"bàn ở góc",ex:"Could we have **a corner table**, please?",exVN:"Cho chúng tôi một bàn ở góc được không?"}]},
 {w:"bathroom",pos:"n",ipaUK:"/ˈbɑːθruːm/",ipaUS:"/ˈbæθruːm/",t:"home",vn:"phòng tắm",ex:"My house has two bedrooms and one bathroom.",exVN:"Nhà tôi có hai phòng ngủ và một phòng tắm.",phrases:[
   {p:"use the bathroom",ipaP:"/ˈjuːz ðə ˈbæθruːm/",vn:"đi vệ sinh (nói lịch sự; Anh–Mỹ)",ex:"Excuse me, can I **use the bathroom**?",exVN:"Xin lỗi, tôi dùng nhà vệ sinh được không?"}]},
 {w:"restroom",pos:"n",ipaUK:"/ˈrestruːm/",t:"home",vn:"nhà vệ sinh",note:"Cách nói nơi công cộng, hay dùng ở Mỹ.",ex:"Where is the restroom?",exVN:"Nhà vệ sinh ở đâu?",phrases:[
@@ -194,16 +208,43 @@ VOCAB.push(
   {p:"make room for",ipaP:"/ˈmeɪk ˈruːm ˈfɔːr/",vn:"nhường chỗ cho",ex:"Let me **make room for** your bag.",exVN:"Để tôi dọn chỗ cho túi của bạn."},
   {p:"room to spare",ipaP:"/ˈruːm tə ˈsper/",vn:"còn dư chỗ",ex:"Don't worry, we have **room to spare**.",exVN:"Đừng lo, chúng ta còn dư chỗ."},
   {p:"a double room",ipaP:"/ə ˈdʌbəl ˈruːm/",vn:"phòng đôi",ex:"Do you have **a double room** available?",exVN:"Bên bạn còn phòng đôi không?"},
-  {p:"room for improvement",ipaP:"/ˈruːm fər ˌɪmˈpruːvmənt/",vn:"còn chỗ để cải thiện",ex:"Your essay is good, but there's **room for improvement**.",exVN:"Bài luận của bạn khá tốt, nhưng vẫn còn chỗ để cải thiện."}]},
+  {p:"room for improvement",ipaP:"/ˈruːm fər ˌɪmˈpruːvmənt/",vn:"còn chỗ để cải thiện",ex:"Your essay is good, but there's **room for improvement**.",exVN:"Bài luận của bạn khá tốt, nhưng vẫn còn chỗ để cải thiện."},
+  {p:"enough room",ipaP:"/əˈnʌf ˈruːm/",vn:"đủ chỗ",ex:"Is there **enough room** for everyone in the car?",exVN:"Trong xe có đủ chỗ cho mọi người không?"},
+  {p:"a spare room",ipaP:"/ə ˈsper ˈruːm/",vn:"phòng trống (dự phòng)",ex:"We use **a spare room** as an office.",exVN:"Chúng tôi dùng một phòng trống làm văn phòng."},
+  {p:"share a room",ipaP:"/ˈʃer ə ˈruːm/",vn:"ở chung phòng",ex:"The two sisters **share a room**.",exVN:"Hai chị em ở chung một phòng."},
+  {p:"room service",ipaP:"/ˈruːm ˈsɜːrvəs/",vn:"dịch vụ phòng (khách sạn)",ex:"We ordered breakfast through **room service**.",exVN:"Chúng tôi gọi bữa sáng qua dịch vụ phòng."},
+  {p:"room temperature",ipaP:"/ˈruːm ˈtempərətʃər/",vn:"nhiệt độ phòng",ex:"Let the butter come to **room temperature**.",exVN:"Để bơ về nhiệt độ phòng."},
+  {p:"a single room",ipaP:"/ə ˈsɪŋɡəl ˈruːm/",vn:"phòng đơn",ex:"Do you have **a single room** for tonight?",exVN:"Tối nay bạn còn phòng đơn không?"},
+  {p:"leave room for",ipaP:"/ˈliːv ˈruːm ˈfɔːr/",vn:"chừa chỗ cho",ex:"**Leave room for** dessert; it is delicious.",exVN:"Hãy chừa bụng cho món tráng miệng, nó rất ngon."}]},
 {w:"space",forms:[{w:"spacious",pos:"adj",ipa:"/ˈspeɪʃəs/",vn:"rộng rãi"}],pos:"n",ipaUK:"/speɪs/",t:"home",vn:"không gian (không đếm được); chỗ đỗ xe (đếm được)",note:"Space không đếm được, nhưng bãi đỗ xe thì đếm được: a free parking space.",ex:"There is no space left on the desk.",exVN:"Không còn chỗ trống trên bàn.",exSrc:"so",phrases:[
   {p:"save space",ipaP:"/ˈseɪv ˈspeɪs/",vn:"tiết kiệm diện tích",ex:"Folding chairs **save space**.",exVN:"Ghế gấp giúp tiết kiệm diện tích."},
   {p:"a parking space",ipaP:"/ə ˈpɑːrkɪŋ ˈspeɪs/",vn:"chỗ đỗ xe",ex:"I can't find **a parking space**.",exVN:"Tôi không tìm được chỗ đỗ xe."},
   {p:"a lot of space",ipaP:"/ə ˈlɑːt əv ˈspeɪs/",vn:"nhiều chỗ, rộng rãi",ex:"This apartment has **a lot of space**.",exVN:"Căn hộ này rất rộng rãi."},
-  {p:"storage space",ipaP:"/ˈstɔːrədʒ ˈspeɪs/",vn:"chỗ chứa đồ",ex:"We need more **storage space**.",exVN:"Chúng ta cần thêm chỗ chứa đồ."}]},
+  {p:"storage space",ipaP:"/ˈstɔːrədʒ ˈspeɪs/",vn:"chỗ chứa đồ",ex:"We need more **storage space**.",exVN:"Chúng ta cần thêm chỗ chứa đồ."},
+  {p:"outer space",ipaP:"/ˈaʊtər ˈspeɪs/",vn:"ngoài không gian, vũ trụ",ex:"The film is set in **outer space**.",exVN:"Bộ phim lấy bối cảnh ngoài vũ trụ.",cam:1},
+  {p:"empty space",ipaP:"/ˈempti ˈspeɪs/",vn:"khoảng trống",ex:"Put the plant in the **empty space** next to the window.",exVN:"Đặt cây vào khoảng trống cạnh cửa sổ.",cam:1},
+  {p:"blank space",ipaP:"/ˈblæŋk ˈspeɪs/",vn:"chỗ để trống (trên giấy, biểu mẫu)",ex:"Write your name in the **blank space** at the top.",exVN:"Hãy viết tên vào chỗ để trống ở phía trên.",cam:1},
+  {p:"floor space",ipaP:"/ˈflɔːr ˈspeɪs/",vn:"diện tích sàn",ex:"This shop has very little **floor space**.",exVN:"Cửa hàng này có rất ít diện tích sàn.",cam:1},
+  {p:"public space",ipaP:"/ˈpʌblɪk ˈspeɪs/",vn:"không gian công cộng",ex:"The city built a new **public space** beside the river.",exVN:"Thành phố xây một không gian công cộng mới bên sông.",cam:1},
+  {p:"office space",ipaP:"/ˈɑːfɪs ˈspeɪs/",vn:"diện tích văn phòng",ex:"They are renting more **office space** downtown.",exVN:"Họ đang thuê thêm diện tích văn phòng ở trung tâm."},
+  {p:"living space",ipaP:"/ˈlɪvɪŋ ˈspeɪs/",vn:"không gian sống",ex:"The flat has a small **living space** but a big balcony.",exVN:"Căn hộ có không gian sống nhỏ nhưng ban công rộng."},
+  {p:"open space",ipaP:"/ˈoʊpən ˈspeɪs/",vn:"khoảng đất trống, không gian thoáng",ex:"Children need an **open space** to run around.",exVN:"Trẻ con cần một khoảng đất trống để chạy nhảy."},
+  {p:"personal space",ipaP:"/ˈpɜːrsɪnəl ˈspeɪs/",vn:"khoảng cách riêng tư (không gian cá nhân)",ex:"Please give him some **personal space**.",exVN:"Hãy cho anh ấy chút không gian riêng."},
+  {p:"free space",ipaP:"/ˈfriː ˈspeɪs/",vn:"chỗ trống còn dùng được",ex:"Is there any **free space** on your hard drive?",exVN:"Ổ cứng của bạn còn chỗ trống không?"},
+  {p:"space bar",ipaP:"/ˈspeɪs ˈbɑːr/",vn:"phím cách (bàn phím)",ex:"Press the **space bar** to pause the video.",exVN:"Bấm phím cách để tạm dừng video."}]},
 {w:"glass",pos:"n",ipaUK:"/ɡlɑːs/",ipaUS:"/ɡlæs/",t:"home",vn:"thủy tinh (không đếm được); ly, cốc (đếm được)",ex:"Be careful, the window is made of glass.",exVN:"Cẩn thận, cửa sổ làm bằng kính.",phrases:[
   {p:"a glass of water",ipaP:"/ə ˈɡlæs əv ˈwɔːtər/",vn:"một ly nước",ex:"Could I have **a glass of water**, please?",exVN:"Cho tôi xin một ly nước."},
   {p:"a glass of wine",ipaP:"/ə ˈɡlæs əv ˈwaɪn/",vn:"một ly rượu vang",ex:"She ordered **a glass of wine**.",exVN:"Cô ấy gọi một ly rượu vang."},
-  {p:"broken glass",ipaP:"/ˈbroʊkən ˈɡlæs/",vn:"kính vỡ, mảnh thủy tinh",ex:"Watch out for the **broken glass**!",exVN:"Coi chừng mảnh kính vỡ!"}]}
+  {p:"broken glass",ipaP:"/ˈbroʊkən ˈɡlæs/",vn:"kính vỡ, mảnh thủy tinh",ex:"Watch out for the **broken glass**!",exVN:"Coi chừng mảnh kính vỡ!"},
+  {p:"a glass of milk",ipaP:"/ə ˈɡlæs əv ˈmɪlk/",vn:"một ly sữa",ex:"He drinks **a glass of milk** before bed.",exVN:"Anh ấy uống một ly sữa trước khi ngủ."},
+  {p:"a wine glass",ipaP:"/ə ˈwaɪn ˈɡlæs/",vn:"ly uống rượu vang",ex:"Be careful with that **wine glass**.",exVN:"Cẩn thận với cái ly rượu vang đó."},
+  {p:"a glass door",ipaP:"/ə ˈɡlæs ˈdɔːr/",vn:"cửa kính",ex:"The shop has **a glass door** at the front.",exVN:"Cửa hàng có một cửa kính ở phía trước."},
+  {p:"a pair of glasses",ipaP:"/ə ˈper əv ˈɡlæsəz/",vn:"một cặp kính",ex:"He lost **a pair of glasses** on the train.",exVN:"Anh ấy làm mất một cặp kính trên tàu.",cam:1},
+  {p:"reading glasses",ipaP:"/ˈriːdɪŋ ˈɡlæsəz/",vn:"kính đọc sách",ex:"Where did I put my **reading glasses**?",exVN:"Tôi để kính đọc sách ở đâu rồi nhỉ?"},
+  {p:"wear glasses",ipaP:"/ˈwer ˈɡlæsəz/",vn:"đeo kính",ex:"My grandfather has to **wear glasses** all day.",exVN:"Ông tôi phải đeo kính cả ngày."},
+  {p:"a glass jar",ipaP:"/ə ˈɡlæs ˈdʒɑːr/",vn:"lọ thủy tinh",ex:"Keep the sugar in **a glass jar**.",exVN:"Hãy giữ đường trong một lọ thủy tinh."},
+  {p:"stained glass",ipaP:"/ˈsteɪnd ˈɡlæs/",vn:"kính màu (cửa sổ nhà thờ)",ex:"The church has beautiful **stained glass** windows.",exVN:"Nhà thờ có những ô cửa kính màu rất đẹp.",cam:1},
+  {p:"a magnifying glass",ipaP:"/ə ˈmæɡnəˌfaɪɪŋ ˈɡlæs/",vn:"kính lúp",ex:"She read the tiny print with **a magnifying glass**.",exVN:"Cô ấy đọc dòng chữ nhỏ bằng kính lúp.",cam:1}]}
 );
 
 VOCAB.push(
@@ -226,6 +267,7 @@ VOCAB.push(
   {p:"drink water",ipaP:"/ˈdrɪŋk ˈwɔːtər/",vn:"uống nước",ex:"You should **drink water** after exercise.",exVN:"Bạn nên uống nước sau khi tập thể dục."},
   {p:"have a drink",ipaP:"/hæv ə ˈdrɪŋk/",vn:"uống gì đó",ex:"Would you like to **have a drink**?",exVN:"Bạn muốn uống gì đó không?"}]},
 {w:"have (a meal / a drink)",say:"have a coffee",pos:"v",ipaUK:"/hæv/",t:"food",vn:"ăn / uống (nói tự nhiên về bữa ăn, đồ uống)",note:"have breakfast / lunch / dinner = ăn bữa đó · have a coffee / a drink = uống. Have ở đây chỉ là cách nói thông dụng cho ăn / uống.",flag:"Sổ ghi “vừa ăn vừa làm việc khác / vừa uống vừa trò chuyện”. Đã bỏ ý này: cách dùng chuẩn là have = ăn / uống, không hàm ý làm việc kèm (chưa đối chiếu Cambridge).",ex:"Do you want to have a coffee?",exVN:"Bạn có muốn uống cà phê không?",exSrc:"so",phrases:[
+  {p:"have (breakfast / lunch / dinner)",vn:"ăn sáng / ăn trưa / ăn tối",cam:2,ex:"We usually **have dinner** at seven.",exVN:"Chúng tôi thường ăn tối lúc bảy giờ."},
   {p:"have a quick lunch",ipaP:"/hæv ə ˈkwɪk ˈlʌntʃ/",vn:"ăn trưa nhanh",ex:"I only have time to **have a quick lunch** today.",exVN:"Hôm nay tôi chỉ có thời gian ăn trưa nhanh."},
   {p:"have a cup of tea",ipaP:"/hæv ə ˈkʌp əv ˈtiː/",vn:"uống một tách trà",ex:"Would you like to **have a cup of tea**?",exVN:"Bạn có muốn uống một tách trà không?"},
   {p:"have lunch with someone",ipaP:"/hæv ˈlʌntʃ wɪð ˈsʌmˌwʌn/",vn:"ăn trưa với ai",ex:"I'm going to **have lunch with** my manager today.",exVN:"Hôm nay tôi sẽ ăn trưa với quản lý."}]},
@@ -255,7 +297,7 @@ VOCAB.push(
 {w:"salt",forms:[{w:"salty",pos:"adj",ipa:"/ˈsɔːlti/",vn:"mặn"}],pos:"n",ipaUK:"/sɔːlt/",t:"food",vn:"muối",ex:"Please pass the salt.",exVN:"Làm ơn đưa giúp tôi lọ muối.",phrases:[
   {p:"add salt",ipaP:"/ˈæd ˈsɔːlt/",vn:"thêm muối",ex:"Please **add salt** to the soup.",exVN:"Làm ơn thêm muối vào súp."},
   {p:"pass the salt",ipaP:"/ˈpæs ðə ˈsɔːlt/",vn:"đưa giúp lọ muối",ex:"Could you **pass the salt**, please?",exVN:"Bạn đưa giúp tôi lọ muối nhé?"}]},
-{w:"sand",pos:"n",ipaUK:"/sænd/",t:"food",vn:"cát",ex:"The children are playing in the sand.",exVN:"Bọn trẻ đang chơi cát.",phrases:[
+{w:"sand",pos:"n",ipaUK:"/sænd/",t:"nature",vn:"cát",ex:"The children are playing in the sand.",exVN:"Bọn trẻ đang chơi cát.",phrases:[
   {p:"a sandy beach",ipaP:"/ə ˈsændi ˈbiːtʃ/",vn:"bãi biển cát",ex:"We found **a sandy beach** near the hotel.",exVN:"Chúng tôi tìm được một bãi biển cát gần khách sạn."},
   {p:"sand in your shoes",ipaP:"/ˈsænd ɪn jɔːr ˈʃuːz/",vn:"cát trong giày",ex:"I've got **sand in my shoes** again.",exVN:"Giày tôi lại dính cát rồi."}]},
 {w:"wheat",pos:"n",ipaUK:"/wiːt/",t:"food",vn:"lúa mì",ex:"Bread is made from wheat.",exVN:"Bánh mì làm từ lúa mì.",phrases:[
@@ -264,7 +306,7 @@ VOCAB.push(
 {w:"flour",pos:"n",ipaUK:"/ˈflaʊə(r)/",ipaUS:"/ˈflaʊər/",t:"food",vn:"bột (mì)",ex:"I need two cups of flour for the cake.",exVN:"Tôi cần hai cốc bột để làm bánh.",phrases:[
   {p:"a bag of flour",ipaP:"/ə ˈbæɡ əv ˈflaʊər/",vn:"một túi bột",ex:"We need **a bag of flour** and some eggs.",exVN:"Chúng ta cần một túi bột và vài quả trứng."},
   {p:"plain flour",ipaP:"/ˈpleɪn ˈflaʊər/",vn:"bột mì thường (Anh–Anh)",ex:"Does this recipe use **plain flour**?",exVN:"Công thức này có dùng bột mì thường không?"}]},
-{w:"stuff",pos:"n",ipaUK:"/stʌf/",t:"food",vn:"đồ, đồ đạc, thứ (không đếm được)",ex:"What's this black stuff?",exVN:"Cái đồ đen này là gì vậy?",exSrc:"so",phrases:[
+{w:"stuff",pos:"n",ipaUK:"/stʌf/",t:"things",vn:"đồ, đồ đạc, thứ (không đếm được)",ex:"What's this black stuff?",exVN:"Cái đồ đen này là gì vậy?",exSrc:"so",phrases:[
   {p:"my stuff",ipaP:"/maɪ ˈstʌf/",vn:"đồ của tôi",ex:"Can you watch **my stuff** for a minute?",exVN:"Bạn trông đồ giúp tôi một lát được không?"},
   {p:"and stuff like that",ipaP:"/ən ˈstʌf ˈlaɪk ˈðæt/",vn:"và những thứ tương tự",ex:"We talked about work **and stuff like that**.",exVN:"Chúng tôi nói về công việc và những chuyện như vậy."},
   {p:"good stuff",ipaP:"/ˈɡʊd ˈstʌf/",vn:"đồ hay, đồ ngon",ex:"This coffee is really **good stuff**.",exVN:"Cà phê này đúng là đồ ngon."}]},
@@ -276,16 +318,16 @@ VOCAB.push(
   {p:"black coffee",ipaP:"/ˈblæk ˈkɔːfi/",vn:"cà phê đen",ex:"I drink **black coffee** every morning.",exVN:"Sáng nào tôi cũng uống cà phê đen."},
   {p:"coffee with milk",ipaP:"/ˈkɔːfi wɪð ˈmɪlk/",vn:"cà phê sữa",ex:"I'll have **coffee with milk**, please.",exVN:"Cho tôi cà phê sữa."},
   {p:"make a pot of coffee",ipaP:"/ˈmeɪk ə ˈpɑːt əv ˈkɔːfi/",vn:"pha một bình cà phê",ex:"I'll **make a pot of coffee**.",exVN:"Tôi sẽ pha một bình cà phê."}]},
-{w:"pill",pos:"n",ipaUK:"/pɪl/",t:"food",vn:"viên thuốc",note:"take a pill / take pills = uống thuốc (viên). “the pill” riêng thường chỉ thuốc tránh thai.",flag:"Sổ ghi “take the pill = uống thuốc”. Đã chỉnh: nói chung thì “take a pill / take pills”; “the pill” đứng một mình thường là thuốc tránh thai (chỉ một viên cụ thể thì vẫn nói “take the pill I gave you”).",ex:"I take two pills three times a day.",exVN:"Tôi uống hai viên, ba lần một ngày.",phrases:[
+{w:"pill",pos:"n",ipaUK:"/pɪl/",t:"health",vn:"viên thuốc",note:"take a pill / take pills = uống thuốc (viên). “the pill” riêng thường chỉ thuốc tránh thai.",flag:"Sổ ghi “take the pill = uống thuốc”. Đã chỉnh: nói chung thì “take a pill / take pills”; “the pill” đứng một mình thường là thuốc tránh thai (chỉ một viên cụ thể thì vẫn nói “take the pill I gave you”).",ex:"I take two pills three times a day.",exVN:"Tôi uống hai viên, ba lần một ngày.",phrases:[
   {p:"take a pill",ipaP:"/ˈteɪk ə ˈpɪl/",vn:"uống một viên thuốc",ex:"Did you **take your pill** this morning?",exVN:"Sáng nay bạn uống thuốc chưa?"},
   {p:"sleeping pill",ipaP:"/ˈsliːpɪŋ ˈpɪl/",vn:"thuốc ngủ",ex:"I don't like taking **sleeping pills**.",exVN:"Tôi không thích uống thuốc ngủ."}]},
-{w:"T-shirt",pos:"n",ipaUK:"/ˈtiː ʃɜːt/",ipaUS:"/ˈtiː ʃɜːrt/",t:"food",vn:"áo thun không cổ",ex:"He wears a white T-shirt.",exVN:"Anh ấy mặc áo thun trắng.",phrases:[
+{w:"T-shirt",pos:"n",ipaUK:"/ˈtiː ʃɜːt/",ipaUS:"/ˈtiː ʃɜːrt/",t:"things",vn:"áo thun không cổ",ex:"He wears a white T-shirt.",exVN:"Anh ấy mặc áo thun trắng.",phrases:[
   {p:"a plain T-shirt",ipaP:"/ə ˈpleɪn ˈtiː ˈʃɜːrt/",vn:"áo thun trơn",ex:"I'm looking for **a plain T-shirt** in size M.",exVN:"Tôi đang tìm một cái áo thun trơn cỡ M."},
   {p:"wear a T-shirt",ipaP:"/ˈwer ə ˈtiː ˈʃɜːrt/",vn:"mặc áo thun",ex:"Can I **wear a T-shirt** to the office?",exVN:"Tôi có thể mặc áo thun đến văn phòng không?"}]},
-{w:"polo shirt",pos:"n",ipaUK:"/ˈpəʊləʊ ʃɜːt/",ipaUS:"/ˈpoʊloʊ ʃɜːrt/",t:"food",vn:"áo thun có cổ",ex:"Our staff wear blue polo shirts.",exVN:"Nhân viên của chúng tôi mặc áo thun có cổ màu xanh.",phrases:[
+{w:"polo shirt",pos:"n",ipaUK:"/ˈpəʊləʊ ʃɜːt/",ipaUS:"/ˈpoʊloʊ ʃɜːrt/",t:"things",vn:"áo thun có cổ",ex:"Our staff wear blue polo shirts.",exVN:"Nhân viên của chúng tôi mặc áo thun có cổ màu xanh.",phrases:[
   {p:"a company polo shirt",ipaP:"/ə ˈkʌmpəˌniː ˈpoʊloʊ ˈʃɜːrt/",vn:"áo thun có cổ đồng phục công ty",ex:"Everyone gets **a company polo shirt** on the first day.",exVN:"Ai cũng được phát áo thun đồng phục công ty vào ngày đầu tiên."},
   {p:"a navy polo shirt",ipaP:"/ə ˈneɪvi ˈpoʊloʊ ˈʃɜːrt/",vn:"áo thun có cổ màu xanh navy",ex:"Do you have **a navy polo shirt** in a larger size?",exVN:"Bạn có áo thun có cổ màu xanh navy cỡ lớn hơn không?"}]},
-{w:"shirt",pos:"n",ipaUK:"/ʃɜːt/",ipaUS:"/ʃɜːrt/",t:"food",vn:"áo sơ mi",ex:"I spilled coffee on my shirt.",exVN:"Tôi làm đổ cà phê lên áo sơ mi.",phrases:[
+{w:"shirt",pos:"n",ipaUK:"/ʃɜːt/",ipaUS:"/ʃɜːrt/",t:"things",vn:"áo sơ mi",ex:"I spilled coffee on my shirt.",exVN:"Tôi làm đổ cà phê lên áo sơ mi.",phrases:[
   {p:"iron a shirt",ipaP:"/ˈaɪərn ə ˈʃɜːrt/",vn:"ủi áo sơ mi",ex:"I need to **iron my shirt** before the interview.",exVN:"Tôi cần ủi áo sơ mi trước buổi phỏng vấn."},
   {p:"button up your shirt",ipaP:"/ˈbʌtən ˈʌp jɔːr ˈʃɜːrt/",vn:"cài nút áo sơ mi",ex:"Don't forget to **button up your shirt**.",exVN:"Đừng quên cài nút áo sơ mi nhé."},
   {p:"a white shirt",ipaP:"/ə ˈwaɪt ˈʃɜːrt/",vn:"áo sơ mi trắng",ex:"He came to the meeting in **a white shirt**.",exVN:"Anh ấy đến cuộc họp trong chiếc áo sơ mi trắng."}]},
@@ -878,7 +920,13 @@ VOCAB.push(
 {w:"container",pos:"n",ipaUK:"/kənˈteɪnə(r)/",ipaUS:"/kənˈteɪnər/",t:"home",vn:"hộp đựng, vật chứa; công-ten-nơ",ex:"Keep the rice in a container.",exVN:"Hãy giữ gạo trong hộp đựng.",phrases:[
   {p:"a plastic container",ipaP:"/ə ˈplæstɪk kənˈteɪnər/",vn:"hộp nhựa",ex:"Can I have **a plastic container** for the leftovers?",exVN:"Cho tôi xin một cái hộp nhựa đựng đồ ăn thừa được không?"},
   {p:"an airtight container",ipaP:"/ən ˈerˌtaɪt kənˈteɪnər/",vn:"hộp kín khí",ex:"Store the coffee in **an airtight container**.",exVN:"Hãy cất cà phê trong hộp kín khí."},
-  {p:"a shipping container",ipaP:"/ə ˈʃɪpɪŋ kənˈteɪnər/",vn:"công-ten-nơ vận chuyển",ex:"The goods arrived in **a shipping container**.",exVN:"Hàng đã đến trong một công-ten-nơ vận chuyển."}]},
+  {p:"a shipping container",ipaP:"/ə ˈʃɪpɪŋ kənˈteɪnər/",vn:"công-ten-nơ vận chuyển",ex:"The goods arrived in **a shipping container**.",exVN:"Hàng đã đến trong một công-ten-nơ vận chuyển."},
+  {p:"a storage container",ipaP:"/ə ˈstɔːrədʒ kənˈteɪnər/",vn:"hộp / thùng đựng đồ",ex:"I keep my winter clothes in **a storage container**.",exVN:"Tôi cất quần áo mùa đông trong một cái thùng đựng đồ."},
+  {p:"a food container",ipaP:"/ə ˈfuːd kənˈteɪnər/",vn:"hộp đựng thức ăn",ex:"Bring **a food container** for the leftovers.",exVN:"Hãy mang theo hộp đựng thức ăn cho đồ ăn thừa."},
+  {p:"an empty container",ipaP:"/ən ˈempti kənˈteɪnər/",vn:"hộp rỗng",ex:"Please throw away **the empty container**.",exVN:"Vui lòng vứt cái hộp rỗng đi."},
+  {p:"a glass container",ipaP:"/ə ˈɡlæs kənˈteɪnər/",vn:"hộp thủy tinh",ex:"Soup keeps well in **a glass container**.",exVN:"Súp để được lâu trong hộp thủy tinh."},
+  {p:"a container ship",ipaP:"/ə kənˈteɪnər ˈʃɪp/",vn:"tàu chở công-ten-nơ",ex:"A huge **container ship** entered the harbour.",exVN:"Một con tàu chở công-ten-nơ khổng lồ vào cảng."},
+  {p:"a container port",ipaP:"/ə kənˈteɪnər ˈpɔːrt/",vn:"cảng công-ten-nơ",ex:"It is the busiest **container port** in the region.",exVN:"Đây là cảng công-ten-nơ bận rộn nhất khu vực."}]},
 {w:"miracle",forms:[{w:"miraculous",pos:"adj",ipa:"/mɪˈrækjələs/",vn:"kỳ diệu"}],pos:"n",ipaUK:"/ˈmɪrəkl/",t:"nature",vn:"phép màu, điều kỳ diệu",note:"Sổ viết số nhiều: miracles.",ex:"It was a miracle that nobody was hurt.",exVN:"Thật là một phép màu khi không ai bị thương.",phrases:[
   {p:"it's a miracle",ipaP:"/ˈɪts ə ˈmɪrəkl/",vn:"thật là một điều kỳ diệu",ex:"**It's a miracle** that you passed the exam!",exVN:"Bạn thi đậu thật là một điều kỳ diệu!"},
   {p:"work miracles",ipaP:"/ˈwɜːrk ˈmɪrəkəlz/",vn:"làm nên điều kỳ diệu",ex:"A good night's sleep can **work miracles**.",exVN:"Một giấc ngủ ngon có thể làm nên điều kỳ diệu."}]},
@@ -1370,13 +1418,25 @@ VOCAB.push(
   {p:"book a room",ipaP:"/ˈbʊk ə ˈruːm/",vn:"đặt phòng (khách sạn)",cam:1,ex:"We **booked a room** for two nights.",exVN:"Chúng tôi đã đặt một phòng trong hai đêm."},
   {p:"book a flight",ipaP:"/ˈbʊk ə ˈflaɪt/",vn:"đặt vé máy bay",cam:1,ex:"Have you **booked your flight** yet?",exVN:"Bạn đã đặt vé máy bay chưa?"},
   {p:"fully booked",ipaP:"/ˈfʊli ˈbʊkt/",vn:"kín chỗ, hết chỗ",cam:1,ex:"Sorry, we're **fully booked** tonight.",exVN:"Xin lỗi, tối nay chúng tôi hết chỗ."},
-  {p:"book in advance",ipaP:"/ˈbʊk ɪn ədˈvæns/",vn:"đặt trước (từ sớm)",ex:"It's cheaper if you **book in advance**.",exVN:"Đặt trước từ sớm thì rẻ hơn."}]},
+  {p:"book in advance",ipaP:"/ˈbʊk ɪn ədˈvæns/",vn:"đặt trước (từ sớm)",ex:"It's cheaper if you **book in advance**.",exVN:"Đặt trước từ sớm thì rẻ hơn."},
+  {p:"book a taxi",ipaP:"/ˈbʊk ə ˈtæksi/",vn:"gọi / đặt taxi",ex:"Shall I **book a taxi** to the airport for you?",exVN:"Tôi đặt taxi ra sân bay cho bạn nhé?"},
+  {p:"book a seat",ipaP:"/ˈbʊk ə ˈsiːt/",vn:"đặt chỗ ngồi",ex:"You should **book a seat** on the night train.",exVN:"Bạn nên đặt chỗ trên chuyến tàu đêm.",cam:2},
+  {p:"booked up",ipaP:"/ˈbʊkt ˈʌp/",vn:"kín chỗ, hết chỗ",ex:"The hotels are all **booked up** this weekend.",exVN:"Cuối tuần này khách sạn nào cũng kín chỗ."},
+  {p:"cancel a booking",ipaP:"/ˈkænsəl ə ˈbʊkɪŋ/",vn:"hủy đặt chỗ",ex:"I had to **cancel a booking** because I was ill.",exVN:"Tôi phải hủy đặt chỗ vì bị ốm."},
+  {p:"a good book",ipaP:"/ə ˈɡʊd ˈbʊk/",vn:"một quyển sách hay",ex:"I took **a good book** for the long flight.",exVN:"Tôi mang theo một quyển sách hay cho chuyến bay dài."}]},
 {w:"accommodation",forms:[{w:"accommodate",pos:"v",ipa:"/əˈkɒmədeɪt/",vn:"cung cấp chỗ ở; đáp ứng"}],x:1,pos:"n",ipaUK:"/əˌkɒməˈdeɪʃən/",ipaUS:"/əˌkɑːməˈdeɪʃən/",t:"travel",vn:"chỗ ở (khách sạn, nhà nghỉ, căn hộ thuê…)",note:"Bài nghe buổi 02. Anh–Anh: không đếm được (accommodation). Anh–Mỹ thường dùng số nhiều accommodations (theo Cambridge).",flag:"Phần ghi “Cambridge” lấy từ bản tóm tắt kết quả tra, chưa mở trang gốc.",ex:"We did not book accommodation in London.",exVN:"Chúng tôi không đặt chỗ ở tại Luân Đôn.",phrases:[
   {p:"book accommodation",ipaP:"/ˈbʊk əˌkɑːməˈdeɪʃən/",vn:"đặt chỗ ở",ex:"We need to **book accommodation** for the trip.",exVN:"Chúng ta cần đặt chỗ ở cho chuyến đi."},
   {p:"cheap accommodation",ipaP:"/ˈtʃiːp əˌkɑːməˈdeɪʃən/",vn:"chỗ ở giá rẻ",ex:"It's hard to find **cheap accommodation** in summer.",exVN:"Mùa hè khó tìm chỗ ở giá rẻ."}]},
 {w:"pack",forms:[{w:"package",pos:"n",ipa:"/ˈpækɪdʒ/",vn:"gói, kiện hàng"},{w:"packing",pos:"n",ipa:"/ˈpækɪŋ/",vn:"việc đóng gói, xếp hành lý"},{w:"packed",pos:"adj",ipa:"/pækt/",vn:"đông nghẹt"}],x:1,pos:"v",ipaUK:"/pæk/",t:"travel",vn:"đóng đồ, xếp đồ vào túi",note:"Bài nghe buổi 02. Dạng ngược nghĩa: unpack = dỡ đồ ra. pack your bag = sắp xếp hành lý.",ex:"Did you pack your bag last night?",exVN:"Tối qua bạn đã đóng đồ chưa?",phrases:[
   {p:"pack a suitcase",ipaP:"/ˈpæk ə ˈsuːtkeɪs/",vn:"xếp đồ vào va li",ex:"I haven't **packed my suitcase** yet.",exVN:"Tôi chưa xếp đồ vào va li."},
-  {p:"pack your bags",ipaP:"/ˈpæk jɔːr ˈbæɡz/",vn:"thu xếp hành lý",ex:"You should **pack your bags** tonight.",exVN:"Bạn nên thu xếp hành lý ngay tối nay."}]},
+  {p:"pack your bags",ipaP:"/ˈpæk jɔːr ˈbæɡz/",vn:"thu xếp hành lý",ex:"You should **pack your bags** tonight.",exVN:"Bạn nên thu xếp hành lý ngay tối nay."},
+  {p:"pack light",ipaP:"/ˈpæk ˈlaɪt/",vn:"mang ít đồ",ex:"If you **pack light**, you can skip the checked bag.",exVN:"Nếu mang ít đồ, bạn không cần ký gửi hành lý."},
+  {p:"pack up",ipaP:"/ˈpæk ˈʌp/",vn:"thu dọn đồ đạc",ex:"We need to **pack up** before the taxi arrives.",exVN:"Chúng ta cần thu dọn đồ trước khi taxi đến.",cam:1},
+  {p:"a packed lunch",ipaP:"/ə ˈpækt ˈlʌntʃ/",vn:"bữa trưa mang theo",ex:"The children took **a packed lunch** on the trip.",exVN:"Bọn trẻ mang theo bữa trưa trong chuyến đi."},
+  {p:"a packed train",ipaP:"/ə ˈpækt ˈtreɪn/",vn:"chuyến tàu chật cứng",ex:"We stood all the way on **a packed train**.",exVN:"Chúng tôi đứng suốt chuyến trên một chuyến tàu chật cứng."},
+  {p:"a pack of cards",ipaP:"/ə ˈpæk əv ˈkɑːrdz/",vn:"một bộ bài",ex:"He keeps **a pack of cards** in his bag.",exVN:"Anh ấy giữ một bộ bài trong túi.",cam:1},
+  {p:"pack a punch",ipaP:"/ˈpæk ə ˈpʌntʃ/",vn:"có sức mạnh, gây ấn tượng mạnh",ex:"This little car can really **pack a punch**.",exVN:"Chiếc xe nhỏ này thật sự rất mạnh.",cam:1},
+  {p:"unpack your bags",ipaP:"/ənˈpæk jɔːr ˈbæɡz/",vn:"dỡ đồ ra khỏi túi",ex:"Let's **unpack your bags** and get some rest.",exVN:"Mình dỡ đồ ra rồi nghỉ ngơi nhé."}]},
 {w:"valuables",x:1,pos:"n",ipaUK:"/ˈvæljəbəlz/",t:"travel",vn:"đồ có giá trị (hộ chiếu, tiền, thẻ, điện thoại…)",note:"Bài nghe buổi 02. Luôn ở dạng số nhiều. Giữ đồ giá trị gần người, không để ở túi ngoài ba lô.",ex:"Keep your valuables safe.",exVN:"Hãy giữ đồ có giá trị của bạn an toàn.",phrases:[
   {p:"leave your valuables",ipaP:"/ˈliːv jɔːr ˈvæljəbəlz/",vn:"để lại đồ quý giá",ex:"Don't **leave your valuables** in the car.",exVN:"Đừng để đồ quý giá trong xe."},
   {p:"store valuables in the safe",ipaP:"/ˈstɔːr ˈvæljəbəlz ɪn ðə ˈseɪf/",vn:"cất đồ quý giá trong két",ex:"You can **store your valuables in the safe**.",exVN:"Bạn có thể cất đồ quý giá trong két."}]},
@@ -1404,13 +1464,27 @@ VOCAB.push(
   {p:"take the elevator",ipaP:"/ˈteɪk ði ˈeləveɪtər/",vn:"đi thang máy (Anh–Anh: lift)",ex:"Let's **take the elevator** to the fifth floor.",exVN:"Mình đi thang máy lên tầng năm nhé."},
   {p:"be out of order",ipaP:"/biː ˈaʊt əv ˈɔːrdər/",vn:"bị hỏng, không hoạt động",ex:"The elevator **is out of order** today.",exVN:"Hôm nay thang máy bị hỏng."}]},
 {w:"platform",x:1,pos:"n",ipaUK:"/ˈplætfɔːm/",ipaUS:"/ˈplætfɔːrm/",t:"travel",vn:"sân ga, đường ray để lên tàu",note:"Bài nghe buổi 02. platform five = sân ga số 5.",ex:"The train leaves from platform five.",exVN:"Tàu rời đi từ sân ga số 5.",phrases:[
-  {p:"platform two",ipaP:"/ˈplætfɔːrm ˈtuː/",vn:"sân ga số hai",ex:"The train leaves from **platform two**.",exVN:"Tàu khởi hành từ sân ga số hai."}]},
+  {p:"platform two",ipaP:"/ˈplætfɔːrm ˈtuː/",vn:"sân ga số hai",ex:"The train leaves from **platform two**.",exVN:"Tàu khởi hành từ sân ga số hai."},
+  {p:"wait on the platform",ipaP:"/ˈweɪt ɑːn ðə ˈplætfɔːrm/",vn:"đợi ở sân ga",ex:"Please **wait on the platform** until the train stops.",exVN:"Vui lòng đợi ở sân ga cho tới khi tàu dừng."},
+  {p:"a railway platform",ipaP:"/ə ˈreɪlˌweɪ ˈplætfɔːrm/",vn:"sân ga đường sắt",ex:"A small café stands on **the railway platform**.",exVN:"Có một quán cà phê nhỏ trên sân ga đường sắt."},
+  {p:"platform shoes",ipaP:"/ˈplætfɔːrm ˈʃuːz/",vn:"giày đế cao",ex:"She bought a pair of **platform shoes** for the party.",exVN:"Cô ấy mua một đôi giày đế cao cho bữa tiệc.",cam:1},
+  {p:"a social media platform",ipaP:"/ə ˈsoʊʃəl ˈmiːdiə ˈplætfɔːrm/",vn:"nền tảng mạng xã hội",ex:"He built **a social media platform** for travellers.",exVN:"Anh ấy xây một nền tảng mạng xã hội cho người đi du lịch.",cam:1},
+  {p:"a platform for",ipaP:"/ə ˈplætfɔːrm ˈfɔːr/",vn:"cơ hội / nền để trình bày điều gì",ex:"The blog gave her **a platform for** her ideas.",exVN:"Trang blog cho cô ấy cơ hội trình bày ý tưởng.",cam:1},
+  {p:"a political platform",ipaP:"/ə pəˈlɪtəkəl ˈplætfɔːrm/",vn:"cương lĩnh chính trị",ex:"The candidate explained **his political platform**.",exVN:"Ứng viên giải thích cương lĩnh chính trị của mình.",cam:1}]},
 {w:"ticket",x:1,pos:"n",ipaUK:"/ˈtɪkɪt/",t:"travel",vn:"vé",note:"Bài nghe buổi 02. IPA /ˈtɪkɪt/ khớp bản tóm tắt tra Cambridge (Anh–Anh và Anh–Mỹ giống nhau).",flag:"Phần ghi “Cambridge” lấy từ bản tóm tắt kết quả tra, chưa mở trang gốc.",ex:"How much is the ticket?",exVN:"Vé giá bao nhiêu?",phrases:[
   {p:"a single ticket",ipaP:"/ə ˈsɪŋɡəl ˈtɪkɪt/",vn:"vé một chiều (Anh–Anh)",cam:1,ex:"A **single ticket** to Hanoi, please.",exVN:"Cho tôi một vé một chiều đi Hà Nội."},
   {p:"a return ticket",ipaP:"/ə rɪˈtɜːrn ˈtɪkɪt/",vn:"vé khứ hồi (Anh–Anh)",cam:1,ex:"Is a **return ticket** cheaper than two singles?",exVN:"Vé khứ hồi có rẻ hơn hai vé một chiều không?"},
   {p:"a plane ticket",ipaP:"/ə ˈpleɪn ˈtɪkɪt/",vn:"vé máy bay",cam:1,ex:"I need to buy a **plane ticket** for Friday.",exVN:"Tôi cần mua một vé máy bay cho thứ Sáu."},
   {p:"ticket office",ipaP:"/ˈtɪkɪt ˈɑːfɪs/",vn:"phòng vé, quầy bán vé",cam:1,ex:"Where is the **ticket office**?",exVN:"Quầy bán vé ở đâu?"},
-  {p:"buy a ticket",ipaP:"/ˈbaɪ ə ˈtɪkɪt/",vn:"mua vé",ex:"You can **buy a ticket** online.",exVN:"Bạn có thể mua vé trực tuyến."}]},
+  {p:"buy a ticket",ipaP:"/ˈbaɪ ə ˈtɪkɪt/",vn:"mua vé",ex:"You can **buy a ticket** online.",exVN:"Bạn có thể mua vé trực tuyến."},
+  {p:"a train ticket",ipaP:"/ə ˈtreɪn ˈtɪkɪt/",vn:"vé tàu",ex:"I lost **my train ticket** at the station.",exVN:"Tôi làm mất vé tàu ở nhà ga."},
+  {p:"a one-way ticket",ipaP:"/ə ˈwʌn ˈweɪ ˈtɪkɪt/",vn:"vé một chiều",ex:"She bought **a one-way ticket** to Da Nang.",exVN:"Cô ấy mua vé một chiều đi Đà Nẵng."},
+  {p:"a parking ticket",ipaP:"/ə ˈpɑːrkɪŋ ˈtɪkɪt/",vn:"phiếu phạt đỗ xe",ex:"I found **a parking ticket** on my windscreen.",exVN:"Tôi thấy một phiếu phạt đỗ xe trên kính chắn gió.",cam:1},
+  {p:"a speeding ticket",ipaP:"/ə ˈspiːdɪŋ ˈtɪkɪt/",vn:"phiếu phạt chạy quá tốc độ",ex:"He got **a speeding ticket** on the motorway.",exVN:"Anh ấy bị phạt chạy quá tốc độ trên đường cao tốc.",cam:1},
+  {p:"a season ticket",ipaP:"/ə ˈsiːzn ˈtɪkɪt/",vn:"vé tháng, vé cả mùa",ex:"She uses **a season ticket** to go to work.",exVN:"Cô ấy dùng vé tháng để đi làm."},
+  {p:"a ticket machine",ipaP:"/ə ˈtɪkɪt məˈʃiːn/",vn:"máy bán vé",ex:"The **ticket machine** only takes coins.",exVN:"Máy bán vé chỉ nhận tiền xu."},
+  {p:"a ticket inspector",ipaP:"/ə ˈtɪkɪt ˌɪnˈspektər/",vn:"nhân viên soát vé",ex:"**A ticket inspector** checked everyone on the bus.",exVN:"Một nhân viên soát vé kiểm tra mọi người trên xe buýt."},
+  {p:"ticket prices",ipaP:"/ˈtɪkɪt ˈpraɪsəz/",vn:"giá vé",ex:"**Ticket prices** go up during the holidays.",exVN:"Giá vé tăng vào dịp lễ."}]},
 {w:"single ticket",x:1,pos:"n",ipaUK:"/ˈsɪŋɡəl ˈtɪkɪt/",t:"travel",vn:"vé một chiều",note:"Bài nghe buổi 02. Cambridge: single ticket là cách nói Anh–Anh; Anh–Mỹ nói one-way ticket.",flag:"Cambridge có mục single (ticket) nhãn UK, B1; IPA ghép từ single /ˈsɪŋɡəl/ + ticket /ˈtɪkɪt/ (đã tra từng từ), chưa đối chiếu cho cả cụm.",ex:"A single ticket to Cambridge, please.",exVN:"Cho tôi một vé một chiều đi Cambridge.",phrases:[
   {p:"buy a single ticket",ipaP:"/ˈbaɪ ə ˈsɪŋɡəl ˈtɪkɪt/",vn:"mua một vé một chiều",ex:"I'd like to **buy a single ticket** to London.",exVN:"Tôi muốn mua một vé một chiều đi London."},
   {p:"a single ticket to",ipaP:"/ə ˈsɪŋɡəl ˈtɪkɪt ˈtuː/",vn:"một vé một chiều đi (nơi nào)",ex:"Can I have **a single ticket to** the airport?",exVN:"Cho tôi một vé một chiều ra sân bay được không?"}]},
@@ -1585,7 +1659,14 @@ VOCAB.push(
   {p:"hang a picture on the wall",ipaP:"/ˈhæŋ ə ˈpɪktʃər ɑːn ðə ˈwɑːl/",vn:"treo tranh lên tường",ex:"She **hung a picture on the wall**.",exVN:"Cô ấy treo một bức tranh lên tường."}]},
 {w:"floor",x:1,pos:"n",ipaUK:"/flɔː(r)/",ipaUS:"/flɔːr/",t:"home",vn:"sàn nhà; tầng (của tòa nhà)",ex:"The toy is on the floor.",exVN:"Món đồ chơi nằm trên sàn nhà.",phrases:[
   {p:"sweep the floor",ipaP:"/ˈswiːp ðə ˈflɔːr/",vn:"quét sàn",ex:"I **sweep the floor** every morning.",exVN:"Sáng nào tôi cũng quét sàn."},
-  {p:"on the second floor",ipaP:"/ɑːn ðə ˈsekənd ˈflɔːr/",vn:"ở tầng hai (Anh–Anh: tầng trệt là ground floor; Anh–Mỹ: tầng trệt là first floor)",ex:"My office is **on the second floor**.",exVN:"Văn phòng tôi ở tầng hai."}]},
+  {p:"on the second floor",ipaP:"/ɑːn ðə ˈsekənd ˈflɔːr/",vn:"ở tầng hai (Anh–Anh: tầng trệt là ground floor; Anh–Mỹ: tầng trệt là first floor)",ex:"My office is **on the second floor**.",exVN:"Văn phòng tôi ở tầng hai."},
+  {p:"the ground floor",ipaP:"/ðə ˈɡraʊnd ˈflɔːr/",vn:"tầng trệt",ex:"The café is on **the ground floor**.",exVN:"Quán cà phê ở tầng trệt."},
+  {p:"the top floor",ipaP:"/ðə ˈtɑːp ˈflɔːr/",vn:"tầng trên cùng",ex:"Our flat is on **the top floor**.",exVN:"Căn hộ của chúng tôi ở tầng trên cùng."},
+  {p:"a wooden floor",ipaP:"/ə ˈwʊdən ˈflɔːr/",vn:"sàn gỗ",ex:"They put down **a wooden floor** in the living room.",exVN:"Họ lát sàn gỗ trong phòng khách."},
+  {p:"a dance floor",ipaP:"/ə ˈdæns ˈflɔːr/",vn:"sàn nhảy",ex:"The band played and the **dance floor** filled up.",exVN:"Ban nhạc chơi và sàn nhảy đông kín.",cam:1},
+  {p:"the ocean floor",ipaP:"/ði ˈoʊʃn ˈflɔːr/",vn:"đáy đại dương",ex:"Little light reaches **the ocean floor**.",exVN:"Rất ít ánh sáng chạm tới đáy đại dương.",cam:1},
+  {p:"a floor plan",ipaP:"/ə ˈflɔːr ˈplæn/",vn:"sơ đồ mặt bằng",ex:"The agent showed us **a floor plan** of the flat.",exVN:"Nhân viên môi giới cho chúng tôi xem sơ đồ mặt bằng căn hộ."},
+  {p:"have the floor",ipaP:"/hæv ðə ˈflɔːr/",vn:"có quyền phát biểu",ex:"Please be quiet; Mr Lee **has the floor**.",exVN:"Xin giữ trật tự, ông Lee đang phát biểu.",cam:1}]},
 {w:"bed",x:1,pos:"n",ipaUK:"/bed/",t:"home",vn:"cái giường",note:"go to bed = đi ngủ.",ex:"I go to bed at ten o’clock.",exVN:"Tôi đi ngủ lúc mười giờ.",phrases:[
   {p:"make the bed",ipaP:"/ˈmeɪk ðə ˈbed/",vn:"dọn giường, xếp chăn gối",ex:"Please **make the bed** before school.",exVN:"Con dọn giường trước khi đi học nhé."},
   {p:"go to bed",ipaP:"/ˈɡoʊ tə ˈbed/",vn:"đi ngủ",ex:"I usually **go to bed** at eleven.",exVN:"Tôi thường đi ngủ lúc mười một giờ."},
@@ -1601,17 +1682,14 @@ VOCAB.push(
 
 VOCAB.push(
 {w:"breakfast",x:1,pos:"n",ipaUK:"/ˈbrekfəst/",t:"food",vn:"bữa sáng",ex:"I have eggs for breakfast.",exVN:"Tôi ăn trứng vào bữa sáng.",phrases:[
-  {p:"have breakfast",ipaP:"/hæv ˈbrekfəst/",vn:"ăn sáng",cam:1,ex:"What time do you **have breakfast**?",exVN:"Bạn ăn sáng lúc mấy giờ?"},
   {p:"skip breakfast",ipaP:"/ˈskɪp ˈbrekfəst/",vn:"bỏ bữa sáng",ex:"Don't **skip breakfast**.",exVN:"Đừng bỏ bữa sáng."},
   {p:"have a big breakfast",ipaP:"/hæv ə ˈbɪɡ ˈbrekfəst/",vn:"ăn sáng thật nhiều",ex:"On Sundays we **have a big breakfast**.",exVN:"Chủ nhật chúng tôi ăn sáng thật nhiều."},
   {p:"eat breakfast in a hurry",ipaP:"/ˈiːt ˈbrekfəst ɪn ə ˈhɜːri/",vn:"ăn sáng vội vàng",ex:"He **ate breakfast in a hurry** and ran out.",exVN:"Anh ấy ăn sáng vội vàng rồi chạy ra ngoài."}]},
 {w:"lunch",x:1,pos:"n",ipaUK:"/lʌntʃ/",t:"food",vn:"bữa trưa",ex:"Let’s have lunch together.",exVN:"Mình cùng ăn trưa nhé.",phrases:[
-  {p:"have lunch",ipaP:"/hæv ˈlʌntʃ/",vn:"ăn trưa",cam:1,ex:"I usually **have lunch** at noon.",exVN:"Tôi thường ăn trưa lúc mười hai giờ."},
   {p:"lunch break",ipaP:"/ˈlʌntʃ ˈbreɪk/",vn:"giờ nghỉ trưa",ex:"We have a one-hour **lunch break**.",exVN:"Chúng tôi có một tiếng nghỉ trưa."},
   {p:"pack a lunch",ipaP:"/ˈpæk ə ˈlʌntʃ/",vn:"chuẩn bị cơm mang theo",ex:"I **pack a lunch** for work every day.",exVN:"Ngày nào tôi cũng chuẩn bị cơm mang đi làm."},
   {p:"have lunch with a colleague",ipaP:"/hæv ˈlʌntʃ wɪð ə ˈkɑːliːɡ/",vn:"ăn trưa với đồng nghiệp",ex:"I often **have lunch with a colleague**.",exVN:"Tôi hay ăn trưa với một đồng nghiệp."}]},
 {w:"dinner",x:1,pos:"n",ipaUK:"/ˈdɪnə(r)/",ipaUS:"/ˈdɪnər/",t:"food",vn:"bữa tối (bữa chính trong ngày)",ex:"What time is dinner?",exVN:"Bữa tối lúc mấy giờ?",phrases:[
-  {p:"have dinner",ipaP:"/hæv ˈdɪnər/",vn:"ăn tối",cam:2,ex:"When are we **having dinner**?",exVN:"Khi nào chúng ta ăn tối?"},
   {p:"cook dinner",ipaP:"/ˈkʊk ˈdɪnər/",vn:"nấu bữa tối",ex:"I **cook dinner** for my family.",exVN:"Tôi nấu bữa tối cho gia đình."},
   {p:"eat dinner together",ipaP:"/ˈiːt ˈdɪnər təˈɡeðər/",vn:"ăn tối cùng nhau",ex:"We try to **eat dinner together** every night.",exVN:"Chúng tôi cố gắng ăn tối cùng nhau mỗi tối."}]},
 {w:"vegetable",forms:[{w:"vegetarian",pos:"n, adj",ipa:"/ˌvedʒəˈteəriən/",vn:"người ăn chay; (thuộc) ăn chay"}],x:1,pos:"n",ipaUK:"/ˈvedʒtəbəl/",t:"food",vn:"rau, củ",note:"Thường dùng số nhiều: vegetables.",ex:"Eat more vegetables.",exVN:"Hãy ăn nhiều rau hơn.",phrases:[
@@ -1987,14 +2065,28 @@ VOCAB.push(
 {w:"guide",forms:[{w:"guidance",pos:"n",ipa:"/ˈɡaɪdns/",vn:"sự hướng dẫn"},{w:"guided",pos:"adj",ipa:"/ˈɡaɪdɪd/",vn:"có hướng dẫn viên"}],x:1,pos:"n",ipaUK:"/ɡaɪd/",t:"travel",vn:"hướng dẫn viên; sách hướng dẫn",note:"tour guide = hướng dẫn viên du lịch. guide cũng là động từ: dẫn đường.",ex:"Our guide speaks three languages.",exVN:"Hướng dẫn viên của chúng tôi nói được ba thứ tiếng.",phrases:[
   {p:"a local guide",ipaP:"/ə ˈloʊkəl ˈɡaɪd/",vn:"hướng dẫn viên địa phương",ex:"Our **local guide** was very funny.",exVN:"Hướng dẫn viên của đoàn rất hài hước."},
   {p:"a guidebook",ipaP:"/ə ˈɡaɪdˌbʊk/",vn:"sách hướng dẫn du lịch",ex:"I bought **a guidebook** at the station.",exVN:"Tôi mua một cuốn sách hướng dẫn du lịch ở nhà ga."},
-  {p:"hire a guide",ipaP:"/ˈhaɪər ə ˈɡaɪd/",vn:"thuê hướng dẫn viên",ex:"Should we **hire a guide** for the mountain trek?",exVN:"Mình có nên thuê hướng dẫn viên cho chuyến leo núi không?"}]},
+  {p:"hire a guide",ipaP:"/ˈhaɪər ə ˈɡaɪd/",vn:"thuê hướng dẫn viên",ex:"Should we **hire a guide** for the mountain trek?",exVN:"Mình có nên thuê hướng dẫn viên cho chuyến leo núi không?"},
+  {p:"a travel guide",ipaP:"/ə ˈtrævəl ˈɡaɪd/",vn:"sách hướng dẫn du lịch",ex:"I read **a travel guide** before going to Hue.",exVN:"Tôi đọc một cuốn sách hướng dẫn du lịch trước khi đi Huế.",cam:1},
+  {p:"a rough guide",ipaP:"/ə ˈrʌf ˈɡaɪd/",vn:"hướng dẫn / ước chừng sơ bộ",ex:"Use this price as **a rough guide** only.",exVN:"Chỉ dùng mức giá này để ước chừng thôi.",cam:1},
+  {p:"an audio guide",ipaP:"/ən ˈɑːdiˌoʊ ˈɡaɪd/",vn:"thiết bị thuyết minh bằng âm thanh",ex:"You can rent **an audio guide** at the entrance.",exVN:"Bạn có thể thuê thiết bị thuyết minh ở lối vào."},
+  {p:"a city guide",ipaP:"/ə ˈsɪti ˈɡaɪd/",vn:"sách / bản đồ hướng dẫn thành phố",ex:"**A city guide** shows the best places to eat.",exVN:"Một cuốn hướng dẫn thành phố chỉ ra những chỗ ăn ngon nhất."},
+  {p:"a step-by-step guide",ipaP:"/ə ˈstep baɪ ˈstep ˈɡaɪd/",vn:"hướng dẫn từng bước",ex:"The website has **a step-by-step guide** for visa applications.",exVN:"Trang web có hướng dẫn từng bước để xin thị thực."},
+  {p:"guide you through",ipaP:"/ˈɡaɪd juː ˈθruː/",vn:"hướng dẫn bạn qua (từng bước)",ex:"Our staff will **guide you through** the process.",exVN:"Nhân viên của chúng tôi sẽ hướng dẫn bạn qua từng bước."}]},
 {w:"queue",x:1,pos:"n",ipaUK:"/kjuː/",t:"travel",vn:"hàng người chờ, hàng đợi",note:"queue cũng là động từ: xếp hàng chờ (queue up).",flag:"Anh–Mỹ thường nói line (kiến thức chung của mình, chưa đối chiếu Cambridge).",ex:"There is a long queue at the ticket window.",exVN:"Có một hàng dài ở quầy bán vé.",phrases:[
   {p:"a long queue",ipaP:"/ə ˈlɔːŋ ˈkjuː/",vn:"hàng dài người chờ",cam:2,ex:"There was **a long queue** at the ticket office.",exVN:"Có một hàng dài người chờ ở quầy vé."},
   {p:"queue up",ipaP:"/ˈkjuː ˈʌp/",vn:"xếp hàng (Anh–Anh; Mỹ: line up)",cam:1,ex:"Please **queue up** here.",exVN:"Vui lòng xếp hàng ở đây."},
   {p:"wait in a queue",ipaP:"/ˈweɪt ɪn ə ˈkjuː/",vn:"đứng chờ trong hàng",ex:"We **waited in a queue** for an hour.",exVN:"Chúng tôi đứng chờ trong hàng một tiếng."}]},
 {w:"delay",forms:[{w:"delayed",pos:"adj",ipa:"/dɪˈleɪd/",vn:"bị hoãn, bị trễ"}],x:1,pos:"n",ipaUK:"/dɪˈleɪ/",t:"travel",vn:"sự chậm trễ, sự hoãn",note:"delay cũng là động từ: làm chậm, hoãn. The flight is delayed = chuyến bay bị hoãn.",ex:"There is a one-hour delay.",exVN:"Có sự chậm trễ một tiếng.",phrases:[
   {p:"a long delay",ipaP:"/ə ˈlɔːŋ dɪˈleɪ/",vn:"sự chậm trễ lâu",ex:"There was **a long delay** at the airport.",exVN:"Có sự chậm trễ lâu ở sân bay."},
-  {p:"a delay of two hours",ipaP:"/ə dɪˈleɪ əv ˈtuː ˈaʊərz/",vn:"chậm hai tiếng",ex:"There is **a delay of two hours**.",exVN:"Có sự chậm trễ hai tiếng."}]},
+  {p:"a delay of two hours",ipaP:"/ə dɪˈleɪ əv ˈtuː ˈaʊərz/",vn:"chậm hai tiếng",ex:"There is **a delay of two hours**.",exVN:"Có sự chậm trễ hai tiếng."},
+  {p:"flight delays",ipaP:"/ˈflaɪt dɪˈleɪz/",vn:"các chuyến bay bị trễ",ex:"**Flight delays** are common in winter.",exVN:"Chuyến bay bị trễ là chuyện thường gặp vào mùa đông."},
+  {p:"without delay",ipaP:"/wɪˈθaʊt dɪˈleɪ/",vn:"ngay lập tức, không chậm trễ",ex:"Please send the documents **without delay**.",exVN:"Vui lòng gửi tài liệu ngay lập tức.",cam:1},
+  {p:"delay a decision",ipaP:"/dɪˈleɪ ə dɪˈsɪʒən/",vn:"hoãn quyết định",ex:"They chose to **delay the decision** until next week.",exVN:"Họ chọn hoãn quyết định tới tuần sau."},
+  {p:"a short delay",ipaP:"/ə ˈʃɔːrt dɪˈleɪ/",vn:"một sự chậm trễ ngắn",ex:"There will be **a short delay** before boarding.",exVN:"Sẽ có một chút chậm trễ trước khi lên máy bay."},
+  {p:"a delayed flight",ipaP:"/ə dɪˈleɪd ˈflaɪt/",vn:"chuyến bay bị trễ",ex:"I slept in the lounge while waiting for **a delayed flight**.",exVN:"Tôi ngủ ở phòng chờ trong lúc đợi một chuyến bay bị trễ."},
+  {p:"delayed by traffic",ipaP:"/dɪˈleɪd baɪ ˈtræfɪk/",vn:"bị chậm vì kẹt xe",ex:"Sorry I'm late, I was **delayed by traffic**.",exVN:"Xin lỗi tôi đến trễ, tôi bị kẹt xe.",cam:1},
+  {p:"cause delays",ipaP:"/ˈkɑːz dɪˈleɪz/",vn:"gây ra sự chậm trễ",ex:"Road works may **cause delays** this week.",exVN:"Việc sửa đường có thể gây chậm trễ trong tuần này."},
+  {p:"delay a payment",ipaP:"/dɪˈleɪ ə ˈpeɪmənt/",vn:"trì hoãn việc thanh toán",ex:"You cannot **delay the payment** any longer.",exVN:"Bạn không thể trì hoãn việc thanh toán thêm nữa."}]},
 {w:"departure",forms:[{w:"depart",pos:"v",ipa:"/dɪˈpɑːt/",vn:"khởi hành"}],x:1,pos:"n",ipaUK:"/dɪˈpɑːtʃə(r)/",ipaUS:"/dɪˈpɑːrtʃər/",t:"travel",vn:"sự khởi hành, chuyến đi (giờ đi)",note:"Động từ: depart (khởi hành). Ngược nghĩa: arrival.",ex:"The departure time is nine o’clock.",exVN:"Giờ khởi hành là chín giờ.",phrases:[
   {p:"departure time",ipaP:"/dɪˈpɑːrtʃər ˈtaɪm/",vn:"giờ khởi hành",ex:"What is the **departure time**?",exVN:"Giờ khởi hành là mấy giờ?"},
   {p:"the departure lounge",ipaP:"/ðə dɪˈpɑːrtʃər ˈlaʊndʒ/",vn:"phòng chờ khởi hành (ở sân bay)",cam:2,ex:"We waited in **the departure lounge**.",exVN:"Chúng tôi chờ ở phòng chờ khởi hành."}]},
@@ -2045,7 +2137,7 @@ VOCAB.push(
 {w:"order",x:1,pos:"v",ipaUK:"/ˈɔːdə(r)/",ipaUS:"/ˈɔːrdər/",t:"food",vn:"gọi món, đặt hàng",note:"order cũng là danh từ: món đã gọi, đơn hàng. Are you ready to order? = Bạn sẵn sàng gọi món chưa?",ex:"I would like to order a black coffee.",exVN:"Tôi muốn gọi một cà phê đen.",phrases:[
   {p:"take your order",ipaP:"/ˈteɪk jɔːr ˈɔːrdər/",vn:"ghi món (nhân viên hỏi khách gọi gì)",cam:1,ex:"Hello, can I **take your order**?",exVN:"Xin chào, tôi ghi món cho quý khách nhé?"},
   {p:"order food",ipaP:"/ˈɔːrdər ˈfuːd/",vn:"gọi đồ ăn",cam:2,ex:"Let's **order food** online.",exVN:"Mình gọi đồ ăn trực tuyến nhé."},
-  {p:"the bill / the check",ipaP:"/ðə ˈbɪl ðə ˈtʃek/",vn:"hóa đơn (Anh–Anh: bill; Anh–Mỹ: check)",cam:1,ex:"Could we have **the bill**, please?",exVN:"Cho chúng tôi xin hóa đơn."}]},
+  {p:"the bill / the check",vn:"hóa đơn (Anh–Anh: bill; Anh–Mỹ: check)",cam:1,ex:"Could we have **the bill**, please?",exVN:"Cho chúng tôi xin hóa đơn."}]},
 {w:"sandwich",x:1,pos:"n",ipaUK:"/ˈsænwɪdʒ/",ipaUS:"/ˈsænwɪtʃ/",t:"food",vn:"bánh mì kẹp (sandwich)",note:"Cambridge ghi Anh–Anh đọc đuôi /dʒ/, Anh–Mỹ đọc đuôi /tʃ/.",flag:"Phần ghi “Cambridge” lấy từ bản tóm tắt kết quả tra, chưa mở trang gốc.",ex:"I want a cheese sandwich, please.",exVN:"Cho tôi một bánh sandwich phô mai.",phrases:[
   {p:"a cheese sandwich",ipaP:"/ə ˈtʃiːz ˈsænwɪtʃ/",vn:"bánh mì kẹp phô mai",ex:"I'll have **a cheese sandwich**.",exVN:"Cho tôi một chiếc bánh mì kẹp phô mai."},
   {p:"make a sandwich",ipaP:"/ˈmeɪk ə ˈsænwɪtʃ/",vn:"làm bánh mì kẹp",ex:"Can you **make a sandwich** for me?",exVN:"Bạn làm cho tôi một chiếc bánh mì kẹp được không?"}]},
@@ -2440,11 +2532,11 @@ VOCAB.push(
   {p:"pour water",ipaP:"/ˈpɔːr ˈwɔːtər/",vn:"rót / đổ nước",ex:"Be careful when you **pour water** into the pot.",exVN:"Cẩn thận khi đổ nước vào nồi."},
   {p:"pour the sauce over",ipaP:"/ˈpɔːr ðə ˈsɑːs ˈoʊvər/",vn:"rưới nước sốt lên trên",ex:"**Pour the sauce over** the noodles.",exVN:"Rưới nước sốt lên mì."},
   {p:"it's pouring",ipaP:"/ˈɪts ˈpɔːrɪŋ/",vn:"trời đang mưa như trút",ex:"Take an umbrella, **it's pouring**.",exVN:"Mang theo ô đi, trời đang mưa như trút."}]},
-{w:"oven",x:1,pos:"n",ipaUK:"/ˈʌvən/",t:"food",vn:"lò nướng",note:"Đọc 2 âm tiết /ˈʌv-ən/ (chữ o đọc /ʌ/ như trong cup). Cambridge: phần của bếp có cửa để nướng.",ex:"Preheat the oven to 180 degrees.",exVN:"Làm nóng lò nướng đến 180 độ.",phrases:[
+{w:"oven",x:1,pos:"n",ipaUK:"/ˈʌvən/",t:"things",vn:"lò nướng",note:"Đọc 2 âm tiết /ˈʌv-ən/ (chữ o đọc /ʌ/ như trong cup). Cambridge: phần của bếp có cửa để nướng.",ex:"Preheat the oven to 180 degrees.",exVN:"Làm nóng lò nướng đến 180 độ.",phrases:[
   {p:"microwave oven",ipaP:"/ˈmaɪkrəweɪv ˈʌvən/",vn:"lò vi sóng",cam:1,ex:"I heated my lunch in the **microwave oven**.",exVN:"Tôi hâm bữa trưa trong lò vi sóng."},
   {p:"in the oven",ipaP:"/ɪn ði ˈʌvən/",vn:"trong lò nướng",ex:"The cake is **in the oven** now.",exVN:"Bánh đang ở trong lò."},
   {p:"turn on the oven",ipaP:"/ˈtɜːrn ɑːn ði ˈʌvən/",vn:"bật lò nướng",ex:"Please **turn on the oven** before we start.",exVN:"Bật lò lên trước khi mình bắt đầu nhé."}]},
-{w:"pan",x:1,pos:"n",ipaUK:"/pæn/",t:"food",vn:"chảo, nồi nhỏ (có cán dài)",note:"Vật đựng bằng kim loại, tròn, thường có cán dài, dùng nấu trên bếp. Anh–Mỹ: pan còn là khuôn nướng không nắp (cake pan); Anh–Anh gọi là tin (cake tin).",ex:"Put the pan on the stove and add some oil.",exVN:"Đặt chảo lên bếp và cho ít dầu vào.",phrases:[
+{w:"pan",x:1,pos:"n",ipaUK:"/pæn/",t:"things",vn:"chảo, nồi nhỏ (có cán dài)",note:"Vật đựng bằng kim loại, tròn, thường có cán dài, dùng nấu trên bếp. Anh–Mỹ: pan còn là khuôn nướng không nắp (cake pan); Anh–Anh gọi là tin (cake tin).",ex:"Put the pan on the stove and add some oil.",exVN:"Đặt chảo lên bếp và cho ít dầu vào.",phrases:[
   {p:"frying pan",ipaP:"/ˈfraɪɪŋ ˈpæn/",vn:"chảo rán",cam:1,ex:"I need a bigger **frying pan** for this.",exVN:"Mình cần một cái chảo rán to hơn cho món này."},
   {p:"in a pan",ipaP:"/ɪn ə ˈpæn/",vn:"trong chảo",ex:"Cook the eggs **in a pan** for two minutes.",exVN:"Nấu trứng trong chảo hai phút."},
   {p:"cake pan",ipaP:"/ˈkeɪk ˈpæn/",vn:"khuôn nướng bánh (Anh–Mỹ)",ex:"Grease the **cake pan** with a little butter.",exVN:"Thoa một ít bơ vào khuôn nướng bánh."}]},
@@ -2527,11 +2619,27 @@ VOCAB.push(
 {w:"cabin",x:1,pos:"n",ipaUK:"/ˈkæbɪn/",t:"travel",vn:"khoang hành khách (trên máy bay); phòng ngủ nhỏ trên tàu; nhà gỗ nhỏ",note:"Trên máy bay: khu vực hành khách ngồi. Cabin crew = tiếp viên. Còn nghĩa log cabin = nhà gỗ.",ex:"Is the cabin cold, or is it just me?",exVN:"Khoang hành khách lạnh, hay chỉ mình tôi thấy lạnh vậy?",phrases:[
   {p:"cabin crew",ipaP:"/ˈkæbɪn ˈkruː/",vn:"đội tiếp viên trên máy bay",ex:"The **cabin crew** will serve drinks soon.",exVN:"Đội tiếp viên sẽ phục vụ đồ uống sớm thôi."},
   {p:"in the cabin",ipaP:"/ɪn ðə ˈkæbɪn/",vn:"trong khoang hành khách",ex:"Keep your bag **in the cabin**, not in the hold.",exVN:"Hãy giữ túi trong khoang hành khách, đừng ký gửi."},
-  {p:"cabin baggage",ipaP:"/ˈkæbɪn ˈbæɡɪdʒ/",vn:"hành lý xách tay lên khoang",ex:"What size is allowed for **cabin baggage**?",exVN:"Hành lý xách tay lên khoang được phép cỡ nào?"}]},
+  {p:"cabin baggage",ipaP:"/ˈkæbɪn ˈbæɡɪdʒ/",vn:"hành lý xách tay lên khoang",ex:"What size is allowed for **cabin baggage**?",exVN:"Hành lý xách tay lên khoang được phép cỡ nào?"},
+  {p:"a log cabin",ipaP:"/ə ˈlɔːɡ ˈkæbɪn/",vn:"nhà gỗ (làm bằng khúc gỗ)",ex:"They rented **a log cabin** in the forest.",exVN:"Họ thuê một căn nhà gỗ trong rừng.",cam:1},
+  {p:"book a cabin",ipaP:"/ˈbʊk ə ˈkæbɪn/",vn:"đặt phòng trên tàu",ex:"We decided to **book a cabin** for the night ferry.",exVN:"Chúng tôi quyết định đặt một phòng trên chuyến phà đêm."},
+  {p:"a cabin in the mountains",ipaP:"/ə ˈkæbɪn ɪn ðə ˈmaʊntənz/",vn:"nhà gỗ trên núi",ex:"They stayed in **a cabin in the mountains** for a week.",exVN:"Họ ở trong một căn nhà gỗ trên núi một tuần.",cam:1},
+  {p:"the passenger cabin",ipaP:"/ðə ˈpæsəndʒər ˈkæbɪn/",vn:"khoang hành khách",ex:"Smoke filled **the passenger cabin**.",exVN:"Khói tràn ngập khoang hành khách."},
+  {p:"a wooden cabin",ipaP:"/ə ˈwʊdən ˈkæbɪn/",vn:"căn nhà gỗ",ex:"There is **a wooden cabin** at the end of the path.",exVN:"Có một căn nhà gỗ ở cuối con đường mòn."},
+  {p:"a first-class cabin",ipaP:"/ə ˈfɜːrst ˈklæs ˈkæbɪn/",vn:"khoang hạng nhất",ex:"The seats in **the first-class cabin** are very wide.",exVN:"Ghế ở khoang hạng nhất rất rộng."},
+  {p:"cabin staff",ipaP:"/ˈkæbɪn ˈstæf/",vn:"nhân viên trong khoang (tiếp viên)",ex:"**The cabin staff** served drinks after take-off.",exVN:"Nhân viên trong khoang phục vụ đồ uống sau khi cất cánh."},
+  {p:"cabin pressure",ipaP:"/ˈkæbɪn ˈpreʃər/",vn:"áp suất trong khoang",ex:"Your ears may hurt when **cabin pressure** changes.",exVN:"Tai bạn có thể đau khi áp suất trong khoang thay đổi."}]},
 {w:"land",x:1,pos:"v",ipaUK:"/lænd/",t:"travel",vn:"hạ cánh; đáp xuống; đạt được",note:"Máy bay hạ cánh: land. Trái nghĩa: take off. Cambridge còn nghĩa «giành được» (land a job). Danh từ land = đất liền.",ex:"What time do we land in Madrid?",exVN:"Mấy giờ chúng ta hạ cánh ở Madrid vậy?",phrases:[
   {p:"land in Madrid",ipaP:"/ˈlænd ɪn məˈdrɪd/",vn:"hạ cánh ở Madrid",cam:1,ex:"We should **land in Madrid** at seven.",exVN:"Chúng ta sẽ hạ cánh ở Madrid lúc bảy giờ."},
   {p:"land on time",ipaP:"/ˈlænd ɑːn ˈtaɪm/",vn:"hạ cánh đúng giờ",ex:"Will the plane **land on time**?",exVN:"Máy bay có hạ cánh đúng giờ không?"},
-  {p:"land safely",ipaP:"/ˈlænd ˈseɪfli/",vn:"hạ cánh an toàn",ex:"We **landed safely** in the end.",exVN:"Cuối cùng chúng tôi cũng hạ cánh an toàn."}]},
+  {p:"land safely",ipaP:"/ˈlænd ˈseɪfli/",vn:"hạ cánh an toàn",ex:"We **landed safely** in the end.",exVN:"Cuối cùng chúng tôi cũng hạ cánh an toàn."},
+  {p:"land at the airport",ipaP:"/ˈlænd ət ði ˈerpɔːrt/",vn:"hạ cánh ở sân bay",ex:"We will **land at the airport** just before noon.",exVN:"Chúng ta sẽ hạ cánh ở sân bay ngay trước trưa."},
+  {p:"land a job",ipaP:"/ˈlænd ə ˈdʒɑːb/",vn:"kiếm được việc làm",ex:"He managed to **land a job** at a big hotel.",exVN:"Anh ấy kiếm được việc ở một khách sạn lớn.",cam:1},
+  {p:"land a punch",ipaP:"/ˈlænd ə ˈpʌntʃ/",vn:"đấm trúng",ex:"The boxer could not **land a punch** in the first round.",exVN:"Võ sĩ không đấm trúng được cú nào ở hiệp một.",cam:1},
+  {p:"dry land",ipaP:"/ˈdraɪ ˈlænd/",vn:"đất liền (khô ráo)",ex:"After the storm, they were glad to reach **dry land**.",exVN:"Sau cơn bão, họ mừng khi tới được đất liền."},
+  {p:"a piece of land",ipaP:"/ə ˈpiːs əv ˈlænd/",vn:"một mảnh đất",ex:"They own **a piece of land** near the river.",exVN:"Họ có một mảnh đất gần sông."},
+  {p:"work the land",ipaP:"/ˈwɜːrk ðə ˈlænd/",vn:"canh tác đất",ex:"His family has worked **the land** for generations.",exVN:"Gia đình anh ấy canh tác mảnh đất này qua nhiều thế hệ.",cam:1},
+  {p:"a foreign land",ipaP:"/ə ˈfɔːrən ˈlænd/",vn:"xứ lạ, đất nước xa lạ",ex:"She felt lonely in **a foreign land**.",exVN:"Cô ấy thấy cô đơn ở một xứ lạ.",cam:1},
+  {p:"land on the moon",ipaP:"/ˈlænd ɑːn ðə ˈmuːn/",vn:"đáp xuống mặt trăng",ex:"The first people to **land on the moon** were from America.",exVN:"Những người đầu tiên đáp xuống mặt trăng đến từ nước Mỹ."}]},
 {w:"turbulence",x:1,pos:"n",ipaUK:"/ˈtɜːbjələns/",ipaUS:"/ˈtɜːrbjələns/",t:"travel",vn:"sự nhiễu động (không khí, nước); sự hỗn loạn",note:"Không đếm được. Trên máy bay: máy bay rung lắc vì gặp luồng khí mạnh đột ngột. Tính từ: turbulent.",ex:"We hit some turbulence over the mountains.",exVN:"Chúng tôi gặp nhiễu động khi bay qua núi.",phrases:[
   {p:"severe turbulence",ipaP:"/sɪˈvɪr ˈtɜːrbjələns/",vn:"nhiễu động mạnh",cam:1,ex:"The plane met **severe turbulence** near the coast.",exVN:"Máy bay gặp nhiễu động mạnh gần bờ biển."},
   {p:"experience turbulence",ipaP:"/ɪkˈspɪriəns ˈtɜːrbjələns/",vn:"gặp nhiễu động",ex:"You may **experience turbulence** during the flight.",exVN:"Bạn có thể gặp nhiễu động trong chuyến bay."},
@@ -2547,7 +2655,15 @@ VOCAB.push(
 {w:"security",x:1,pos:"n",ipaUK:"/sɪˈkjʊərəti/",ipaUS:"/səˈkjʊrəti/",t:"travel",vn:"an ninh; (bộ phận) bảo vệ; khâu kiểm tra an ninh",note:"Không đếm được. Ở sân bay: airport security / go through security = qua khâu kiểm tra an ninh. Hàng chờ: Anh–Mỹ line, Anh–Anh queue.",flag:"US: Cambridge ghi /səˈkjʊrəti/ ở trang phát âm nhưng /sɪˈkjʊərɪti/ ở mục từ điển Mỹ; chưa mở trang gốc. Giữ theo trang phát âm.",ex:"How long is the line for security today?",exVN:"Hôm nay hàng chờ qua khâu an ninh dài không?",phrases:[
   {p:"airport security",ipaP:"/ˈerpɔːrt səˈkjʊrəti/",vn:"an ninh sân bay",cam:1,ex:"**Airport security** is very strict here.",exVN:"An ninh sân bay ở đây rất nghiêm."},
   {p:"security checkpoint",ipaP:"/səˈkjʊrəti ˈtʃekˌpɔɪnt/",vn:"điểm kiểm tra an ninh",cam:1,ex:"Where is the **security checkpoint**?",exVN:"Điểm kiểm tra an ninh ở đâu vậy?"},
-  {p:"go through security",ipaP:"/ˈɡoʊ ˈθruː səˈkjʊrəti/",vn:"qua khâu kiểm tra an ninh",ex:"We need to **go through security** before we board.",exVN:"Chúng ta cần qua khâu an ninh trước khi lên máy bay."}]},
+  {p:"go through security",ipaP:"/ˈɡoʊ ˈθruː səˈkjʊrəti/",vn:"qua khâu kiểm tra an ninh",ex:"We need to **go through security** before we board.",exVN:"Chúng ta cần qua khâu an ninh trước khi lên máy bay."},
+  {p:"a security guard",ipaP:"/ə səˈkjʊrəti ˈɡɑːrd/",vn:"nhân viên bảo vệ",ex:"**A security guard** stood at the museum door.",exVN:"Một nhân viên bảo vệ đứng ở cửa bảo tàng."},
+  {p:"a security check",ipaP:"/ə səˈkjʊrəti ˈtʃek/",vn:"kiểm tra an ninh",ex:"Every passenger must pass **a security check**.",exVN:"Mọi hành khách phải qua kiểm tra an ninh."},
+  {p:"national security",ipaP:"/ˈnæʃənəl səˈkjʊrəti/",vn:"an ninh quốc gia",ex:"The law is meant to protect **national security**.",exVN:"Đạo luật này nhằm bảo vệ an ninh quốc gia.",cam:1},
+  {p:"job security",ipaP:"/ˈdʒɑːb səˈkjʊrəti/",vn:"sự ổn định công việc",ex:"Many young people want **job security**.",exVN:"Nhiều người trẻ muốn có công việc ổn định.",cam:1},
+  {p:"online security",ipaP:"/ˌɑːnˈlaɪn səˈkjʊrəti/",vn:"an ninh mạng, bảo mật trực tuyến",ex:"Use a strong password to improve your **online security**.",exVN:"Hãy dùng mật khẩu mạnh để tăng bảo mật trực tuyến.",cam:2},
+  {p:"tight security",ipaP:"/ˈtaɪt səˈkjʊrəti/",vn:"an ninh nghiêm ngặt",ex:"The airport is under **tight security** today.",exVN:"Hôm nay sân bay được canh gác nghiêm ngặt."},
+  {p:"a security camera",ipaP:"/ə səˈkjʊrəti ˈkæmərə/",vn:"camera an ninh",ex:"**A security camera** is above the door.",exVN:"Có một camera an ninh phía trên cửa."},
+  {p:"security staff",ipaP:"/səˈkjʊrəti ˈstæf/",vn:"nhân viên an ninh",ex:"The **security staff** asked to see my pass.",exVN:"Nhân viên an ninh yêu cầu xem thẻ của tôi."}]},
 {w:"baggage",x:1,pos:"n",ipaUK:"/ˈbæɡɪdʒ/",t:"travel",vn:"hành lý; (nghĩa bóng) gánh nặng quá khứ",note:"Không đếm được (hai baggage ✗ → two bags / two pieces of baggage). Anh–Anh hay nói luggage; Anh–Mỹ hay nói baggage.",ex:"Where can I collect my baggage?",exVN:"Tôi lấy hành lý ở đâu vậy?",phrases:[
   {p:"emotional baggage",ipaP:"/ɪˈmoʊʃənəl ˈbæɡɪdʒ/",vn:"gánh nặng cảm xúc từ quá khứ",cam:1,ex:"She still carries **emotional baggage** from the past.",exVN:"Cô ấy vẫn mang theo gánh nặng cảm xúc từ quá khứ."},
   {p:"baggage claim",ipaP:"/ˈbæɡɪdʒ ˈkleɪm/",vn:"khu nhận hành lý",ex:"Meet me at **baggage claim** after you land.",exVN:"Gặp mình ở khu nhận hành lý sau khi hạ cánh nhé."},
@@ -2625,7 +2741,15 @@ VOCAB.push(
 {w:"request",x:1,pos:"n, v",ipaUK:"/rɪˈkwest/",t:"travel",vn:"yêu cầu, đề nghị; đề nghị (một cách lịch sự)",note:"Lịch sự và trang trọng hơn ask for. Danh từ cũng nhấn âm 2: /rɪˈkwest/.",ex:"Please let us know if you have any special requests.",exVN:"Xin cho chúng tôi biết nếu bạn có yêu cầu đặc biệt nào.",phrases:[
   {p:"a special request",ipaP:"/ə ˈspeʃəl rɪˈkwest/",vn:"yêu cầu đặc biệt",ex:"Do you have **a special request** for your room?",exVN:"Bạn có yêu cầu đặc biệt nào cho phòng của mình không?"},
   {p:"on request",ipaP:"/ɑːn rɪˈkwest/",vn:"khi có yêu cầu",ex:"Extra blankets are available **on request**.",exVN:"Chăn thêm có sẵn khi có yêu cầu."},
-  {p:"make a request",ipaP:"/ˈmeɪk ə rɪˈkwest/",vn:"đưa ra một yêu cầu",ex:"You can **make a request** when you book online.",exVN:"Bạn có thể đưa ra yêu cầu khi đặt trực tuyến."}]},
+  {p:"make a request",ipaP:"/ˈmeɪk ə rɪˈkwest/",vn:"đưa ra một yêu cầu",ex:"You can **make a request** when you book online.",exVN:"Bạn có thể đưa ra yêu cầu khi đặt trực tuyến."},
+  {p:"at your request",ipaP:"/ət jɔːr rɪˈkwest/",vn:"theo đề nghị của bạn",ex:"We moved your table **at your request**.",exVN:"Chúng tôi đã dời bàn của bạn theo đề nghị của bạn.",cam:1},
+  {p:"a request for help",ipaP:"/ə rɪˈkwest fər ˈhelp/",vn:"một lời xin giúp đỡ",ex:"The hotel answered **a request for help** within minutes.",exVN:"Khách sạn đáp lại một lời xin giúp đỡ chỉ trong vài phút."},
+  {p:"request a refund",ipaP:"/rɪˈkwest ə ˈriːfʌnd/",vn:"yêu cầu hoàn tiền",ex:"You can **request a refund** within thirty days.",exVN:"Bạn có thể yêu cầu hoàn tiền trong vòng ba mươi ngày.",cam:2},
+  {p:"a song request",ipaP:"/ə ˈsɑːŋ rɪˈkwest/",vn:"bài hát theo yêu cầu",ex:"The DJ played **a song request** for the bride.",exVN:"DJ chơi một bài hát theo yêu cầu dành cho cô dâu.",cam:1},
+  {p:"a written request",ipaP:"/ə ˈrɪtən rɪˈkwest/",vn:"yêu cầu bằng văn bản",ex:"Please send us **a written request** by email.",exVN:"Vui lòng gửi cho chúng tôi yêu cầu bằng văn bản qua email."},
+  {p:"refuse a request",ipaP:"/rɪˈfjuːz ə rɪˈkwest/",vn:"từ chối một yêu cầu",ex:"The manager had to **refuse the request**.",exVN:"Quản lý buộc phải từ chối yêu cầu đó."},
+  {p:"request information",ipaP:"/rɪˈkwest ˌɪnfərˈmeɪʃən/",vn:"yêu cầu cung cấp thông tin",ex:"Guests can **request information** at the front desk.",exVN:"Khách có thể yêu cầu cung cấp thông tin ở quầy lễ tân."},
+  {p:"request a quiet room",ipaP:"/rɪˈkwest ə ˈkwaɪət ˈruːm/",vn:"xin một phòng yên tĩnh",ex:"I would like to **request a quiet room**, please.",exVN:"Tôi muốn xin một phòng yên tĩnh."}]},
 {w:"compensation",x:1,pos:"n",ipaUK:"/ˌkɒmpenˈseɪʃn/",ipaUS:"/ˌkɑːmpenˈseɪʃn/",t:"travel",vn:"tiền / khoản bồi thường",note:"Không đếm được. Đền bù khi dịch vụ lỗi (hủy chuyến, mất hành lý, phòng không đúng như đặt).",ex:"The airline offered us compensation for the delay.",exVN:"Hãng hàng không đề nghị bồi thường cho chúng tôi vì chuyến bay chậm.",phrases:[
   {p:"ask for compensation",ipaP:"/ˈæsk fər ˌkɑːmpenˈseɪʃn/",vn:"yêu cầu bồi thường",ex:"You can **ask for compensation** if your flight is cancelled.",exVN:"Bạn có thể yêu cầu bồi thường nếu chuyến bay bị hủy."},
   {p:"receive compensation",ipaP:"/rəˈsiːv ˌkɑːmpenˈseɪʃn/",vn:"nhận bồi thường",ex:"Passengers will **receive compensation** within thirty days.",exVN:"Hành khách sẽ nhận bồi thường trong vòng ba mươi ngày."},
@@ -2658,11 +2782,11 @@ VOCAB.push(
   {p:"free refills",ipaP:"/ˈfriː riˈfɪlz/",vn:"rót thêm miễn phí",ex:"The set includes a drink with **free refills**.",exVN:"Suất ăn gồm một đồ uống được rót thêm miễn phí."},
   {p:"a refill",ipaP:"/ə ˈriːfɪl/",vn:"một lần rót thêm",ex:"Would you like **a refill**?",exVN:"Bạn có muốn rót thêm không?"},
   {p:"refill your glass",ipaP:"/ˈriːfɪl jɔːr ˈɡlæs/",vn:"rót đầy lại ly",ex:"Let me **refill your glass**.",exVN:"Để tôi rót đầy lại ly cho bạn."}]},
-{w:"cutlery",x:1,pos:"n",ipaUK:"/ˈkʌtləri/",ipaUS:"/ˈkʌtlɚi/",t:"food",vn:"dao, muỗng, dĩa (bộ đồ ăn)",note:"Không đếm được. Anh–Mỹ thường nói silverware hoặc flatware.",ex:"The waiter laid out the cutlery on the table.",exVN:"Nhân viên phục vụ xếp dao dĩa lên bàn.",phrases:[
+{w:"cutlery",x:1,pos:"n",ipaUK:"/ˈkʌtləri/",ipaUS:"/ˈkʌtlɚi/",t:"things",vn:"dao, muỗng, dĩa (bộ đồ ăn)",note:"Không đếm được. Anh–Mỹ thường nói silverware hoặc flatware.",ex:"The waiter laid out the cutlery on the table.",exVN:"Nhân viên phục vụ xếp dao dĩa lên bàn.",phrases:[
   {p:"a set of cutlery",ipaP:"/ə ˈset əv ˈkʌtləri/",vn:"một bộ dao dĩa",ex:"The hotel provides **a set of cutlery** in each room.",exVN:"Khách sạn có sẵn một bộ dao dĩa trong mỗi phòng."},
   {p:"plastic cutlery",ipaP:"/ˈplæstɪk ˈkʌtləri/",vn:"dao dĩa nhựa",ex:"The takeaway comes with **plastic cutlery**.",exVN:"Đồ ăn mang đi có kèm dao dĩa nhựa."},
   {p:"cutlery and napkins",ipaP:"/ˈkʌtləri ən ˈnæpkɪnz/",vn:"dao dĩa và khăn ăn",ex:"Please bring more **cutlery and napkins** to the table.",exVN:"Vui lòng mang thêm dao dĩa và khăn ăn ra bàn."}]},
-{w:"napkin",x:1,pos:"n",ipaUK:"/ˈnæpkɪn/",t:"food",vn:"khăn ăn",note:"Anh–Anh còn gọi serviette. Trong tiếng Mỹ napkin cũng là khăn giấy bàn ăn.",ex:"Could we have some more napkins, please?",exVN:"Cho chúng tôi thêm vài cái khăn ăn được không?",phrases:[
+{w:"napkin",x:1,pos:"n",ipaUK:"/ˈnæpkɪn/",t:"things",vn:"khăn ăn",note:"Anh–Anh còn gọi serviette. Trong tiếng Mỹ napkin cũng là khăn giấy bàn ăn.",ex:"Could we have some more napkins, please?",exVN:"Cho chúng tôi thêm vài cái khăn ăn được không?",phrases:[
   {p:"a paper napkin",ipaP:"/ə ˈpeɪpər ˈnæpkɪn/",vn:"khăn giấy",ex:"She wiped her hands with **a paper napkin**.",exVN:"Cô ấy lau tay bằng một chiếc khăn giấy."},
   {p:"a cloth napkin",ipaP:"/ə ˈklɔːθ ˈnæpkɪn/",vn:"khăn ăn vải",ex:"A good restaurant uses **a cloth napkin**.",exVN:"Nhà hàng tốt dùng khăn ăn bằng vải."},
   {p:"put the napkin on your lap",ipaP:"/ˈpʊt ðə ˈnæpkɪn ɑːn jɔːr ˈlæp/",vn:"đặt khăn ăn lên đùi",ex:"It's polite to **put the napkin on your lap**.",exVN:"Đặt khăn ăn lên đùi là phép lịch sự."}]},
@@ -2960,9 +3084,9 @@ VOCAB.push(
   {p:"you can pay on arrival",ipaP:"/juː kæn ˈpeɪ ɑːn əˈraɪvəl/",vn:"bạn có thể trả khi đến",ex:"**You can pay on arrival** by cash or card.",exVN:"Bạn có thể trả khi đến bằng tiền mặt hoặc thẻ."},
   {p:"pay on arrival option",ipaP:"/ˈpeɪ ɑːn əˈraɪvəl ˈɑːpʃən/",vn:"lựa chọn trả khi đến",ex:"Is there a **pay on arrival option**?",exVN:"Có lựa chọn trả khi đến không?"}]},
 {w:"peak season",x:1,pos:"n phr",ipaUK:"/ˈpiːk ˌsiːzn/",t:"travel",vn:"mùa cao điểm",note:"Ngược lại: low season / off-peak. Giá thường cao hơn vào peak season.",ex:"Prices go up in the peak season.",exVN:"Giá tăng vào mùa cao điểm.",phrases:[
-  {p:"in the peak season",ipaP:"/ɪn ðə ˈpiːk ˈsiːzən/",vn:"vào mùa cao điểm",ex:"Hotels are fully booked **in the peak season**.",exVN:"Khách sạn kín phòng vào mùa cao điểm."},
-  {p:"outside the peak season",ipaP:"/ˌaʊtˈsaɪd ðə ˈpiːk ˈsiːzən/",vn:"ngoài mùa cao điểm",ex:"It's much cheaper **outside the peak season**.",exVN:"Rẻ hơn nhiều khi đi ngoài mùa cao điểm."},
-  {p:"peak-season rates",ipaP:"/ˈpiːk ˈsiːzən ˈreɪts/",vn:"giá mùa cao điểm",ex:"Our **peak-season rates** start in July.",exVN:"Giá mùa cao điểm của chúng tôi bắt đầu từ tháng Bảy."}]},
+  {p:"in the peak season",ipaP:"/ɪn ðə ˈpiːk ˈsiːzn/",vn:"vào mùa cao điểm",ex:"Hotels are fully booked **in the peak season**.",exVN:"Khách sạn kín phòng vào mùa cao điểm."},
+  {p:"outside the peak season",ipaP:"/ˌaʊtˈsaɪd ðə ˈpiːk ˈsiːzn/",vn:"ngoài mùa cao điểm",ex:"It's much cheaper **outside the peak season**.",exVN:"Rẻ hơn nhiều khi đi ngoài mùa cao điểm."},
+  {p:"peak-season rates",ipaP:"/ˈpiːk ˈsiːzn ˈreɪts/",vn:"giá mùa cao điểm",ex:"Our **peak-season rates** start in July.",exVN:"Giá mùa cao điểm của chúng tôi bắt đầu từ tháng Bảy."}]},
 {w:"airport transfer",x:1,pos:"n phr",ipaUK:"/ˈeəpɔːt ˌtrænsfɜː/",ipaUS:"/ˈerpɔːrt ˌtrænsfɝː/",t:"travel",vn:"xe đón / đưa sân bay",ex:"The hotel arranges an airport transfer for 400,000 dong.",exVN:"Khách sạn sắp xếp xe đón sân bay giá 400.000 đồng.",phrases:[
   {p:"book an airport transfer",ipaP:"/ˈbʊk ən ˈerpɔːrt trænˈsfɜːr/",vn:"đặt xe đưa đón sân bay",ex:"Can you **book an airport transfer** for me?",exVN:"Bạn đặt xe đưa đón sân bay giúp tôi được không?"},
   {p:"a free airport transfer",ipaP:"/ə ˈfriː ˈerpɔːrt trænˈsfɜːr/",vn:"xe đưa đón sân bay miễn phí",ex:"They offer **a free airport transfer** for longer stays.",exVN:"Họ có xe đưa đón sân bay miễn phí cho khách ở dài ngày."}]},
@@ -3228,7 +3352,7 @@ VOCAB.push(
 {w:"peanut-free",x:1,pos:"adj",ipaUK:"/ˈpiːnʌt friː/",t:"food",vn:"không chứa đậu phộng",ex:"The grilled fish is peanut-free.",exVN:"Món cá nướng không có đậu phộng.",phrases:[
   {p:"a peanut-free dish",ipaP:"/ə ˈpiːnət ˈfriː ˈdɪʃ/",vn:"món không chứa đậu phộng",ex:"Could you recommend **a peanut-free dish**?",exVN:"Bạn gợi ý giúp một món không có đậu phộng được không?"},
   {p:"peanut-free kitchen",ipaP:"/ˈpiːnət ˈfriː ˈkɪtʃɪn/",vn:"bếp không dùng đậu phộng",ex:"Is your **peanut-free kitchen** separate from the main one?",exVN:"Bếp không dùng đậu phộng của bạn có tách khỏi bếp chính không?"}]},
-{w:"jug",x:1,pos:"n",ipaUK:"/dʒʌɡ/",t:"food",vn:"bình (đựng nước, nước ép…)",note:"Mỹ hay nói pitcher.",ex:"We'd like a jug of lemonade, please.",exVN:"Cho chúng tôi một bình nước chanh.",phrases:[
+{w:"jug",x:1,pos:"n",ipaUK:"/dʒʌɡ/",t:"things",vn:"bình (đựng nước, nước ép…)",note:"Mỹ hay nói pitcher.",ex:"We'd like a jug of lemonade, please.",exVN:"Cho chúng tôi một bình nước chanh.",phrases:[
   {p:"a jug of water",ipaP:"/ə ˈdʒʌɡ əv ˈwɔːtər/",vn:"một bình nước (Anh–Anh; Anh–Mỹ: pitcher)",ex:"Could we have **a jug of water** for the table?",exVN:"Cho bàn chúng tôi một bình nước được không?"},
   {p:"a jug of beer",ipaP:"/ə ˈdʒʌɡ əv ˈbɪr/",vn:"một bình bia (Anh–Anh; Anh–Mỹ: pitcher)",ex:"Let's share **a jug of beer**.",exVN:"Mình gọi chung một bình bia nhé."}]},
 {w:"main course",x:1,pos:"n phr",ipaUK:"/ˌmeɪn ˈkɔːs/",ipaUS:"/ˌmeɪn ˈkɔːrs/",t:"food",vn:"món chính",ex:"We'd like to bring out the cake after the main course.",exVN:"Chúng tôi muốn mang bánh ra sau món chính.",phrases:[
@@ -3267,7 +3391,11 @@ VOCAB.push(
 {w:"tenant",x:1,pos:"n",ipaUK:"/ˈtenənt/",t:"home",vn:"người thuê nhà (phòng, căn hộ, mặt bằng)",ex:"The new tenant moves in on Saturday.",exVN:"Người thuê mới dọn vào vào thứ Bảy.",phrases:[
   {p:"a new tenant",ipaP:"/ə ˈnuː ˈtenənt/",vn:"người thuê mới",ex:"The landlord is looking for **a new tenant**.",exVN:"Chủ nhà đang tìm người thuê mới."}]},
 {w:"move in",x:1,pos:"phr v",ipaUK:"/ˌmuːv ˈɪn/",t:"home",vn:"dọn vào ở (nhà, căn hộ mới)",note:"Trái nghĩa: move out (dọn ra). Dùng với into: move into a new flat.",ex:"When we moved in, the apartment was empty.",exVN:"Khi chúng tôi dọn vào, căn hộ còn trống.",phrases:[
-  {p:"move into a new flat",ipaP:"/ˈmuːv ɪntuː ə ˈnuː ˈflæt/",vn:"dọn vào căn hộ mới",ex:"We're going to **move into a new flat** next month.",exVN:"Tháng sau chúng tôi sẽ dọn vào căn hộ mới."}]},
+  {p:"move into a new flat",ipaP:"/ˈmuːv ɪntuː ə ˈnuː ˈflæt/",vn:"dọn vào căn hộ mới",ex:"We're going to **move into a new flat** next month.",exVN:"Tháng sau chúng tôi sẽ dọn vào căn hộ mới."},
+  {p:"move in together",ipaP:"/ˈmuːv ɪn təˈɡeðər/",vn:"dọn về ở chung với nhau",ex:"They plan to **move in together** after the wedding.",exVN:"Họ định dọn về ở chung sau đám cưới."},
+  {p:"move in with someone",ipaP:"/ˈmuːv ɪn wɪð ˈsʌmˌwʌn/",vn:"dọn về ở chung với ai",ex:"I'd like to **move in with a friend** to save money.",exVN:"Tôi muốn dọn về ở chung với một người bạn để tiết kiệm.",cam:1},
+  {p:"ready to move in",ipaP:"/ˈredi tə ˈmuːv ɪn/",vn:"sẵn sàng để dọn vào",ex:"The flat is clean and **ready to move in**.",exVN:"Căn hộ đã sạch và sẵn sàng để dọn vào."},
+  {p:"move in on",ipaP:"/ˈmuːv ɪn ˈɑːn/",vn:"áp sát, ra tay chiếm quyền",ex:"The army began to **move in on** the rebel camp.",exVN:"Quân đội bắt đầu áp sát doanh trại quân nổi dậy.",cam:1}]},
 {w:"in case",x:1,pos:"conj phr",ipaUK:"/ɪn ˈkeɪs/",t:"link",vn:"phòng khi, phòng trường hợp",note:"In case + mệnh đề (hiện tại / quá khứ): làm trước để phòng chuyện có thể xảy ra. (just) in case = B1 (Cambridge, ảnh trang gốc: «because of a possibility of something happening, being needed, etc.»). Cùng họ: in case of · in that case · in any case · in the case of · the case (xem từ «case»). KHÁC if (nếu — điều kiện): I'll take an umbrella in case it rains (mang ô phòng khi trời mưa).",ex:"Take a coat in case it gets cold.",exVN:"Mang theo áo khoác phòng khi trời trở lạnh.",phrases:[
   {p:"just in case",ipaP:"/ˈdʒʌst ɪn ˈkeɪs/",vn:"phòng khi cần, cho chắc",ex:"I'll bring some cash **just in case**.",exVN:"Tôi sẽ mang ít tiền mặt cho chắc."},
   {p:"in case of emergency",ipaP:"/ɪn ˈkeɪs əv ɪˈmɜːrdʒənsi/",vn:"trong trường hợp khẩn cấp",ex:"Call this number **in case of emergency**.",exVN:"Hãy gọi số này trong trường hợp khẩn cấp."}]},
@@ -3293,7 +3421,7 @@ VOCAB.push(
   {p:"new cases of",ipaP:"/ˈnuː ˈkeɪsəz ˈʌv/",vn:"các ca (bệnh) mới",ex:"The number of **new cases of** the flu is falling.",exVN:"Số ca cúm mới đang giảm.",cam:1},
   {p:"on the case",ipaP:"/ɑːn ðə ˈkeɪs/",vn:"đang phụ trách xử lý vụ việc",ex:"Don't worry, our team is **on the case**.",exVN:"Đừng lo, nhóm chúng tôi đang xử lý vụ này.",cam:1},
   {p:"a murder case",ipaP:"/ə ˈmɜːrdər ˈkeɪs/",vn:"một vụ án giết người",ex:"The police have reopened **a murder case** from 2010.",exVN:"Cảnh sát đã mở lại một vụ án giết người từ năm 2010.",cam:1},
-  {p:"win / lose a case",ipaP:"/ˈwɪn ˈluːz ə ˈkeɪs/",vn:"thắng / thua kiện",ex:"The company **lost the case** and had to pay damages.",exVN:"Công ty thua kiện và phải bồi thường.",cam:1},
+  {p:"win / lose a case",vn:"thắng / thua kiện",ex:"The company **lost the case** and had to pay damages.",exVN:"Công ty thua kiện và phải bồi thường.",cam:1},
   {p:"a glass case",ipaP:"/ə ˈɡlæs ˈkeɪs/",vn:"tủ kính / hộp kính",ex:"The ring is on display in **a glass case**.",exVN:"Chiếc nhẫn được trưng bày trong một tủ kính.",cam:1},
   {p:"a pencil case",ipaP:"/ə ˈpensəl ˈkeɪs/",vn:"hộp bút",ex:"I left my **pencil case** on the bus.",exVN:"Mình để quên hộp bút trên xe buýt.",cam:1}]},
 {w:"in that case",x:1,pos:"phr",ipaUK:"/ɪn ðæt ˈkeɪs/",t:"link",vn:"nếu vậy thì, trong trường hợp đó",note:"Cambridge (ảnh trang gốc, B2): «because of the mentioned situation» — There's no coffee left? In that case I'll have tea. Trả lời cho điều người kia vừa nói. KHÁC in case (phòng khi): in that case nói về điều đã biết là đúng. IPA ghép từ /keɪs/, chưa đối chiếu Cambridge.",ex:"The shop is closed? In that case, let's go home.",exVN:"Cửa hàng đóng cửa à? Vậy thì mình về nhà đi.",phrases:[
@@ -3903,7 +4031,13 @@ VOCAB.push(
 {w:"empty",pos:"adj / v",ipaUK:"/ˈempti/",t:"home",vn:"trống, rỗng; (động từ) làm trống, đổ sạch",note:"Sổ buổi 03: «Empty, an emtpy house» (viết sai chính tả: emtpy → empty; an empty house = ngôi nhà bỏ trống). Cambridge (tóm tắt): thành ngữ on an empty stomach nằm trong mục empty (cụm đã có). empty còn là ĐỘNG TỪ: empty the bin = đổ rác. Trái nghĩa: full (đầy). Ví dụ do người soạn thêm; IPA và ví dụ chưa đối chiếu Cambridge.",ex:"The house has been empty for years.",exVN:"Ngôi nhà bỏ trống nhiều năm rồi.",phrases:[
   {p:"an empty house",ipaP:"/ən ˈempti ˈhaʊs/",vn:"ngôi nhà bỏ trống",ex:"They bought **an empty house** near the lake.",exVN:"Họ mua một ngôi nhà bỏ trống gần hồ."},
   {p:"an empty bottle",ipaP:"/ən ˈempti ˈbɑːtəl/",vn:"cái chai rỗng",ex:"Please throw away **an empty bottle**.",exVN:"Làm ơn bỏ cái chai rỗng đi."},
-  {p:"an empty seat",ipaP:"/ən ˈempti ˈsiːt/",vn:"chỗ ngồi trống",ex:"There is **an empty seat** next to me.",exVN:"Có một chỗ trống cạnh tôi."}]},
+  {p:"an empty seat",ipaP:"/ən ˈempti ˈsiːt/",vn:"chỗ ngồi trống",ex:"There is **an empty seat** next to me.",exVN:"Có một chỗ trống cạnh tôi."},
+  {p:"an empty room",ipaP:"/ən ˈempti ˈruːm/",vn:"căn phòng trống",ex:"She walked into **an empty room**.",exVN:"Cô ấy bước vào một căn phòng trống."},
+  {p:"empty promises",ipaP:"/ˈempti ˈprɑːməsəz/",vn:"lời hứa suông",ex:"I am tired of his **empty promises**.",exVN:"Tôi chán những lời hứa suông của anh ta.",cam:1},
+  {p:"an empty glass",ipaP:"/ən ˈempti ˈɡlæs/",vn:"ly cạn",ex:"He put **an empty glass** on the table.",exVN:"Anh ấy đặt một cái ly cạn lên bàn."},
+  {p:"empty your pockets",ipaP:"/ˈempti jɔːr ˈpɑːkəts/",vn:"lấy hết đồ trong túi ra",ex:"Please **empty your pockets** and put everything in the box.",exVN:"Vui lòng lấy hết đồ trong túi ra và để vào hộp."},
+  {p:"an empty street",ipaP:"/ən ˈempti ˈstriːt/",vn:"con phố vắng",ex:"We walked along **an empty street** late at night.",exVN:"Chúng tôi đi dọc một con phố vắng lúc đêm khuya."},
+  {p:"feel empty",ipaP:"/ˈfiːl ˈempti/",vn:"thấy trống rỗng",ex:"I **feel empty** when my friends move away.",exVN:"Tôi thấy trống rỗng khi bạn bè chuyển đi xa."}]},
 {w:"split",pos:"v",ipaUK:"/splɪt/",t:"money",vn:"chia, tách; chia nhau (tiền, hóa đơn)",note:"Sổ buổi 03: «Split: Chia». Cambridge (tóm tắt): split = (làm cho) tách thành hai hay nhiều phần, thường theo một đường; mẫu split sth (up) into sth. Bất quy tắc: split – split – split. Ví dụ do người soạn thêm; IPA và ví dụ chưa đối chiếu Cambridge.",ex:"Let's split the bill.",exVN:"Mình chia hóa đơn nhé.",phrases:[
   {p:"split the restaurant bill",ipaP:"/ˈsplɪt ðə ˈrestərɑːnt ˈbɪl/",vn:"chia hóa đơn nhà hàng",ex:"We always **split the restaurant bill** equally.",exVN:"Chúng tôi luôn chia đều hóa đơn nhà hàng."},
   {p:"split the cost",ipaP:"/ˈsplɪt ðə ˈkɑːst/",vn:"chia chi phí",ex:"They **split the cost** of the taxi.",exVN:"Họ chia nhau tiền taxi."},
@@ -3996,7 +4130,14 @@ VOCAB.push(
   {p:"a built-in cupboard",ipaP:"/ə ˈbɪlt ɪn ˈkʌbərd/",vn:"tủ âm tường",ex:"The bedroom has **a built-in cupboard**.",exVN:"Phòng ngủ có một cái tủ âm tường."}]},
 {w:"cabinet",x:1,pos:"n",ipaUK:"/ˈkæbɪnət/",t:"home",vn:"tủ (có cánh / ngăn: tủ hồ sơ, tủ thuốc)",note:"Còn nghĩa khác: nội các. ✏️ bổ sung thêm 2026-12-26; IPA, ví dụ chưa đối chiếu Cambridge.",ex:"The documents are in the filing cabinet.",exVN:"Tài liệu ở trong tủ hồ sơ.",phrases:[
   {p:"a filing cabinet",ipaP:"/ə ˈfaɪlɪŋ ˈkæbɪnət/",vn:"tủ hồ sơ",ex:"Keep the contracts in **a filing cabinet**.",exVN:"Hãy cất các hợp đồng trong tủ hồ sơ."},
-  {p:"the medicine cabinet",ipaP:"/ðə ˈmedɪsən ˈkæbɪnət/",vn:"tủ thuốc",ex:"There is aspirin in **the medicine cabinet**.",exVN:"Có thuốc aspirin trong tủ thuốc."}]},
+  {p:"the medicine cabinet",ipaP:"/ðə ˈmedɪsən ˈkæbɪnət/",vn:"tủ thuốc",ex:"There is aspirin in **the medicine cabinet**.",exVN:"Có thuốc aspirin trong tủ thuốc."},
+  {p:"a kitchen cabinet",ipaP:"/ə ˈkɪtʃɪn ˈkæbɪnət/",vn:"tủ bếp",ex:"She keeps the plates in **a kitchen cabinet**.",exVN:"Cô ấy cất đĩa trong tủ bếp."},
+  {p:"a bathroom cabinet",ipaP:"/ə ˈbæθruːm ˈkæbɪnət/",vn:"tủ phòng tắm",ex:"There is a mirror on **the bathroom cabinet**.",exVN:"Trên tủ phòng tắm có một cái gương.",cam:1},
+  {p:"a display cabinet",ipaP:"/ə dɪˈspleɪ ˈkæbɪnət/",vn:"tủ trưng bày",ex:"The old coins are in **a display cabinet**.",exVN:"Những đồng xu cũ nằm trong tủ trưng bày."},
+  {p:"a locked cabinet",ipaP:"/ə ˈlɑːkt ˈkæbɪnət/",vn:"tủ có khóa",ex:"The files are kept in **a locked cabinet**.",exVN:"Các hồ sơ được cất trong một cái tủ có khóa."},
+  {p:"a cabinet minister",ipaP:"/ə ˈkæbɪnət ˈmɪnəstər/",vn:"bộ trưởng trong nội các",ex:"She became **a cabinet minister** at forty.",exVN:"Bà ấy trở thành bộ trưởng ở tuổi bốn mươi.",cam:1},
+  {p:"a cabinet meeting",ipaP:"/ə ˈkæbɪnət ˈmiːtɪŋ/",vn:"cuộc họp nội các",ex:"The decision was made at **a cabinet meeting**.",exVN:"Quyết định được đưa ra trong cuộc họp nội các."},
+  {p:"a cabinet reshuffle",ipaP:"/ə ˈkæbɪnət riˈʃʌfəl/",vn:"cuộc cải tổ nội các",ex:"The prime minister announced **a cabinet reshuffle**.",exVN:"Thủ tướng công bố một cuộc cải tổ nội các.",cam:1}]},
 {w:"desk",x:1,pos:"n",ipaUK:"/desk/",t:"home",vn:"bàn làm việc, bàn học",note:"✏️ bổ sung thêm 2026-12-26; IPA, ví dụ chưa đối chiếu Cambridge.",ex:"She is working at her desk.",exVN:"Cô ấy đang làm việc ở bàn.",phrases:[
   {p:"sit at a desk",ipaP:"/ˈsɪt ət ə ˈdesk/",vn:"ngồi ở bàn làm việc",ex:"I **sit at a desk** all day.",exVN:"Tôi ngồi ở bàn làm việc cả ngày."},
   {p:"a standing desk",ipaP:"/ə ˈstændɪŋ ˈdesk/",vn:"bàn làm việc đứng",ex:"He bought **a standing desk** for his back.",exVN:"Anh ấy mua một cái bàn làm việc đứng vì cái lưng."}]},
@@ -4005,7 +4146,15 @@ VOCAB.push(
   {p:"stand on a stool",ipaP:"/ˈstænd ɑːn ə ˈstuːl/",vn:"đứng lên ghế đẩu",ex:"I had to **stand on a stool** to reach the shelf.",exVN:"Tôi phải đứng lên ghế đẩu mới với tới cái kệ."}]},
 {w:"bench",x:1,pos:"n",ipaUK:"/bentʃ/",t:"home",vn:"ghế dài (ngoài trời, công viên)",note:"✏️ bổ sung thêm 2026-12-26; IPA, ví dụ chưa đối chiếu Cambridge.",ex:"We sat on a bench in the park.",exVN:"Chúng tôi ngồi trên ghế dài trong công viên.",phrases:[
   {p:"a park bench",ipaP:"/ə ˈpɑːrk ˈbentʃ/",vn:"ghế dài ở công viên",ex:"An old man was asleep on **a park bench**.",exVN:"Một cụ già đang ngủ trên ghế dài ở công viên."},
-  {p:"a wooden bench",ipaP:"/ə ˈwʊdən ˈbentʃ/",vn:"ghế dài bằng gỗ",ex:"They rested on **a wooden bench**.",exVN:"Họ nghỉ chân trên một cái ghế dài bằng gỗ."}]},
+  {p:"a wooden bench",ipaP:"/ə ˈwʊdən ˈbentʃ/",vn:"ghế dài bằng gỗ",ex:"They rested on **a wooden bench**.",exVN:"Họ nghỉ chân trên một cái ghế dài bằng gỗ."},
+  {p:"sit on a bench",ipaP:"/ˈsɪt ɑːn ə ˈbentʃ/",vn:"ngồi trên ghế dài",ex:"Let's **sit on a bench** and eat our sandwiches.",exVN:"Mình ngồi trên ghế dài và ăn bánh mì nhé."},
+  {p:"a garden bench",ipaP:"/ə ˈɡɑːrdən ˈbentʃ/",vn:"ghế dài trong vườn",ex:"He painted **a garden bench** green.",exVN:"Anh ấy sơn chiếc ghế dài trong vườn màu xanh lá."},
+  {p:"a stone bench",ipaP:"/ə ˈstoʊn ˈbentʃ/",vn:"ghế đá",ex:"They rested on **a stone bench** by the lake.",exVN:"Họ nghỉ trên một chiếc ghế đá bên hồ."},
+  {p:"a workbench",ipaP:"/ə ˈwɜːrkˌbentʃ/",vn:"bàn thợ",ex:"All his tools are on **the workbench**.",exVN:"Mọi dụng cụ của ông ấy đều ở trên bàn thợ."},
+  {p:"a bench press",ipaP:"/ə ˈbentʃ ˈpres/",vn:"tập đẩy tạ nằm",ex:"He does **a bench press** three times a week.",exVN:"Anh ấy tập đẩy tạ nằm ba lần một tuần.",cam:2},
+  {p:"on the bench",ipaP:"/ɑːn ðə ˈbentʃ/",vn:"ngồi ghế dự bị",ex:"Our best striker was **on the bench** today.",exVN:"Tiền đạo giỏi nhất của chúng tôi hôm nay ngồi ghế dự bị.",cam:1},
+  {p:"sit on the bench",ipaP:"/ˈsɪt ɑːn ðə ˈbentʃ/",vn:"làm thẩm phán",ex:"She has **sat on the bench** for twenty years.",exVN:"Bà ấy đã làm thẩm phán hai mươi năm.",cam:1},
+  {p:"bench a player",ipaP:"/ˈbentʃ ə ˈpleɪər/",vn:"cho cầu thủ ngồi dự bị",ex:"The coach decided to **bench a player** who missed training.",exVN:"Huấn luyện viên quyết định cho một cầu thủ nghỉ tập ngồi dự bị.",cam:1}]},
 {w:"mattress",x:1,pos:"n",ipaUK:"/ˈmætrəs/",t:"home",vn:"nệm, tấm đệm giường",note:"✏️ bổ sung thêm 2026-12-26; IPA, ví dụ chưa đối chiếu Cambridge.",ex:"This mattress is too soft for me.",exVN:"Cái nệm này quá mềm với tôi.",phrases:[
   {p:"a firm mattress",ipaP:"/ə ˈfɜːrm ˈmætrəs/",vn:"nệm cứng vừa",ex:"I prefer **a firm mattress**.",exVN:"Tôi thích nệm cứng vừa hơn."},
   {p:"a new mattress",ipaP:"/ə ˈnuː ˈmætrəs/",vn:"một cái nệm mới",ex:"We need **a new mattress** for the guest room.",exVN:"Chúng tôi cần một cái nệm mới cho phòng khách."}]},
@@ -4317,4 +4466,175 @@ VOCAB.push(
 {w:"strain",x:1,pos:"n, v",ipaUK:"/streɪn/",t:"health",vn:"sự căng cơ; làm căng, kéo căng (cơ)",note:"Khác sprain (bong gân khớp): strain là cơ / gân bị căng. Còn nghĩa: áp lực, căng thẳng (under strain). ✏️ bổ sung thêm 2026-12-26; IPA, ví dụ chưa đối chiếu Cambridge.",ex:"I strained a muscle in my back.",exVN:"Tôi bị căng một cơ ở lưng.",phrases:[
   {p:"a muscle strain",ipaP:"/ə ˈmʌsəl ˈstreɪn/",vn:"căng cơ",ex:"He is out of the game with **a muscle strain**.",exVN:"Anh ấy phải nghỉ trận vì căng cơ."},
   {p:"strain your back",ipaP:"/ˈstreɪn jɔːr ˈbæk/",vn:"làm căng cơ lưng",ex:"Don't **strain your back** lifting heavy boxes.",exVN:"Đừng làm căng cơ lưng khi nhấc thùng nặng."}]}
+);
+
+VOCAB.push(
+{w:"simmer",x:1,pos:"v",ipaUK:"/ˈsɪmə(r)/",t:"food",vn:"ninh nhỏ lửa, đun sôi liu riu",note:"Nhỏ lửa hơn boil: mặt nước chỉ sủi tăm. ✏️ bổ sung thêm 2027-01-01 (nhóm nấu ăn / món ăn, học viên yêu cầu); IPA, nghĩa, ví dụ chưa đối chiếu Cambridge.",ex:"Let the soup simmer for twenty minutes.",exVN:"Để súp sôi liu riu hai mươi phút.",phrases:[
+  {p:"let it simmer",ipaP:"/ˈlet ɪt ˈsɪmər/",vn:"để nó sôi liu riu",ex:"Cover the pot and **let it simmer**.",exVN:"Đậy nắp nồi và để nó sôi liu riu."},
+  {p:"simmer over low heat",ipaP:"/ˈsɪmər ˈoʊvər ˈloʊ ˈhiːt/",vn:"ninh trên lửa nhỏ",ex:"**Simmer over low heat** until the sauce thickens.",exVN:"Ninh trên lửa nhỏ đến khi nước sốt sệt lại."}]},
+{w:"steam",x:1,pos:"v, n",ipaUK:"/stiːm/",t:"food",vn:"hấp; hơi nước",note:"Hấp bằng hơi nước, không ngâm nước như boil. Cũng là danh từ: hơi nước. ✏️ bổ sung thêm 2027-01-01 (nhóm nấu ăn / món ăn, học viên yêu cầu); IPA, nghĩa, ví dụ chưa đối chiếu Cambridge.",ex:"Steam the fish for ten minutes.",exVN:"Hấp cá mười phút.",phrases:[
+  {p:"steam the vegetables",ipaP:"/ˈstiːm ðə ˈvedʒtəbəlz/",vn:"hấp rau",ex:"You can **steam the vegetables** instead of boiling them.",exVN:"Bạn có thể hấp rau thay vì luộc."},
+  {p:"steam the buns",ipaP:"/ˈstiːm ðə ˈbʌnz/",vn:"hấp bánh bao",ex:"I **steam the buns** for fifteen minutes.",exVN:"Tôi hấp bánh bao mười lăm phút."}]},
+{w:"stir-fry",x:1,pos:"v, n",ipaUK:"/ˈstɜː fraɪ/",t:"food",vn:"xào; món xào",note:"Xào nhanh trên lửa lớn với ít dầu (khác fry = rán / chiên). Danh từ: món xào. ✏️ bổ sung thêm 2027-01-01 (nhóm nấu ăn / món ăn, học viên yêu cầu); IPA, nghĩa, ví dụ chưa đối chiếu Cambridge.",ex:"I usually stir-fry vegetables with garlic.",exVN:"Tôi thường xào rau với tỏi.",phrases:[
+  {p:"stir-fry with garlic",ipaP:"/ˈstɜːr ˈfraɪ wɪð ˈɡɑːrlɪk/",vn:"xào với tỏi",ex:"You can **stir-fry with garlic** and chilli.",exVN:"Bạn có thể xào với tỏi và ớt."},
+  {p:"a vegetable stir-fry",ipaP:"/ə ˈvedʒtəbəl ˈstɜːr ˈfraɪ/",vn:"một món rau xào",ex:"Tonight I'm making **a vegetable stir-fry**.",exVN:"Tối nay tôi làm món rau xào."}]},
+{w:"deep-fry",x:1,pos:"v",ipaUK:"/ˌdiːp ˈfraɪ/",t:"food",vn:"chiên ngập dầu",note:"Chiên ngập trong dầu (khác stir-fry, ít dầu). Tính từ: deep-fried. ✏️ bổ sung thêm 2027-01-01 (nhóm nấu ăn / món ăn, học viên yêu cầu); IPA, nghĩa, ví dụ chưa đối chiếu Cambridge.",ex:"Deep-fry the spring rolls until they are golden.",exVN:"Chiên ngập dầu chả giò đến khi vàng.",phrases:[
+  {p:"deep-fry until golden",ipaP:"/ˈdiːp ˈfraɪ ənˈtɪl ˈɡoʊldən/",vn:"chiên ngập dầu đến khi vàng",ex:"**Deep-fry until golden** brown, then drain on paper.",exVN:"Chiên ngập dầu đến khi vàng nâu, rồi để ráo dầu trên giấy."},
+  {p:"deep-fried tofu",ipaP:"/ˈdiːp ˈfraɪd ˈtoʊfuː/",vn:"đậu phụ chiên giòn",ex:"I love **deep-fried tofu** with sweet chilli sauce.",exVN:"Tôi thích đậu phụ chiên giòn với tương ớt ngọt."}]},
+{w:"marinate",x:1,pos:"v",ipaUK:"/ˈmærɪneɪt/",t:"food",vn:"ướp (thịt, cá) với gia vị",note:"Danh từ: marinade = nước ướp. ✏️ bổ sung thêm 2027-01-01 (nhóm nấu ăn / món ăn, học viên yêu cầu); IPA, nghĩa, ví dụ chưa đối chiếu Cambridge.",ex:"Marinate the chicken for an hour before grilling.",exVN:"Ướp gà một tiếng trước khi nướng.",phrases:[
+  {p:"marinate the meat",ipaP:"/ˈmærɪneɪt ðə ˈmiːt/",vn:"ướp thịt",ex:"Please **marinate the meat** with soy sauce and garlic.",exVN:"Hãy ướp thịt với xì dầu và tỏi."},
+  {p:"marinate overnight",ipaP:"/ˈmærɪneɪt ˈoʊvərˈnaɪt/",vn:"ướp qua đêm",ex:"For the best flavour, **marinate overnight**.",exVN:"Muốn vị ngon nhất, hãy ướp qua đêm."}]},
+{w:"season",x:1,pos:"v, n",ipaUK:"/ˈsiːzn/",t:"food",vn:"nêm gia vị (động từ); mùa (danh từ)",note:"Động từ: nêm muối, tiêu, gia vị. Lưu ý: season còn là danh từ «mùa» (Spring is my favourite season). ✏️ bổ sung thêm 2027-01-01 (nhóm nấu ăn / món ăn, học viên yêu cầu); IPA, nghĩa, ví dụ chưa đối chiếu Cambridge.",ex:"Season the soup with salt and pepper.",exVN:"Nêm súp với muối và tiêu.",phrases:[
+  {p:"season to taste",ipaP:"/ˈsiːzn tə ˈteɪst/",vn:"nêm theo khẩu vị",ex:"Add salt and **season to taste**.",exVN:"Thêm muối và nêm theo khẩu vị."},
+  {p:"season with salt and pepper",ipaP:"/ˈsiːzn wɪð ˈsɔːlt ən ˈpepər/",vn:"nêm muối và tiêu",ex:"**Season with salt and pepper** before serving.",exVN:"Nêm muối và tiêu trước khi dọn món."}]},
+{w:"mix",x:1,pos:"v, n",ipaUK:"/mɪks/",t:"food",vn:"trộn",note:"Trộn nhiều thứ cho lẫn vào nhau; stir = khuấy bằng thìa. ✏️ bổ sung thêm 2027-01-01 (nhóm nấu ăn / món ăn, học viên yêu cầu); IPA, nghĩa, ví dụ chưa đối chiếu Cambridge.",ex:"Mix the eggs and sugar together.",exVN:"Trộn trứng và đường với nhau.",phrases:[
+  {p:"mix well",ipaP:"/ˈmɪks ˈwel/",vn:"trộn đều",ex:"**Mix well** until there are no lumps.",exVN:"Trộn đều đến khi không còn vón cục."},
+  {p:"mix together",ipaP:"/ˈmɪks təˈɡeðər/",vn:"trộn lẫn",ex:"**Mix together** the flour and the butter.",exVN:"Trộn bột với bơ."}]},
+{w:"whisk",x:1,pos:"v, n",ipaUK:"/wɪsk/",t:"food",vn:"đánh (trứng, kem); cái phới đánh trứng",note:"Động từ: đánh cho nổi bọt bằng phới. Danh từ: dụng cụ đánh trứng. ✏️ bổ sung thêm 2027-01-01 (nhóm nấu ăn / món ăn, học viên yêu cầu); IPA, nghĩa, ví dụ chưa đối chiếu Cambridge.",ex:"Whisk the eggs until they are light and fluffy.",exVN:"Đánh trứng đến khi nhẹ và xốp.",phrases:[
+  {p:"whisk the eggs",ipaP:"/ˈwɪsk ði ˈeɡz/",vn:"đánh trứng",ex:"**Whisk the eggs** in a large bowl.",exVN:"Đánh trứng trong một cái tô lớn."},
+  {p:"whisk until smooth",ipaP:"/ˈwɪsk ənˈtɪl ˈsmuːð/",vn:"đánh đến khi mịn",ex:"**Whisk until smooth** and pour into the pan.",exVN:"Đánh đến khi mịn rồi đổ vào chảo."}]},
+{w:"knead",x:1,pos:"v",ipaUK:"/niːd/",t:"food",vn:"nhào (bột)",note:"Chữ k câm: đọc như need. ✏️ bổ sung thêm 2027-01-01 (nhóm nấu ăn / món ăn, học viên yêu cầu); IPA, nghĩa, ví dụ chưa đối chiếu Cambridge.",ex:"Knead the dough for ten minutes.",exVN:"Nhào bột mười phút.",phrases:[
+  {p:"knead the dough",ipaP:"/ˈniːd ðə ˈdoʊ/",vn:"nhào bột",ex:"You need to **knead the dough** until it is smooth.",exVN:"Bạn cần nhào bột cho đến khi mịn."},
+  {p:"knead by hand",ipaP:"/ˈniːd baɪ ˈhænd/",vn:"nhào bằng tay",ex:"I prefer to **knead by hand**.",exVN:"Tôi thích nhào bằng tay hơn."}]},
+{w:"grate",x:1,pos:"v",ipaUK:"/ɡreɪt/",t:"food",vn:"bào, nạo (phô mai, cà rốt…)",note:"Dụng cụ: grater (cái bào). ✏️ bổ sung thêm 2027-01-01 (nhóm nấu ăn / món ăn, học viên yêu cầu); IPA, nghĩa, ví dụ chưa đối chiếu Cambridge.",ex:"Grate some cheese over the pasta.",exVN:"Bào ít phô mai lên mì Ý.",phrases:[
+  {p:"grate the carrot",ipaP:"/ˈɡreɪt ðə ˈkærət/",vn:"bào cà rốt",ex:"First, **grate the carrot** and the cucumber.",exVN:"Đầu tiên, bào cà rốt và dưa leo."},
+  {p:"grated cheese",ipaP:"/ˈɡreɪtɪd ˈtʃiːz/",vn:"phô mai bào",ex:"Sprinkle a little **grated cheese** on top.",exVN:"Rắc ít phô mai bào lên trên."}]},
+{w:"mince",x:1,pos:"v, n",ipaUK:"/mɪns/",t:"food",vn:"băm, xay (thịt); thịt băm",note:"Danh từ mince là thịt băm (Anh–Anh; Anh–Mỹ hay nói ground beef). ✏️ bổ sung thêm 2027-01-01 (nhóm nấu ăn / món ăn, học viên yêu cầu); IPA, nghĩa, ví dụ chưa đối chiếu Cambridge.",ex:"Mince the garlic finely.",exVN:"Băm nhỏ tỏi.",phrases:[
+  {p:"minced meat",ipaP:"/ˈmɪnst ˈmiːt/",vn:"thịt băm",ex:"I bought some **minced meat** for the sauce.",exVN:"Tôi mua ít thịt băm để làm nước sốt."},
+  {p:"mince the garlic",ipaP:"/ˈmɪns ðə ˈɡɑːrlɪk/",vn:"băm tỏi",ex:"Please **mince the garlic** and the ginger.",exVN:"Làm ơn băm tỏi và gừng."}]},
+{w:"dice",x:1,pos:"v",ipaUK:"/daɪs/",t:"food",vn:"cắt hạt lựu",note:"Cắt thành khối vuông nhỏ. Tính từ: diced. dice còn là danh từ: con xúc xắc. ✏️ bổ sung thêm 2027-01-01 (nhóm nấu ăn / món ăn, học viên yêu cầu); IPA, nghĩa, ví dụ chưa đối chiếu Cambridge.",ex:"Dice the onion into small pieces.",exVN:"Cắt hành thành hạt lựu nhỏ.",phrases:[
+  {p:"dice the onion",ipaP:"/ˈdaɪs ði ˈʌnjən/",vn:"cắt hành hạt lựu",ex:"Peel and **dice the onion**.",exVN:"Bóc vỏ và cắt hành hạt lựu."},
+  {p:"diced tomatoes",ipaP:"/ˈdaɪst təˈmeɪtoʊz/",vn:"cà chua cắt hạt lựu",ex:"Add a can of **diced tomatoes**.",exVN:"Thêm một lon cà chua cắt hạt lựu."}]},
+{w:"drain",x:1,pos:"v",ipaUK:"/dreɪn/",t:"food",vn:"để ráo, chắt nước",note:"Cũng có nghĩa «rút hết, làm cạn» (drain the battery). ✏️ bổ sung thêm 2027-01-01 (nhóm nấu ăn / món ăn, học viên yêu cầu); IPA, nghĩa, ví dụ chưa đối chiếu Cambridge.",ex:"Drain the noodles and rinse them with cold water.",exVN:"Chắt nước mì và rửa lại bằng nước lạnh.",phrases:[
+  {p:"drain the water",ipaP:"/ˈdreɪn ðə ˈwɔːtər/",vn:"chắt nước",ex:"**Drain the water** from the pasta.",exVN:"Chắt nước ra khỏi mì Ý."},
+  {p:"drain well",ipaP:"/ˈdreɪn ˈwel/",vn:"để ráo thật kỹ",ex:"**Drain well** before adding the sauce.",exVN:"Để ráo thật kỹ trước khi cho nước sốt vào."}]},
+{w:"mash",x:1,pos:"v",ipaUK:"/mæʃ/",t:"food",vn:"nghiền, dằm (khoai, chuối)",note:"Tính từ: mashed (mashed potatoes = khoai tây nghiền; Anh–Anh thường nói mashed potato, chưa đối chiếu Cambridge). ✏️ bổ sung thêm 2027-01-01 (nhóm nấu ăn / món ăn, học viên yêu cầu); IPA, nghĩa, ví dụ chưa đối chiếu Cambridge.",ex:"Mash the potatoes with butter and milk.",exVN:"Nghiền khoai tây với bơ và sữa.",phrases:[
+  {p:"mashed potatoes",ipaP:"/ˈmæʃt pəˈteɪtoʊz/",vn:"khoai tây nghiền",ex:"We had chicken and **mashed potatoes** for dinner.",exVN:"Bữa tối chúng tôi ăn gà và khoai tây nghiền."},
+  {p:"mash the bananas",ipaP:"/ˈmæʃ ðə bəˈnænəz/",vn:"nghiền chuối",ex:"**Mash the bananas** with a fork.",exVN:"Dằm chuối bằng nĩa."}]},
+{w:"melt",x:1,pos:"v",ipaUK:"/melt/",t:"food",vn:"làm tan chảy, tan chảy",note:"Dùng cho bơ, phô mai, sô-cô-la, băng. ✏️ bổ sung thêm 2027-01-01 (nhóm nấu ăn / món ăn, học viên yêu cầu); IPA, nghĩa, ví dụ chưa đối chiếu Cambridge.",ex:"Melt the butter in a small pan.",exVN:"Làm tan chảy bơ trong một cái chảo nhỏ.",phrases:[
+  {p:"melt the butter",ipaP:"/ˈmelt ðə ˈbʌtər/",vn:"làm tan chảy bơ",ex:"Gently **melt the butter** over low heat.",exVN:"Làm tan chảy bơ từ từ trên lửa nhỏ."},
+  {p:"melt in your mouth",ipaP:"/ˈmelt ɪn jɔːr ˈmaʊθ/",vn:"tan ngay trong miệng",ex:"This cake is so soft that it **melts in your mouth**.",exVN:"Chiếc bánh này mềm đến mức tan ngay trong miệng."}]},
+{w:"preheat",x:1,pos:"v",ipaUK:"/ˌpriːˈhiːt/",t:"food",vn:"làm nóng trước (lò, chảo)",note:"pre- = trước; preheat = làm nóng trước khi bỏ món vào. ✏️ bổ sung thêm 2027-01-01 (nhóm nấu ăn / món ăn, học viên yêu cầu); IPA, nghĩa, ví dụ chưa đối chiếu Cambridge.",ex:"Preheat the grill before you cook the fish.",exVN:"Làm nóng vỉ nướng trước khi nướng cá.",phrases:[
+  {p:"preheat the oven",vn:"làm nóng lò trước",ex:"Always **preheat the oven** before baking.",exVN:"Luôn làm nóng lò trước khi nướng bánh."},
+  {p:"preheat to 200 degrees",vn:"làm nóng trước đến 200 độ",ex:"**Preheat to 200 degrees** and grease the tray.",exVN:"Làm nóng trước đến 200 độ và quét dầu khay."}]},
+{w:"blend",x:1,pos:"v, n",ipaUK:"/blend/",t:"food",vn:"xay (sinh tố, súp); trộn đều",note:"Xay bằng máy xay (blender). ✏️ bổ sung thêm 2027-01-01 (nhóm nấu ăn / món ăn, học viên yêu cầu); IPA, nghĩa, ví dụ chưa đối chiếu Cambridge.",ex:"Blend the mango with some ice.",exVN:"Xay xoài với ít đá.",phrases:[
+  {p:"blend until smooth",ipaP:"/ˈblend ənˈtɪl ˈsmuːð/",vn:"xay đến khi mịn",ex:"**Blend until smooth** and serve cold.",exVN:"Xay đến khi mịn và dùng lạnh."},
+  {p:"blend the fruit",ipaP:"/ˈblend ðə ˈfruːt/",vn:"xay trái cây",ex:"**Blend the fruit** with a little milk.",exVN:"Xay trái cây với một ít sữa."}]},
+{w:"sprinkle",x:1,pos:"v",ipaUK:"/ˈsprɪŋkl/",t:"food",vn:"rắc",note:"Rắc nhẹ thứ nhỏ lên bề mặt (đường, muối, rau thơm). ✏️ bổ sung thêm 2027-01-01 (nhóm nấu ăn / món ăn, học viên yêu cầu); IPA, nghĩa, ví dụ chưa đối chiếu Cambridge.",ex:"Sprinkle some sugar on top.",exVN:"Rắc chút đường lên trên.",phrases:[
+  {p:"sprinkle with sugar",ipaP:"/ˈsprɪŋkl wɪð ˈʃʊɡər/",vn:"rắc đường",ex:"**Sprinkle with sugar** while the cake is still warm.",exVN:"Rắc đường khi bánh còn ấm."},
+  {p:"sprinkle the herbs",ipaP:"/ˈsprɪŋkl ði ˈɜːrbz/",vn:"rắc rau thơm",ex:"**Sprinkle the herbs** over the soup.",exVN:"Rắc rau thơm lên bát súp."}]},
+{w:"spread",x:1,pos:"v, n",ipaUK:"/spred/",t:"food",vn:"phết, trải",note:"spread – spread – spread (bất quy tắc, không đổi). Cũng là «lan ra» (tin đồn lan nhanh). ✏️ bổ sung thêm 2027-01-01 (nhóm nấu ăn / món ăn, học viên yêu cầu); IPA, nghĩa, ví dụ chưa đối chiếu Cambridge.",ex:"Spread butter on the bread.",exVN:"Phết bơ lên bánh mì.",phrases:[
+  {p:"spread evenly",ipaP:"/ˈspred ˈiːvənli/",vn:"trải đều",ex:"**Spread evenly** over the base.",exVN:"Trải đều lên đế bánh."},
+  {p:"spread jam on toast",ipaP:"/ˈspred ˈdʒæm ɑːn ˈtoʊst/",vn:"phết mứt lên bánh mì nướng",ex:"I like to **spread jam on toast**.",exVN:"Tôi thích phết mứt lên bánh mì nướng."}]},
+{w:"crack",x:1,pos:"v",ipaUK:"/kræk/",t:"food",vn:"đập (trứng); nứt, vỡ",note:"Đập vỏ trứng; cũng là «nứt» (cracked screen). ✏️ bổ sung thêm 2027-01-01 (nhóm nấu ăn / món ăn, học viên yêu cầu); IPA, nghĩa, ví dụ chưa đối chiếu Cambridge.",ex:"Crack two eggs into the bowl.",exVN:"Đập hai quả trứng vào tô.",phrases:[
+  {p:"crack an egg",ipaP:"/ˈkræk ən ˈeɡ/",vn:"đập một quả trứng",ex:"Can you **crack an egg** without breaking the yolk?",exVN:"Bạn có đập được trứng mà không làm vỡ lòng đỏ không?"},
+  {p:"crack the eggs into a bowl",ipaP:"/ˈkræk ði ˈeɡz ɪntuː ə ˈboʊl/",vn:"đập trứng vào tô",ex:"**Crack the eggs into a bowl** and beat them.",exVN:"Đập trứng vào tô rồi đánh tan."}]},
+{w:"serve",x:1,pos:"v",ipaUK:"/sɜːv/",t:"food",vn:"dọn (món ăn); phục vụ",note:"Trong công thức: serves four = đủ cho bốn người ăn. ✏️ bổ sung thêm 2027-01-01 (nhóm nấu ăn / món ăn, học viên yêu cầu); IPA, nghĩa, ví dụ chưa đối chiếu Cambridge.",ex:"Serve the soup hot with fresh herbs.",exVN:"Dọn súp nóng với rau thơm tươi.",phrases:[
+  {p:"serve hot",ipaP:"/ˈsɜːv ˈhɑːt/",vn:"dùng nóng",ex:"**Serve hot** with rice or bread.",exVN:"Dùng nóng với cơm hoặc bánh mì."},
+  {p:"serves four",ipaP:"/ˈsɜːrvz ˈfɔːr/",vn:"đủ cho bốn người ăn",ex:"This recipe **serves four**.",exVN:"Công thức này đủ cho bốn người ăn."}]},
+{w:"knife",x:1,pos:"n",ipaUK:"/naɪf/",t:"things",vn:"con dao",note:"Chữ k câm: đọc /naɪf/. Số nhiều: knives /naɪvz/. ✏️ bổ sung thêm 2027-01-01 (nhóm nấu ăn / món ăn, học viên yêu cầu); IPA, nghĩa, ví dụ chưa đối chiếu Cambridge.",ex:"Be careful with that sharp knife.",exVN:"Cẩn thận với con dao sắc đó.",phrases:[
+  {p:"a sharp knife",ipaP:"/ə ˈʃɑːrp ˈnaɪf/",vn:"một con dao sắc",ex:"You need **a sharp knife** to cut the meat.",exVN:"Bạn cần một con dao sắc để cắt thịt."},
+  {p:"knife and fork",ipaP:"/ˈnaɪf ən ˈfɔːrk/",vn:"dao và nĩa",ex:"She ate the cake with **a knife and fork**.",exVN:"Cô ấy ăn bánh bằng dao và nĩa."}]},
+{w:"chopping board",x:1,pos:"n",ipaUK:"/ˈtʃɒpɪŋ bɔːd/",t:"things",vn:"cái thớt",note:"Anh–Anh: chopping board; Anh–Mỹ thường nói cutting board. ✏️ bổ sung thêm 2027-01-01 (nhóm nấu ăn / món ăn, học viên yêu cầu); IPA, nghĩa, ví dụ chưa đối chiếu Cambridge.",ex:"Put the onions on the chopping board.",exVN:"Để hành lên thớt.",phrases:[
+  {p:"cutting board",ipaP:"/ˈkʌtɪŋ ˈbɔːrd/",vn:"cái thớt (Anh–Mỹ)",ex:"Wash the **cutting board** after cutting raw meat.",exVN:"Rửa thớt sau khi cắt thịt sống."},
+  {p:"a wooden chopping board",ipaP:"/ə ˈwʊdən ˈtʃɑːpɪŋ ˈbɔːrd/",vn:"một cái thớt gỗ",ex:"We bought **a wooden chopping board**.",exVN:"Chúng tôi mua một cái thớt gỗ."}]},
+{w:"saucepan",x:1,pos:"n",ipaUK:"/ˈsɔːspən/",t:"things",vn:"nồi nhỏ có cán",note:"Nồi nhỏ, có cán dài, dùng nấu nước sốt, luộc, nấu súp ít. ✏️ bổ sung thêm 2027-01-01 (nhóm nấu ăn / món ăn, học viên yêu cầu); IPA, nghĩa, ví dụ chưa đối chiếu Cambridge.",ex:"Heat the milk in a saucepan.",exVN:"Hâm nóng sữa trong một cái nồi nhỏ.",phrases:[
+  {p:"in a saucepan",ipaP:"/ɪn ə ˈsɔːspən/",vn:"trong nồi nhỏ",ex:"Melt the butter **in a saucepan**.",exVN:"Làm tan chảy bơ trong nồi nhỏ."},
+  {p:"a saucepan of water",ipaP:"/ə ˈsɔːspən əv ˈwɔːtər/",vn:"một nồi nước",ex:"Bring **a saucepan of water** to the boil.",exVN:"Đun sôi một nồi nước."}]},
+{w:"frying pan",x:1,pos:"n",ipaUK:"/ˈfraɪɪŋ pæn/",t:"things",vn:"chảo rán",note:"Anh–Mỹ cũng nói skillet. ✏️ bổ sung thêm 2027-01-01 (nhóm nấu ăn / món ăn, học viên yêu cầu); IPA, nghĩa, ví dụ chưa đối chiếu Cambridge.",ex:"Heat a little oil in the frying pan.",exVN:"Làm nóng ít dầu trong chảo.",phrases:[
+  {p:"a non-stick frying pan",ipaP:"/ə ˈnɑːn ˈstɪk ˈfraɪɪŋ ˈpæn/",vn:"chảo chống dính",ex:"I fried the eggs in **a non-stick frying pan**.",exVN:"Tôi rán trứng trong chảo chống dính."},
+  {p:"heat the frying pan",ipaP:"/ˈhiːt ðə ˈfraɪɪŋ ˈpæn/",vn:"làm nóng chảo",ex:"**Heat the frying pan** before adding the oil.",exVN:"Làm nóng chảo trước khi cho dầu vào."}]},
+{w:"wok",x:1,pos:"n",ipaUK:"/wɒk/",t:"things",vn:"chảo xào kiểu châu Á (đáy tròn)",note:"Dùng để stir-fry trên lửa lớn. ✏️ bổ sung thêm 2027-01-01 (nhóm nấu ăn / món ăn, học viên yêu cầu); IPA, nghĩa, ví dụ chưa đối chiếu Cambridge.",ex:"You can cook the whole meal in one wok.",exVN:"Bạn có thể nấu cả bữa chỉ trong một cái chảo xào.",phrases:[
+  {p:"stir-fry in a wok",ipaP:"/ˈstɜːr ˈfraɪ ɪn ə ˈwɑːk/",vn:"xào trong chảo wok",ex:"**Stir-fry in a wok** over high heat.",exVN:"Xào trong chảo wok trên lửa lớn."},
+  {p:"a hot wok",ipaP:"/ə ˈhɑːt ˈwɑːk/",vn:"một cái chảo wok nóng",ex:"Add the noodles to **a hot wok**.",exVN:"Cho mì vào chảo wok đang nóng."}]},
+{w:"spatula",x:1,pos:"n",ipaUK:"/ˈspætʃələ/",t:"things",vn:"cái xẻng lật, thìa dẹt",note:"Dùng lật trứng, bánh; thìa silicon để trộn cũng gọi spatula. ✏️ bổ sung thêm 2027-01-01 (nhóm nấu ăn / món ăn, học viên yêu cầu); IPA, nghĩa, ví dụ chưa đối chiếu Cambridge.",ex:"Use a spatula to turn the pancakes over.",exVN:"Dùng xẻng lật để lật bánh kếp.",phrases:[
+  {p:"flip with a spatula",ipaP:"/ˈflɪp wɪð ə ˈspætʃələ/",vn:"lật bằng xẻng lật",ex:"**Flip with a spatula** when the edges turn brown.",exVN:"Lật bằng xẻng lật khi mép bánh chuyển nâu."},
+  {p:"a wooden spatula",ipaP:"/ə ˈwʊdən ˈspætʃələ/",vn:"xẻng lật bằng gỗ",ex:"Don't scratch the pan; use **a wooden spatula**.",exVN:"Đừng làm xước chảo; hãy dùng xẻng lật bằng gỗ."}]},
+{w:"ladle",x:1,pos:"n, v",ipaUK:"/ˈleɪdl/",t:"things",vn:"cái muôi, vá múc canh; múc",note:"Danh từ: dụng cụ múc canh. Động từ: múc bằng muôi. ✏️ bổ sung thêm 2027-01-01 (nhóm nấu ăn / món ăn, học viên yêu cầu); IPA, nghĩa, ví dụ chưa đối chiếu Cambridge.",ex:"Use a ladle to serve the soup.",exVN:"Dùng muôi để múc súp.",phrases:[
+  {p:"a ladle of soup",ipaP:"/ə ˈleɪdl əv ˈsuːp/",vn:"một muôi súp",ex:"Add **a ladle of soup** to each bowl.",exVN:"Thêm một muôi súp vào mỗi tô."},
+  {p:"ladle the soup into bowls",ipaP:"/ˈleɪdl ðə ˈsuːp ɪntuː ˈboʊlz/",vn:"múc súp vào tô",ex:"**Ladle the soup into bowls** and serve.",exVN:"Múc súp vào tô rồi dọn ra."}]},
+{w:"colander",x:1,pos:"n",ipaUK:"/ˈkʌləndə(r)/",t:"things",vn:"cái rổ, chậu thủng để ráo nước",note:"Dùng để chắt nước mì, rửa rau. ✏️ bổ sung thêm 2027-01-01 (nhóm nấu ăn / món ăn, học viên yêu cầu); IPA, nghĩa, ví dụ chưa đối chiếu Cambridge.",ex:"Put the pasta in a colander.",exVN:"Đổ mì Ý vào rổ.",phrases:[
+  {p:"in a colander",ipaP:"/ɪn ə ˈkʌləndər/",vn:"trong cái rổ",ex:"Rinse the vegetables **in a colander**.",exVN:"Rửa rau trong cái rổ."},
+  {p:"pour into a colander",ipaP:"/ˈpɔːr ɪntuː ə ˈkʌləndər/",vn:"đổ vào rổ",ex:"Carefully **pour into a colander** and let it drain.",exVN:"Cẩn thận đổ vào rổ và để ráo nước."}]},
+{w:"rolling pin",x:1,pos:"n",ipaUK:"/ˈrəʊlɪŋ pɪn/",t:"things",vn:"cây cán bột",note:"Dùng cán bột, cán vỏ bánh. ✏️ bổ sung thêm 2027-01-01 (nhóm nấu ăn / món ăn, học viên yêu cầu); IPA, nghĩa, ví dụ chưa đối chiếu Cambridge.",ex:"I need a rolling pin to roll out the dough.",exVN:"Tôi cần cây cán bột để cán bột.",phrases:[
+  {p:"use a rolling pin",ipaP:"/ˈjuːz ə ˈroʊlɪŋ ˈpɪn/",vn:"dùng cây cán bột",ex:"You can **use a rolling pin** or a bottle.",exVN:"Bạn có thể dùng cây cán bột hoặc một cái chai."},
+  {p:"roll out with a rolling pin",ipaP:"/ˈroʊl ˈaʊt wɪð ə ˈroʊlɪŋ ˈpɪn/",vn:"cán mỏng bằng cây cán bột",ex:"**Roll out with a rolling pin** until thin.",exVN:"Cán mỏng bằng cây cán bột."}]},
+{w:"pot",x:1,pos:"n",ipaUK:"/pɒt/",t:"things",vn:"cái nồi (lớn)",note:"Nồi lớn nấu súp, lẩu; cũng là chậu (flower pot). pan = chảo hoặc nồi nông; saucepan = nồi nhỏ có cán. ✏️ bổ sung thêm 2027-01-01 (nhóm nấu ăn / món ăn, học viên yêu cầu); IPA, nghĩa, ví dụ chưa đối chiếu Cambridge.",ex:"Put the lid on the pot.",exVN:"Đậy nắp lên nồi.",phrases:[
+  {p:"a pot of soup",ipaP:"/ə ˈpɑːt əv ˈsuːp/",vn:"một nồi súp",ex:"Mum made **a pot of soup** for the whole family.",exVN:"Mẹ nấu một nồi súp cho cả nhà."},
+  {p:"pots and pans",ipaP:"/ˈpɑːts ən ˈpænz/",vn:"nồi niêu xoong chảo",ex:"We need new **pots and pans** for the kitchen.",exVN:"Chúng ta cần nồi niêu xoong chảo mới cho nhà bếp."}]},
+{w:"lid",x:1,pos:"n",ipaUK:"/lɪd/",t:"things",vn:"nắp (nồi, hộp)",note:"Đậy: put the lid on; mở: take the lid off. ✏️ bổ sung thêm 2027-01-01 (nhóm nấu ăn / món ăn, học viên yêu cầu); IPA, nghĩa, ví dụ chưa đối chiếu Cambridge.",ex:"Don't forget the lid when you boil water.",exVN:"Đừng quên nắp khi đun nước.",phrases:[
+  {p:"put the lid on",ipaP:"/ˈpʊt ðə ˈlɪd ˈɑːn/",vn:"đậy nắp",ex:"**Put the lid on** and cook for ten minutes.",exVN:"Đậy nắp và nấu mười phút."},
+  {p:"take the lid off",ipaP:"/ˈteɪk ðə ˈlɪd ˈɔːf/",vn:"mở nắp",ex:"**Take the lid off** and stir the rice.",exVN:"Mở nắp và đảo cơm."}]},
+{w:"blender",x:1,pos:"n",ipaUK:"/ˈblendə(r)/",t:"things",vn:"máy xay sinh tố",note:"Động từ tương ứng: blend. Máy xay cầm tay: hand blender (Anh–Anh) / immersion blender (Anh–Mỹ), chưa đối chiếu Cambridge. ✏️ bổ sung thêm 2027-01-01 (nhóm nấu ăn / món ăn, học viên yêu cầu); IPA, nghĩa, ví dụ chưa đối chiếu Cambridge.",ex:"I make smoothies in my blender every morning.",exVN:"Sáng nào tôi cũng làm sinh tố bằng máy xay.",phrases:[
+  {p:"in a blender",ipaP:"/ɪn ə ˈblendər/",vn:"trong máy xay",ex:"Blend everything **in a blender**.",exVN:"Xay mọi thứ trong máy xay."},
+  {p:"use a blender",ipaP:"/ˈjuːz ə ˈblendər/",vn:"dùng máy xay",ex:"You can **use a blender** to make the soup smooth.",exVN:"Bạn có thể dùng máy xay để làm súp mịn."}]},
+{w:"tablespoon",x:1,pos:"n",ipaUK:"/ˈteɪblspuːn/",t:"food",vn:"muỗng canh (tbsp)",note:"Viết tắt tbsp. Khoảng 15 ml (Anh, Mỹ); Úc khoảng 20 ml. ✏️ bổ sung thêm 2027-01-01 (nhóm nấu ăn / món ăn, học viên yêu cầu); IPA, nghĩa, ví dụ chưa đối chiếu Cambridge.",ex:"Add one tablespoon of olive oil.",exVN:"Thêm một muỗng canh dầu ô liu.",phrases:[
+  {p:"a tablespoon of oil",ipaP:"/ə ˈteɪblspuːn əv ˈɔɪl/",vn:"một muỗng canh dầu",ex:"Heat **a tablespoon of oil** in the pan.",exVN:"Làm nóng một muỗng canh dầu trong chảo."},
+  {p:"two tablespoons of sugar",ipaP:"/ˈtuː ˈteɪbəlˌspuːnz əv ˈʃʊɡər/",vn:"hai muỗng canh đường",ex:"Add **two tablespoons of sugar**.",exVN:"Thêm hai muỗng canh đường."}]},
+{w:"teaspoon",x:1,pos:"n",ipaUK:"/ˈtiːspuːn/",t:"food",vn:"muỗng cà phê (tsp)",note:"Viết tắt tsp. Khoảng 5 ml. ✏️ bổ sung thêm 2027-01-01 (nhóm nấu ăn / món ăn, học viên yêu cầu); IPA, nghĩa, ví dụ chưa đối chiếu Cambridge.",ex:"You only need a teaspoon of salt.",exVN:"Bạn chỉ cần một muỗng cà phê muối.",phrases:[
+  {p:"a teaspoon of salt",ipaP:"/ə ˈtiːspuːn əv ˈsɔːlt/",vn:"một muỗng cà phê muối",ex:"Add **a teaspoon of salt** to the water.",exVN:"Thêm một muỗng cà phê muối vào nước."},
+  {p:"half a teaspoon",ipaP:"/ˈhæf ə ˈtiːspuːn/",vn:"nửa muỗng cà phê",ex:"Use just **half a teaspoon** of chilli powder.",exVN:"Chỉ dùng nửa muỗng cà phê bột ớt."}]},
+{w:"pinch",x:1,pos:"n, v",ipaUK:"/pɪntʃ/",t:"food",vn:"một nhúm, một chút (muối, đường…); véo",note:"a pinch of + N không đếm được: lượng nhỏ nắm bằng hai ngón tay. ✏️ bổ sung thêm 2027-01-01 (nhóm nấu ăn / món ăn, học viên yêu cầu); IPA, nghĩa, ví dụ chưa đối chiếu Cambridge.",ex:"Add a pinch of salt.",exVN:"Thêm một nhúm muối.",phrases:[
+  {p:"a pinch of salt",ipaP:"/ə ˈpɪntʃ əv ˈsɔːlt/",vn:"một nhúm muối",ex:"Just **a pinch of salt** is enough for this dish.",exVN:"Chỉ cần một nhúm muối là đủ cho món này."},
+  {p:"add a pinch of sugar",ipaP:"/ˈæd ə ˈpɪntʃ əv ˈʃʊɡər/",vn:"thêm một nhúm đường",ex:"**Add a pinch of sugar** to balance the flavour.",exVN:"Thêm một nhúm đường để cân bằng vị."}]},
+{w:"serving",x:1,pos:"n",ipaUK:"/ˈsɜːvɪŋ/",t:"food",vn:"khẩu phần, suất (một người ăn)",note:"Gần nghĩa portion; trên công thức: makes four servings = đủ bốn suất. ✏️ bổ sung thêm 2027-01-01 (nhóm nấu ăn / món ăn, học viên yêu cầu); IPA, nghĩa, ví dụ chưa đối chiếu Cambridge.",ex:"This recipe makes four servings.",exVN:"Công thức này làm được bốn suất.",phrases:[
+  {p:"four servings",ipaP:"/ˈfɔːr ˈsɜːrvɪŋz/",vn:"bốn suất ăn",ex:"This soup makes **four servings**.",exVN:"Món súp này làm được bốn suất ăn."},
+  {p:"a generous serving",ipaP:"/ə ˈdʒenərəs ˈsɜːvɪŋ/",vn:"một suất ăn đầy đặn",ex:"The restaurant gives you **a generous serving** of rice.",exVN:"Nhà hàng cho bạn một suất cơm đầy đặn."}]},
+{w:"cooking time",x:1,pos:"n",ipaUK:"/ˈkʊkɪŋ taɪm/",t:"food",vn:"thời gian nấu",note:"Trên công thức: prep time = thời gian chuẩn bị, cooking time = thời gian nấu. ✏️ bổ sung thêm 2027-01-01 (nhóm nấu ăn / món ăn, học viên yêu cầu); IPA, nghĩa, ví dụ chưa đối chiếu Cambridge.",ex:"The cooking time is about thirty minutes.",exVN:"Thời gian nấu khoảng ba mươi phút.",phrases:[
+  {p:"prep time",ipaP:"/ˈprep ˈtaɪm/",vn:"thời gian chuẩn bị",ex:"**Prep time** is only ten minutes.",exVN:"Thời gian chuẩn bị chỉ mười phút."},
+  {p:"reduce the cooking time",ipaP:"/rəˈduːs ðə ˈkʊkɪŋ ˈtaɪm/",vn:"giảm thời gian nấu",ex:"A pressure cooker can **reduce the cooking time**.",exVN:"Nồi áp suất có thể giảm thời gian nấu."}]},
+{w:"fried rice",x:1,pos:"n",ipaUK:"/ˌfraɪd ˈraɪs/",t:"food",vn:"cơm chiên",note:"Egg fried rice = cơm chiên trứng. ✏️ bổ sung thêm 2027-01-01 (nhóm nấu ăn / món ăn, học viên yêu cầu); IPA, nghĩa, ví dụ chưa đối chiếu Cambridge.",ex:"I'd like a plate of fried rice, please.",exVN:"Cho tôi một đĩa cơm chiên.",phrases:[
+  {p:"a plate of fried rice",ipaP:"/ə ˈpleɪt əv ˈfraɪd ˈraɪs/",vn:"một đĩa cơm chiên",ex:"He ordered **a plate of fried rice** and a soup.",exVN:"Anh ấy gọi một đĩa cơm chiên và một món súp."},
+  {p:"egg fried rice",ipaP:"/ˈeɡ ˈfraɪd ˈraɪs/",vn:"cơm chiên trứng",ex:"Cold rice is perfect for **egg fried rice**.",exVN:"Cơm nguội rất hợp để làm cơm chiên trứng."}]},
+{w:"spring roll",x:1,pos:"n",ipaUK:"/ˌsprɪŋ ˈrəʊl/",t:"food",vn:"chả giò (món rán); gỏi cuốn = fresh spring roll",note:"Chả giò = deep-fried spring roll; gỏi cuốn = fresh spring roll (cũng gọi summer roll). ✏️ bổ sung thêm 2027-01-01 (nhóm nấu ăn / món ăn, học viên yêu cầu); IPA, nghĩa, ví dụ chưa đối chiếu Cambridge.",ex:"We shared a plate of spring rolls.",exVN:"Chúng tôi chia nhau một đĩa chả giò.",phrases:[
+  {p:"fresh spring rolls",ipaP:"/ˈfreʃ ˈsprɪŋ ˈroʊlz/",vn:"gỏi cuốn",ex:"**Fresh spring rolls** are light and healthy.",exVN:"Gỏi cuốn nhẹ bụng và tốt cho sức khỏe."},
+  {p:"deep-fried spring rolls",ipaP:"/ˈdiːp ˈfraɪd ˈsprɪŋ ˈroʊlz/",vn:"chả giò chiên",ex:"**Deep-fried spring rolls** are my favourite starter.",exVN:"Chả giò chiên là món khai vị tôi thích nhất."}]},
+{w:"noodle soup",x:1,pos:"n",ipaUK:"/ˌnuːdl ˈsuːp/",t:"food",vn:"món mì nước (phở, bún, mì…)",note:"Dùng chung cho các món nước có sợi: phở, bún, hủ tiếu, mì. ✏️ bổ sung thêm 2027-01-01 (nhóm nấu ăn / món ăn, học viên yêu cầu); IPA, nghĩa, ví dụ chưa đối chiếu Cambridge.",ex:"I had a bowl of noodle soup for breakfast.",exVN:"Tôi ăn một tô mì nước cho bữa sáng.",phrases:[
+  {p:"a bowl of noodle soup",ipaP:"/ə ˈboʊl əv ˈnuːdəl ˈsuːp/",vn:"một tô mì nước",ex:"There's nothing like **a bowl of noodle soup** on a cold day.",exVN:"Chẳng gì bằng một tô mì nước vào ngày lạnh."},
+  {p:"chicken noodle soup",ipaP:"/ˈtʃɪkɪn ˈnuːdəl ˈsuːp/",vn:"súp mì gà",ex:"She made **chicken noodle soup** when I was ill.",exVN:"Cô ấy nấu súp mì gà khi tôi bị ốm."}]},
+{w:"hot pot",x:1,pos:"n",ipaUK:"/ˈhɒt ˈpɒt/",t:"food",vn:"lẩu",note:"Lẩu = hot pot (cũng: steamboat ở một số nước). Lưu ý Anh–Anh: hotpot còn là món hầm thịt kiểu Lancashire (chưa đối chiếu Cambridge). ✏️ bổ sung thêm 2027-01-01 (nhóm nấu ăn / món ăn, học viên yêu cầu); IPA, nghĩa, ví dụ chưa đối chiếu Cambridge.",ex:"Let's have hot pot tonight.",exVN:"Tối nay mình ăn lẩu nhé.",phrases:[
+  {p:"a hot pot restaurant",ipaP:"/ə ˈhɑːt ˈpɑːt ˈrestərɑːnt/",vn:"một nhà hàng lẩu",ex:"We booked a table at **a hot pot restaurant**.",exVN:"Chúng tôi đặt bàn ở một nhà hàng lẩu."},
+  {p:"share a hot pot",ipaP:"/ˈʃer ə ˈhɑːt ˈpɑːt/",vn:"ăn chung một nồi lẩu",ex:"We **share a hot pot** with our friends every winter.",exVN:"Mùa đông nào chúng tôi cũng ăn chung một nồi lẩu với bạn bè."}]},
+{w:"porridge",x:1,pos:"n",ipaUK:"/ˈpɒrɪdʒ/",t:"food",vn:"cháo yến mạch (cháo gạo kiểu Việt thường nói rice porridge)",note:"Anh–Anh: porridge thường là cháo yến mạch (Anh–Mỹ hay nói oatmeal); cháo gạo kiểu Việt hay gọi rice porridge, cách gọi chưa đối chiếu Cambridge. ✏️ bổ sung thêm 2027-01-01 (nhóm nấu ăn / món ăn, học viên yêu cầu); IPA, nghĩa, ví dụ chưa đối chiếu Cambridge.",ex:"I have porridge for breakfast every morning.",exVN:"Sáng nào tôi cũng ăn cháo yến mạch.",phrases:[
+  {p:"a bowl of porridge",ipaP:"/ə ˈboʊl əv ˈpɔːrədʒ/",vn:"một tô cháo",ex:"She eats **a bowl of porridge** with fruit.",exVN:"Cô ấy ăn một tô cháo với trái cây."},
+  {p:"rice porridge",ipaP:"/ˈraɪs ˈpɔːrədʒ/",vn:"cháo gạo",ex:"My grandmother cooks **rice porridge** when we are sick.",exVN:"Bà tôi nấu cháo gạo khi chúng tôi ốm."}]},
+{w:"omelette",x:1,pos:"n",ipaUK:"/ˈɒmlət/",t:"food",vn:"trứng ốp-lết, trứng chiên cuộn",note:"Anh–Mỹ: omelet. ✏️ bổ sung thêm 2027-01-01 (nhóm nấu ăn / món ăn, học viên yêu cầu); IPA, nghĩa, ví dụ chưa đối chiếu Cambridge.",ex:"I'll have a cheese omelette, please.",exVN:"Cho tôi một phần trứng ốp-lết phô mai.",phrases:[
+  {p:"a cheese omelette",vn:"trứng ốp-lết phô mai",ex:"He made himself **a cheese omelette**.",exVN:"Anh ấy tự làm cho mình một phần trứng ốp-lết phô mai."},
+  {p:"make an omelette",vn:"làm trứng ốp-lết",ex:"I'll **make an omelette** for lunch.",exVN:"Tôi sẽ làm món trứng ốp-lết cho bữa trưa."}]},
+{w:"salad",x:1,pos:"n",ipaUK:"/ˈsæləd/",t:"food",vn:"món salad, gỏi",note:"Gỏi Việt (gỏi gà, gỏi ngó sen) cũng có thể gọi salad. ✏️ bổ sung thêm 2027-01-01 (nhóm nấu ăn / món ăn, học viên yêu cầu); IPA, nghĩa, ví dụ chưa đối chiếu Cambridge.",ex:"I'll have a green salad with my steak.",exVN:"Tôi dùng salad rau xanh với món bít tết.",phrases:[
+  {p:"a green salad",ipaP:"/ə ˈɡriːn ˈsæləd/",vn:"salad rau xanh",ex:"She ordered **a green salad** as a starter.",exVN:"Cô ấy gọi salad rau xanh làm món khai vị."},
+  {p:"fruit salad",ipaP:"/ˈfruːt ˈsæləd/",vn:"salad trái cây",ex:"We had **fruit salad** for dessert.",exVN:"Chúng tôi ăn salad trái cây tráng miệng."}]},
+{w:"curry",x:1,pos:"n",ipaUK:"/ˈkʌri/",t:"food",vn:"món cà ri",note:"Cà ri gà = chicken curry. ✏️ bổ sung thêm 2027-01-01 (nhóm nấu ăn / món ăn, học viên yêu cầu); IPA, nghĩa, ví dụ chưa đối chiếu Cambridge.",ex:"This curry is too spicy for me.",exVN:"Món cà ri này cay quá với tôi.",phrases:[
+  {p:"chicken curry",ipaP:"/ˈtʃɪkɪn ˈkʌri/",vn:"cà ri gà",ex:"I'm cooking **chicken curry** with coconut milk.",exVN:"Tôi đang nấu cà ri gà với nước cốt dừa."},
+  {p:"a spicy curry",ipaP:"/ə ˈspaɪsi ˈkʌri/",vn:"một món cà ri cay",ex:"He loves **a spicy curry** with plain rice.",exVN:"Anh ấy thích món cà ri cay ăn với cơm trắng."}]},
+{w:"pasta",x:1,pos:"n",ipaUK:"/ˈpæstə/",t:"food",vn:"mì Ý, nui, ống (các loại pasta)",note:"Gồm spaghetti, macaroni… Là danh từ không đếm được. ✏️ bổ sung thêm 2027-01-01 (nhóm nấu ăn / món ăn, học viên yêu cầu); IPA, nghĩa, ví dụ chưa đối chiếu Cambridge.",ex:"We had pasta with tomato sauce for dinner.",exVN:"Bữa tối chúng tôi ăn mì Ý sốt cà chua.",phrases:[
+  {p:"a plate of pasta",ipaP:"/ə ˈpleɪt əv ˈpæstə/",vn:"một đĩa mì Ý",ex:"I could eat **a plate of pasta** right now.",exVN:"Giờ tôi có thể ăn hết một đĩa mì Ý."},
+  {p:"cook the pasta",ipaP:"/ˈkʊk ðə ˈpæstə/",vn:"nấu mì Ý",ex:"**Cook the pasta** in salted water.",exVN:"Nấu mì Ý trong nước có muối."}]},
+{w:"dumpling",x:1,pos:"n",ipaUK:"/ˈdʌmplɪŋ/",t:"food",vn:"sủi cảo, há cảo (bột bọc nhân, hấp / luộc / chiên)",note:"Dùng chung cho sủi cảo, há cảo. Bánh bao lớn thường nói steamed bun. Anh–Anh truyền thống: dumpling còn là viên bột nấu trong món hầm (chưa đối chiếu Cambridge). ✏️ bổ sung thêm 2027-01-01 (nhóm nấu ăn / món ăn, học viên yêu cầu); IPA, nghĩa, ví dụ chưa đối chiếu Cambridge.",ex:"We made dumplings for the New Year.",exVN:"Chúng tôi làm sủi cảo đón Năm Mới.",phrases:[
+  {p:"steamed dumplings",ipaP:"/ˈstiːmd ˈdʌmplɪŋz/",vn:"há cảo hấp",ex:"I love **steamed dumplings** with ginger sauce.",exVN:"Tôi thích há cảo hấp chấm sốt gừng."},
+  {p:"pork dumplings",ipaP:"/ˈpɔːrk ˈdʌmplɪŋz/",vn:"sủi cảo thịt heo",ex:"She ordered **pork dumplings** and tea.",exVN:"Cô ấy gọi sủi cảo thịt heo và trà."}]},
+{w:"pancake",x:1,pos:"n",ipaUK:"/ˈpænkeɪk/",t:"food",vn:"bánh kếp (pancake)",note:"Bánh mỏng hoặc dày rán trên chảo, ăn với siro. ✏️ bổ sung thêm 2027-01-01 (nhóm nấu ăn / món ăn, học viên yêu cầu); IPA, nghĩa, ví dụ chưa đối chiếu Cambridge.",ex:"I like pancakes with honey.",exVN:"Tôi thích bánh kếp ăn với mật ong.",phrases:[
+  {p:"a stack of pancakes",ipaP:"/ə ˈstæk əv ˈpænˌkeɪks/",vn:"một chồng bánh kếp",ex:"He ate **a stack of pancakes** for breakfast.",exVN:"Anh ấy ăn một chồng bánh kếp cho bữa sáng."},
+  {p:"make pancakes",ipaP:"/ˈmeɪk ˈpænˌkeɪks/",vn:"làm bánh kếp",ex:"Let's **make pancakes** on Sunday morning.",exVN:"Sáng Chủ nhật mình làm bánh kếp nhé."}]},
+{w:"sushi",x:1,pos:"n",ipaUK:"/ˈsuːʃi/",t:"food",vn:"sushi (cơm cuộn / nắm kiểu Nhật)",note:"Là danh từ không đếm được: some sushi. ✏️ bổ sung thêm 2027-01-01 (nhóm nấu ăn / món ăn, học viên yêu cầu); IPA, nghĩa, ví dụ chưa đối chiếu Cambridge.",ex:"Have you ever tried sushi?",exVN:"Bạn đã bao giờ thử sushi chưa?",phrases:[
+  {p:"order sushi",ipaP:"/ˈɔːrdər ˈsuːʃi/",vn:"gọi sushi",ex:"Shall we **order sushi** for lunch?",exVN:"Bữa trưa mình gọi sushi nhé?"},
+  {p:"a sushi restaurant",ipaP:"/ə ˈsuːʃi ˈrestərɑːnt/",vn:"một nhà hàng sushi",ex:"There is **a sushi restaurant** near my office.",exVN:"Gần văn phòng tôi có một nhà hàng sushi."}]},
+{w:"pizza",x:1,pos:"n",ipaUK:"/ˈpiːtsə/",t:"food",vn:"bánh pizza",note:"Phát âm /ˈpiːtsə/ (ts như trong cats). ✏️ bổ sung thêm 2027-01-01 (nhóm nấu ăn / món ăn, học viên yêu cầu); IPA, nghĩa, ví dụ chưa đối chiếu Cambridge.",ex:"Let's order a pizza tonight.",exVN:"Tối nay mình gọi một cái pizza nhé.",phrases:[
+  {p:"a pizza delivery",ipaP:"/ə ˈpiːtsə dɪˈlɪvəri/",vn:"giao pizza",ex:"**A pizza delivery** arrived at seven o'clock.",exVN:"Đơn giao pizza đến lúc bảy giờ."},
+  {p:"pizza with extra cheese",ipaP:"/ˈpiːtsə wɪð ˈekstrə ˈtʃiːz/",vn:"pizza thêm phô mai",ex:"I'd like **pizza with extra cheese**, please.",exVN:"Cho tôi pizza thêm phô mai."}]},
+{w:"hamburger",x:1,pos:"n",ipaUK:"/ˈhæmbɜːɡə(r)/",t:"food",vn:"bánh hăm-bơ-gơ (thịt bò kẹp bánh mì)",note:"Nói tắt burger. ✏️ bổ sung thêm 2027-01-01 (nhóm nấu ăn / món ăn, học viên yêu cầu); IPA, nghĩa, ví dụ chưa đối chiếu Cambridge.",ex:"He had a hamburger and fries for lunch.",exVN:"Anh ấy ăn hăm-bơ-gơ và khoai tây chiên cho bữa trưa.",phrases:[
+  {p:"a hamburger and fries",ipaP:"/ə ˈhæmbɜːɡər ən ˈfraɪz/",vn:"hăm-bơ-gơ và khoai tây chiên (fries là Anh–Mỹ; Anh–Anh: chips)",ex:"Kids often ask for **a hamburger and fries**.",exVN:"Trẻ con hay đòi hăm-bơ-gơ và khoai tây chiên."},
+  {p:"a grilled hamburger",ipaP:"/ə ˈɡrɪld ˈhæmbɜːɡər/",vn:"hăm-bơ-gơ nướng",ex:"Dad served **a grilled hamburger** with salad.",exVN:"Bố dọn ra một cái hăm-bơ-gơ nướng ăn kèm salad."}]},
+{w:"sausage",x:1,pos:"n",ipaUK:"/ˈsɒsɪdʒ/",t:"food",vn:"xúc xích",note:"Giọng Mỹ chưa tra Cambridge. ✏️ bổ sung thêm 2027-01-01 (nhóm nấu ăn / món ăn, học viên yêu cầu); IPA, nghĩa, ví dụ chưa đối chiếu Cambridge.",ex:"She fried some sausages for breakfast.",exVN:"Cô ấy rán ít xúc xích cho bữa sáng.",phrases:[
+  {p:"grilled sausages",ipaP:"/ˈɡrɪld ˈsɔːsɪdʒɪz/",vn:"xúc xích nướng",ex:"We ate **grilled sausages** at the barbecue.",exVN:"Chúng tôi ăn xúc xích nướng ở buổi tiệc nướng."},
+  {p:"a sausage roll",ipaP:"/ə ˈsɔːsədʒ ˈroʊl/",vn:"bánh xúc xích cuộn (Anh–Anh)",ex:"I bought **a sausage roll** at the station.",exVN:"Tôi mua một cái bánh xúc xích cuộn ở nhà ga."}]}
+);
+
+VOCAB.push(
+{w:"toss",x:1,pos:"v",ipaUK:"/tɒs/",t:"food",vn:"đảo, trộn nhẹ (salad, mì); tung, ném nhẹ",note:"Trong nấu ăn: toss the salad = trộn salad bằng cách đảo nhẹ cho đều nước sốt. Nghĩa khác: toss a coin = tung đồng xu. ✏️ bổ sung thêm 2027-01-01 (nhóm nấu ăn / món ăn, học viên yêu cầu); IPA, nghĩa, ví dụ chưa đối chiếu Cambridge.",ex:"Toss the salad with the dressing.",exVN:"Trộn salad với nước sốt.",phrases:[
+  {p:"toss the salad",ipaP:"/ˈtɔːs ðə ˈsæləd/",vn:"trộn salad",ex:"You need to **toss the salad** just before serving.",exVN:"Bạn cần trộn salad ngay trước khi dọn."},
+  {p:"toss a coin to decide",ipaP:"/ˈtɔːs ə ˈkɔɪn tə dɪˈsaɪd/",vn:"tung đồng xu để quyết định",ex:"Let's **toss a coin to decide** who pays.",exVN:"Mình tung đồng xu để quyết định ai trả tiền nhé."}]},
+{w:"combine (ingredients)",say:"combine",x:1,pos:"v",ipaUK:"/kəmˈbaɪn/",t:"food",vn:"kết hợp, trộn lẫn (nguyên liệu)",note:"Hay gặp trong công thức: combine the flour and sugar (sắc thái so với mix chưa đối chiếu Cambridge). Nghĩa rộng: kết hợp hai thứ với nhau (combine work and study). ✏️ bổ sung thêm 2027-01-01 (nhóm nấu ăn / món ăn, học viên yêu cầu); IPA, nghĩa, ví dụ chưa đối chiếu Cambridge.",ex:"Combine the flour, sugar and salt in a bowl.",exVN:"Trộn bột, đường và muối trong một cái tô.",phrases:[
+  {p:"combine the ingredients",ipaP:"/kəmˈbaɪn ði ˌɪnˈɡriːdiənts/",vn:"trộn các nguyên liệu",ex:"**Combine the ingredients** and stir well.",exVN:"Trộn các nguyên liệu và khuấy đều."},
+  {p:"combine flour and sugar",ipaP:"/kəmˈbaɪn ˈflaʊər ən ˈʃʊɡər/",vn:"trộn bột và đường",ex:"Please **combine flour and sugar** in a large bowl.",exVN:"Làm ơn trộn bột và đường trong một cái tô lớn."}]}
 );

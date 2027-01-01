@@ -407,3 +407,12 @@ button.gsub-h small{font-size:13px;font-weight:600;color:var(--sub)}
 .gbtn:hover{background:var(--soft)}
 .gbtn:focus-visible{outline:3px solid var(--pg);outline-offset:2px}
 #selSub{max-width:260px}
+.deep{margin:10px 0;padding:10px 14px;border-radius:var(--r-s);border:1.5px solid var(--line);border-left:5px solid var(--pg);background:color-mix(in srgb,var(--pg) 8%,var(--card));color:var(--ink);line-height:1.65}
+.deep-core{margin:6px 0;font-weight:500}
+.deep-sense{display:flex;gap:10px;margin:8px 0;align-items:flex-start}
+.deep-n{flex:none;min-width:24px;height:24px;border-radius:50%;background:var(--ink);color:var(--card);font-weight:800;font-size:13px;display:flex;align-items:center;justify-content:center}
+.deep-cmp{margin-top:8px;padding-top:6px;border-top:1px dashed var(--line);font-weight:500}
+.note.fmt,.flag.fmt{font-size:15px;line-height:1.65}
+.note-h{font-weight:800;margin-bottom:6px;font-size:15px}
+.deep.fmt .deep-core p,.deep.fmt .deep-cmp p{margin:4px 0}
+.deep-cmp>b{display:block;margin-bottom:2px}
